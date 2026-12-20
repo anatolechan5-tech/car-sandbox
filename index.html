@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Car Sandbox v1.71</title>
+<title>Car Sandbox v1.72</title>
 <meta name="claude:search" content="A top-down arcade drift racer for the browser. Drive time-attack laps on eleven built-in circuits, practise techniques in the driving academy, unlock car liveries, and build, save and race your own circuits in the track editor. Light, minimal 2D look in the style of classic top-down drift games.">
 <style>
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden}body{display:flex;padding:clamp(7px,2vw,24px);background:#e6e9ed;font:14px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#25323e}main{position:relative;flex:1;min-width:0;min-height:0;overflow:hidden;border-radius:14px;border:1px solid #a8b1bc;background:#f6f7f8;box-shadow:0 8px 30px #21334815}canvas{display:block}#game{width:100%;height:100%}button,select,input{font:inherit}button{border:1px solid #c6ced6;background:#fff;border-radius:8px;padding:11px 16px;color:#283743;cursor:pointer;font-weight:650;transition:background .16s,transform .16s,border-color .16s}button:hover:not(:disabled){background:#eef2f5;border-color:#8493a2;transform:translateY(-1px)}button:active:not(:disabled){transform:translateY(1px)}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #26879b;outline-offset:3px}button:disabled{cursor:not-allowed;opacity:.48}button.primary{background:#263745;border-color:#263745;color:#fff}button.primary:hover:not(:disabled){background:#405464}.subtle{color:#697987;line-height:1.5}.small{font-size:12px}.screen{position:absolute;inset:0;background:#f7f8fa;display:flex;align-items:center;justify-content:center;overflow:auto;padding:18px}.screen[hidden],[hidden]{display:none!important}.panel{width:min(100%,880px);max-height:100%;overflow:auto;padding:12px 4px;animation:appear .22s ease both}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#657888;font-weight:750}h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,6vw,64px);letter-spacing:-.065em;font-weight:800;line-height:.98}h2{font-size:27px;letter-spacing:-.035em}h3{font-size:17px}.row{display:flex;align-items:center;gap:10px}.between{display:flex;align-items:center;justify-content:space-between;gap:10px}.stack{display:grid;gap:12px}.home{display:grid;grid-template-columns:minmax(240px,1fr) minmax(260px,1fr);gap:35px;align-items:center}.home nav{display:grid;gap:9px;margin-top:24px}.home nav button{text-align:left;display:flex;justify-content:space-between;align-items:center;padding:15px 17px}.home-art{background:#fff;border:1px solid #dce2e7;border-radius:15px;padding:16px;position:relative;overflow:hidden}.home-art canvas{width:100%;aspect-ratio:1.05}.home-art .between{border-top:1px solid #e6eaee;padding-top:12px}.home-stats{display:flex;gap:16px;align-items:center;margin-top:14px;font-variant-numeric:tabular-nums}.home-stats b{display:block;font-size:17px}.progress{height:5px;background:#e1e6eb;border-radius:9px;overflow:hidden}.progress>div{height:100%;background:#368e9c;transition:width .15s}.picker-content{width:min(100%,760px)}.picker-head{margin-bottom:12px}.cycle{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:12px;align-items:center}.cycle>button{height:50px;font-size:24px;padding:0}.track-card{border:1px solid #d5dde4;border-radius:14px;background:white;overflow:hidden;animation:appear .21s ease both}.track-preview{width:100%;height:clamp(170px,34vh,330px);background:#f1f3f5}.track-info{padding:15px 18px;display:grid;gap:8px}.track-info h3{font-size:23px;letter-spacing:-.04em}.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-top:10px;border-top:1px solid #e5e9ed}.statgrid>div{padding:3px 0}.statgrid b{display:block;font-size:16px;font-variant-numeric:tabular-nums}.statgrid span{font-size:11px;color:#667787}.dots{display:flex;justify-content:center;gap:6px;margin:12px 0}.dots button{border:0;width:9px;height:9px;padding:0;background:#cbd3db;border-radius:50%;transform:none}.dots button.active{background:#374b5e;width:22px;border-radius:6px}.actions{display:flex;gap:9px}.actions .primary{flex:1}.notice{border:1px solid #c3dce0;background:#eaf5f5;border-radius:9px;padding:10px 13px;color:#1c6470;font-weight:650;margin:0 0 10px;line-height:1.4}.garage-layout{display:grid;grid-template-columns:minmax(210px,.85fr) minmax(250px,1.15fr);gap:15px}.garage-show{background:white;border:1px solid #d7dfe6;border-radius:14px;padding:14px;display:grid;gap:9px;align-content:start}.garage-show canvas{width:100%;height:230px;background:#f3f5f7;border-radius:10px}.skin-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:49vh;overflow:auto;padding:2px}.skin-option{text-align:left;padding:9px;display:flex;gap:9px;align-items:center;min-height:60px}.skin-option.active{border:2px solid #368e9c;background:#e9f3f4}.skin-option.locked{color:#75818c}.swatch{height:39px;width:24px;flex:none;border-radius:7px;border:2px solid #25323e44;box-shadow:inset 0 0 0 2px #ffffff55}.skin-option small{display:block;font-weight:400;font-size:11px;color:#6c7a88;margin-top:3px}.selects{display:grid;grid-template-columns:1fr 1fr;gap:8px}.selects label{display:grid;gap:4px;color:#607180;font-size:12px}select{width:100%;padding:8px;background:white;border:1px solid #c5cfd8;border-radius:7px;color:#283743}.settings-panel{max-width:470px}.setting{display:grid;gap:8px;padding:13px 0;border-top:1px solid #e0e5e9}.setting .row>button{flex:1}.setting button[aria-pressed=true]{background:#dcecef;border-color:#408e98}.setting input[type=range]{width:100%;accent-color:#368e9c}.setting input[type=checkbox]{accent-color:#368e9c}.lesson-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}.lesson-grid button{text-align:left;padding:12px}.lesson-grid small{display:block;font-weight:400;font-size:12px;color:#687888;margin-top:4px;line-height:1.4}.result-panel{width:min(100%,600px);display:grid;gap:14px}.result-main{background:#fff;border:1px solid #d4dce3;border-radius:14px;padding:20px}.grade{font-size:84px;font-weight:850;letter-spacing:-.06em;color:#2b7984;line-height:1}.result-time{font-size:34px;font-weight:750;letter-spacing:-.04em;white-space:nowrap;font-variant-numeric:tabular-nums}.rankbar{margin:10px 0}.result-events{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}.result-events div{background:#eef2f4;border-radius:8px;padding:9px}.result-events b{display:block;font-size:18px}.hud{position:absolute;pointer-events:none;user-select:none}.hud-card{background:#ffffffeb;border:1px solid #cfd7df;border-radius:10px;box-shadow:0 2px 9px #2c3a4610;padding:9px 12px}.hud h3{font-size:12px;letter-spacing:.02em}.hud small{font-size:11px;color:#617383}#raceHUD{top:12px;right:12px;text-align:right;min-width:145px}#clock{font-size:25px;font-weight:750;font-variant-numeric:tabular-nums;letter-spacing:-.04em}#raceStatus{color:#5a6d7d;font-size:12px;margin-top:2px}#mapHUD{top:12px;left:12px;width:158px;padding:9px}#mini{width:138px;height:105px;margin:5px 0}#mapProgress{font-size:10px;color:#5f7281}#styleHUD{bottom:12px;left:12px;width:178px}#styleScore{font-size:23px;font-weight:750;font-variant-numeric:tabular-nums}#styleInfo{font-size:11px;color:#657684}#nitroHUD{right:12px;bottom:12px;width:150px}#nitroLabel{font-size:10px;font-weight:750;letter-spacing:.035em}#nitroPct{font-size:22px;font-weight:750;font-variant-numeric:tabular-nums}#nitroFill{background:#0b9caa}#hintHUD{top:12px;left:12px;width:min(330px,49%);line-height:1.4}#lessonHint{margin-top:4px;color:#526574;font-size:12px}#centerHUD{top:17%;left:50%;transform:translateX(-50%);text-align:center;max-width:70%;font-size:12px;font-weight:700;letter-spacing:.04em;color:#2d4355;text-shadow:0 1px 5px white}#centerBig{font-size:42px;font-weight:850;letter-spacing:-.05em;line-height:1.12}#boostHUD{bottom:13px;left:50%;transform:translateX(-50%);width:min(200px,33%);text-align:center;color:#1c617a;font-weight:750;font-size:11px}#boostFill{background:#358daa}#driftHUD{position:absolute;left:50%;top:70%;transform:translate(-50%,-50%);width:124px;pointer-events:none;text-align:center;color:#794d18;font-size:10px;font-weight:800;letter-spacing:.04em;text-shadow:0 1px 4px white}#driftBar{height:7px;border-radius:6px;background:#c1cbd3;position:relative;margin-top:5px;border:1px solid #fff;overflow:hidden}#driftFill{height:100%;background:#b48738}#driftPerfect{position:absolute;left:66.4%;width:13.9%;height:100%;top:0;background:#50a3db}#driftHUD.perfect{color:#1576a8}#driftHUD.perfect #driftFill{background:#248cc6}.pause-box{width:min(370px,100%);display:grid;gap:9px;background:white;border:1px solid #d7dfe5;border-radius:14px;padding:22px}#pause{background:#e6ebefbe;backdrop-filter:blur(3px)}#error{position:absolute;bottom:8px;left:8px;right:8px;padding:8px;background:#fff5db;color:#7d3c17;border-radius:6px;z-index:30;font-size:12px}kbd{display:inline-block;border:1px solid #cbd3da;border-bottom-width:2px;background:#fff;padding:2px 4px;border-radius:4px;font:11px system-ui}
@@ -190,7 +190,30 @@
 .online-board-head{background:#edf1f4;color:#647989;font-size:11px;font-weight:720}
 #wrPanel{border:1px solid #d9dcec;background:#f1f1fa;border-radius:8px;padding:7px 10px;margin-top:7px;display:flex;align-items:center;justify-content:space-between;gap:7px}
 #wrPanel b{color:#6351a3;font-variant-numeric:tabular-nums}#rankedPickerStatus,#rankedResult{font-size:12px}
-#rankedDrive{background:#ece8fa;color:#594394;border-color:#bcaee2;font-weight:750}
+#rankedDrive.primary{background:#243744;color:white;border-color:#243744;font-weight:800}
+#rankedDrive.primary:disabled{opacity:.5}
+#picker .picker-content{width:min(100%,1080px)}
+.picker-layout{display:grid;grid-template-columns:minmax(0,1fr) 248px;gap:14px;align-items:start}
+.mod-panel{border:1px solid #d6dde2;border-radius:13px;background:#fff;padding:13px;min-width:0}
+.mod-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.mod-head h3{font-size:15px;margin:0}
+.mod-tag{font-size:9px;font-weight:800;letter-spacing:.08em;color:#657887;text-transform:uppercase}
+#modUnlock{font-size:12px;line-height:1.4;padding:9px;border-radius:8px;background:#f0f3f5;margin:0 0 10px}
+.mod-group{font-size:10px;letter-spacing:.09em;text-transform:uppercase;font-weight:800;margin:10px 0 4px;color:#557466}
+.mod-group.challenge{color:#a66b41}
+.mod-list{max-height:350px;overflow-y:auto;padding:0 2px 2px 0}
+.mod-choice{width:100%;display:flex;text-align:left;align-items:center;gap:8px;padding:7px 8px;margin:3px 0;border-radius:7px;border:1px solid #dce2e7;background:#fafbfc;line-height:1.15}
+.mod-choice .mod-name{display:block;font-size:12px;font-weight:750}.mod-choice small{display:block;font-size:10px;font-weight:450;color:#657786;margin-top:3px;line-height:1.25}
+.mod-switch{flex:none;width:13px;height:13px;border:1px solid #b6c2cc;border-radius:4px;background:white}
+.mod-choice[aria-pressed=true]{border-color:#679991;background:#e8f3ef}.mod-choice[aria-pressed=true] .mod-switch{background:#398b78;border-color:#398b78;box-shadow:inset 0 0 0 2px #e8f3ef}
+.mod-choice.hard[aria-pressed=true]{border-color:#b67f61;background:#fff0e6}.mod-choice.hard[aria-pressed=true] .mod-switch{background:#b67f61;border-color:#b67f61;box-shadow:inset 0 0 0 2px #fff0e6}
+.mod-choice:disabled{opacity:.53;cursor:not-allowed}
+.mod-foot{border-top:1px solid #e0e6ea;margin-top:9px;padding-top:9px}
+.mod-foot p{font-size:11px;color:#687987;line-height:1.35;margin:5px 0}
+#modReset{padding:4px 8px;font-size:11px}
+#modBest{font-weight:750;color:#253b47}
+@media(max-width:850px){.picker-layout{grid-template-columns:1fr}.mod-list{max-height:220px}.mod-panel{width:100%}}
+
 @media(max-width:650px){.online-panel,.board-panel{padding:12px}.online-board-row{grid-template-columns:26px minmax(60px,1fr) 80px 30px 48px;gap:5px;font-size:12px}}
 @media(max-height:650px){.home nav{gap:4px}.home nav button{padding:7px 10px}.home h1{font-size:39px}}
  .lesson-group{grid-column:1/-1;font-size:12px;text-transform:uppercase;letter-spacing:.075em;color:#6c7a86;margin:7px 0 0}.lesson-grid{max-height:min(64vh,560px);overflow:auto;padding:3px 5px 7px}.lesson-progress{margin-top:8px;padding-top:7px;border-top:1px solid #d5dce2;font-weight:750;font-size:12px;color:#246b73}#cupLockNotice{margin:4px 0 7px;background:#f8eddb;color:#8b642c;border-color:#e7d6bb}#cupApex[aria-pressed="true"]{background:#17676d;border-color:#17676d}.cup-tabs button{min-width:0}#gameRoot[data-practice="yes"] #mapHUD{top:auto;bottom:12px}#gameRoot.style-left[data-practice="yes"] #mapHUD{bottom:100px}
@@ -198,8 +221,8 @@
 </head>
 <body><main id="gameRoot">
 <canvas id="game" aria-label="Driving circuit"></canvas>
-<section class="screen" id="menu"><div class="panel home"><div><div class="eyebrow">Arcade driving · v1.71</div><h1>Car<br>Sandbox</h1><p class="subtle" style="margin-top:12px">Master the line. Chain the drift. Chase your best.</p><nav><button class="primary" id="enter">Choose circuit <span>→</span></button><button id="onlineNav">Online <span id="onlineNavLabel">Sign in</span></button><button id="practiceOpen">Practice <span>→</span></button><button id="editorOpen">Track editor <span>→</span></button><button id="garageOpen">Garage <span id="garageCount">4 / 77</span></button><button id="cosmeticNav">Cosmetics <span id="cosmeticNavCount">0 / 42</span></button><button id="achievementNav">Achievements <span id="achievementNavCount">0 / 0</span></button><button id="statsOpen">Statistics <span>→</span></button><button id="settingsOpen">Settings <span>→</span></button></nav><div class="home-stats"><div><b id="homeLevel">Level 1</b><span class="subtle small">Driver progress</span></div><div><b id="homeMasteries">0 / 33</b><span class="subtle small">Circuits mastered</span></div></div><div class="progress" style="margin-top:8px"><div id="homeXP" style="width:0%"></div></div></div><div class="home-art"><canvas id="homeArt" width="490" height="460" aria-label="Circuit and car preview"></canvas><div class="between"><div><b>Time attack</b><div class="small subtle">Original circuits · best-lap ghosts</div></div><span class="eyebrow" id="trackCount">33 tracks</span></div></div></div></section>
-<section class="screen" id="picker" hidden><div class="panel picker-content"><div class="between picker-head"><div><div class="eyebrow">Time attack</div><h2>Choose circuit</h2></div><div class="row"><div class="small subtle" id="trackNumber">01 / 11</div></div></div><div class="cup-tabs"><button id="cupOrigins" aria-pressed="true">Origins Grand Prix <span id="originsProgress"></span></button><button id="cupVelocity" aria-pressed="false">Velocity Grand Prix <span id="velocityProgress"></span></button><button id="cupApex" aria-pressed="false">Apex Grand Prix <span id="apexProgress"></span></button><button id="cupCustom" aria-pressed="false">Custom</button></div><div id="cupLockNotice" class="notice" hidden></div><div id="lastResult" class="notice" hidden></div><div id="masteryBanner" class="mastery-banner"><b id="masteryBadge">◇ MASTERY</b><span id="masteryTarget"></span><span id="masteryReward"></span></div><div class="cycle"><button id="prev" aria-label="Previous circuit">‹</button><article class="track-card" id="trackCard"><canvas id="trackPreview" class="track-preview" width="700" height="340" aria-label="Circuit layout"></canvas><div class="track-info"><div class="between"><h3 id="trackName"></h3><span id="trackDifficulty" class="eyebrow"></span></div><p id="trackDesc" class="subtle small"></p><div class="small subtle"><span style="color:#198d9b">● Boost pads</span> &nbsp; <span style="color:#428b69">● Precision gates</span> &nbsp; <span style="color:#a37b2f">● Drift zones</span><span id="velocityLegend" hidden> &nbsp; <span style="color:#7560ca">● Nitro power</span> &nbsp; <span style="color:#ab771c">● Corner guides</span></span><span id="apexLegend" hidden> &nbsp; <span style="color:#b75d40">● Conveyor</span> &nbsp; <span style="color:#087f89">● Overdrive surface</span></span></div><div class="statgrid"><div><span>Personal best</span><b id="bestTime">—</b></div><div><span>Best rank</span><b id="bestRank">—</b></div><div><span>Distance</span><b id="trackLength">—</b></div></div><div id="wrPanel" hidden><div><div class="small subtle">World record · <span id="wrHolder">—</span></div><b id="wrTime">—</b></div><button id="wrViewButton">Leaderboard</button></div><p id="rankTarget" class="small subtle"></p><details class="rank-rules"><summary>Rank requirements</summary><p id="rankRulesText">D: below 52 · C: 52+ · B: 68+ · A: 83+ (pace 47/60, style 25/40 minimum). S: 94+ (pace 56/60, style 34/40 minimum), no impacts, and a perfect drift OR both precision gates + two clean sectors. Earlier grades are marked old. Velocity v1.58 uses new personal bests; old layout records remain archived. Distinct speed boosts stack, with diminishing gains on the strongest combinations.</p></details></div></article><button id="next" aria-label="Next circuit">›</button></div><div class="dots" id="dots"></div><p id="rankedPickerStatus" class="notice" hidden></p><div class="actions"><button id="back">Back</button><button id="newTrack">New track</button><button id="editTrack" hidden>Edit</button><button id="rankedDrive" hidden>Ranked race</button><button id="drive" class="primary">Race offline</button></div></div></section>
+<section class="screen" id="menu"><div class="panel home"><div><div class="eyebrow">Arcade driving · v1.72</div><h1>Car<br>Sandbox</h1><p class="subtle" style="margin-top:12px">Master the line. Chain the drift. Chase your best.</p><nav><button class="primary" id="enter">Choose circuit <span>→</span></button><button id="onlineNav">Online <span id="onlineNavLabel">Sign in</span></button><button id="practiceOpen">Practice <span>→</span></button><button id="editorOpen">Track editor <span>→</span></button><button id="garageOpen">Garage <span id="garageCount">4 / 77</span></button><button id="cosmeticNav">Cosmetics <span id="cosmeticNavCount">0 / 42</span></button><button id="achievementNav">Achievements <span id="achievementNavCount">0 / 0</span></button><button id="statsOpen">Statistics <span>→</span></button><button id="settingsOpen">Settings <span>→</span></button></nav><div class="home-stats"><div><b id="homeLevel">Level 1</b><span class="subtle small">Driver progress</span></div><div><b id="homeMasteries">0 / 33</b><span class="subtle small">Circuits mastered</span></div></div><div class="progress" style="margin-top:8px"><div id="homeXP" style="width:0%"></div></div></div><div class="home-art"><canvas id="homeArt" width="490" height="460" aria-label="Circuit and car preview"></canvas><div class="between"><div><b>Time attack</b><div class="small subtle">Original circuits · best-lap ghosts</div></div><span class="eyebrow" id="trackCount">33 tracks</span></div></div></div></section>
+<section class="screen" id="picker" hidden><div class="panel picker-content"><div class="between picker-head"><div><div class="eyebrow">Time attack</div><h2>Choose circuit</h2></div><div class="row"><div class="small subtle" id="trackNumber">01 / 11</div></div></div><div class="cup-tabs"><button id="cupOrigins" aria-pressed="true">Origins Grand Prix <span id="originsProgress"></span></button><button id="cupVelocity" aria-pressed="false">Velocity Grand Prix <span id="velocityProgress"></span></button><button id="cupApex" aria-pressed="false">Apex Grand Prix <span id="apexProgress"></span></button><button id="cupCustom" aria-pressed="false">Custom</button></div><div id="cupLockNotice" class="notice" hidden></div><div id="lastResult" class="notice" hidden></div><div id="masteryBanner" class="mastery-banner"><b id="masteryBadge">◇ MASTERY</b><span id="masteryTarget"></span><span id="masteryReward"></span></div><div class="picker-layout"><div><div class="cycle"><button id="prev" aria-label="Previous circuit">‹</button><article class="track-card" id="trackCard"><canvas id="trackPreview" class="track-preview" width="700" height="340" aria-label="Circuit layout"></canvas><div class="track-info"><div class="between"><h3 id="trackName"></h3><span id="trackDifficulty" class="eyebrow"></span></div><p id="trackDesc" class="subtle small"></p><div class="small subtle"><span style="color:#198d9b">● Boost pads</span> &nbsp; <span style="color:#428b69">● Precision gates</span> &nbsp; <span style="color:#a37b2f">● Drift zones</span><span id="velocityLegend" hidden> &nbsp; <span style="color:#7560ca">● Nitro power</span> &nbsp; <span style="color:#ab771c">● Corner guides</span></span><span id="apexLegend" hidden> &nbsp; <span style="color:#b75d40">● Conveyor</span> &nbsp; <span style="color:#087f89">● Overdrive surface</span></span></div><div class="statgrid"><div><span>Personal best</span><b id="bestTime">—</b></div><div><span>Best rank</span><b id="bestRank">—</b></div><div><span>Distance</span><b id="trackLength">—</b></div></div><div id="wrPanel" hidden><div><div class="small subtle">World record · <span id="wrHolder">—</span></div><b id="wrTime">—</b></div><button id="wrViewButton">Leaderboard</button></div><p id="rankTarget" class="small subtle"></p><details class="rank-rules"><summary>Rank requirements</summary><p id="rankRulesText">D: below 52 · C: 52+ · B: 68+ · A: 83+ (pace 47/60, style 25/40 minimum). S: 94+ (pace 56/60, style 34/40 minimum), no impacts, and a perfect drift OR both precision gates + two clean sectors. Earlier grades are marked old. Velocity v1.58 uses new personal bests; old layout records remain archived. Distinct speed boosts stack, with diminishing gains on the strongest combinations.</p></details></div></article><button id="next" aria-label="Next circuit">›</button></div><div class="dots" id="dots"></div></div><aside class="mod-panel"><div class="mod-head"><h3>Modifiers</h3><span class="mod-tag">Offline only</span></div><p id="modUnlock"></p><div class="mod-list" id="modList"></div><div class="mod-foot"><div class="between"><b class="small" id="modCount">0 active</b><button id="modReset">Reset</button></div><p id="modBest"></p><p>Modified runs have separate times and do not award ranks, XP or mastery.</p></div></aside></div><p id="rankedPickerStatus" class="notice" hidden></p><div class="actions"><button id="back">Back</button><button id="newTrack">New track</button><button id="editTrack" hidden>Edit</button><button id="drive">Race offline</button><button id="rankedDrive" class="primary" hidden>Ranked race</button></div></div></section>
 <section class="screen" id="online" hidden><div class="panel online-panel">
 <div class="between"><div><h2>Online</h2><p class="small subtle">Verified time attack · public leaderboards</p></div><button id="onlineBack">Back</button></div>
 <div id="onlineStatus" class="notice" hidden></div>
@@ -817,7 +840,7 @@ function drawModelDetails(ctx,skin,M,brake){
  if(kind!=='open'){var numY=kind==='canopy'?Math.min(23,y+h+8):y+h*.53+2;ctx.fillStyle=kind==='canopy'?a:d;ctx.font='bold 6.5px sans-serif';ctx.textAlign='center';if(kind!=='canopy'){round(ctx,-6,numY-6,12,9,2,d);ctx.fillStyle='#fff';}ctx.fillText(skin.number||'',0,numY+1);}
 }
 function assignCarModels(){for(var i=0;i<24;i++)skins[i].model=baseModels[i];for(i=0;i<11;i++)skins[24+i].model=masteryModels[i];
- var s=skin('grand_sovereign','Sovereign X',6,'Prototype','#202f40','#08121e','#f4d280','grandmaster','Ω','Orbital ion prototype · sculpted ceramic armour, enclosed turbine wheel pods, panoramic canopy, cyan energy core and twin ion thrusters. Requires every official circuit mastery and driver level 500.',[challenge('Master every official circuit (time only)',officialNames.length,function(){return masteryCount();}),challenge('Reach driver level',500,level)]);
+ var s=skin('grand_sovereign','Sovereign X',6,'Prototype','#202f40','#08121e','#f4d280','grandmaster','Ω','Grandmaster-exclusive hypercar · obsidian armour, gilded aero blades, illuminated star reactor, orbital crown and twin auric ion trails. Requires all 33 official masteries and driver level 500.',[challenge('Master every official circuit (time only)',officialNames.length,function(){return masteryCount();}),challenge('Reach driver level',500,level)]);
  s.model=sovereignModel;skins.push(s);
  var centurion=skin('centurion100','Centurion R',4,'GT','#e6e4db','#202835','#bd7b38','centurion','100','Level 100 endurance special. Pearl ceramic shell, bronze vents, a numbered carbon canopy and split rear aero.',[challenge('Reach driver level',100,level)]);
  centurion.model=model('Centurion endurance special',[8,-36,16,-32,19,-24,19,-16,13,-10,12,1,14,14,19,20,18,30,15,35,7,36],['canopy',8,-19,34],'split',-24,23,16);skins.push(centurion);
@@ -844,61 +867,51 @@ function carOutline(ctx,body,fill,masterArt,model){shapePath(ctx,body,masterArt,
 // Sovereign X: an original orbital-ion racer. All decorative geometry stays
 // close to the common collision envelope; no special movement or hitbox.
 function drawSovereign(ctx,skin,turn,brake,ghost){
- var gold='#e9ba67',edge='#79f3ff',ice='#d4fdff',dark='#08121e',armor='#35485d',light='#698298',black='#101d2c';
+ var gold='#f8d78b',deep='#957039',white='#fff5cd',ink='#090f19',armor='#1b2a3c',steel='#4c6475',cyan='#74f7ff',power=playing&&!paused?clamp(boostPower*.40,0,1):0;
  ctx.save();ctx.lineJoin='round';ctx.lineCap='round';
  if(!ghost){
-  round(ctx,-20,-35,40,72,10,'rgba(10,28,39,.18)');
-  // A soft underglow, built from cheap translucent geometry rather than blur.
-  var power=playing&&!paused?clamp(boostPower*.44,0,1):0;
-  ctx.save();ctx.globalAlpha=.13+.07*power;
-  poly(ctx,[-18,-23,-9,-31,9,-31,18,-23,18,27,9,35,-9,35,-18,27],edge);ctx.restore();
+  // Crown sigil and segmented halo, completely cosmetic.
+  ctx.save();ctx.globalAlpha=.16+.07*power;ctx.fillStyle='#ebb952';ctx.beginPath();ctx.ellipse(0,5,25,37,0,0,TAU);ctx.fill();ctx.restore();
+  ctx.save();ctx.strokeStyle=deep;ctx.lineWidth=.9;ctx.globalAlpha=.55;ctx.setLineDash([7,11]);ctx.lineDashOffset=reduced?0:playing?-sim*15:0;ctx.beginPath();ctx.ellipse(0,0,25,37,0,0,TAU);ctx.stroke();ctx.restore();
  }
- // Subframe and central arrow-shaped monocoque.
- poly(ctx,mirrorOutline(sovereignModel),dark);
- poly(ctx,[0,-36,7,-28,9,-14,7,-6,10,7,9,20,5,30,0,35,-5,30,-9,20,-10,7,-7,-6,-9,-14,-7,-28],armor);
- poly(ctx,[0,-35,5,-26,4,-17,0,-12,-4,-17,-5,-26],light);
- poly(ctx,[0,-34,2,-26,0,-22,-2,-26],gold);
- // Four segmented encased turbine-wheel pods, floating visually around the chassis.
+ // Form is a low diamond spear with independently sculpted four turbine pods.
+ poly(ctx,[0,-37,8,-29,12,-18,9,-5,13,8,20,22,17,31,6,35,0,32,-6,35,-17,31,-20,22,-13,8,-9,-5,-12,-18,-8,-29],ink);
  for(var q=-1;q<=1;q+=2){
-  poly(ctx,[q*8,-18,q*18,-27,q*20,-22,q*20,-15,q*11,-7,q*8,-10],black);
-  poly(ctx,[q*10,-19,q*17,-26,q*19,-21,q*18,-16,q*12,-10],armor);
-  poly(ctx,[q*10,-19,q*17,-26,q*18,-23,q*12,-15],light);
-  line(ctx,q*12,-17,q*17,-23,gold,1.1);
-  line(ctx,q*15,-13,q*18,-17,edge,1.8);
-  poly(ctx,[q*7,-5,q*15,-10,q*17,-6,q*11,3,q*9,12,q*7,9],dark);
-  line(ctx,q*9,-4,q*12,-6,edge,1.2);
-  poly(ctx,[q*9,8,q*17,14,q*20,23,q*17,33,q*10,28,q*10,16],black);
-  poly(ctx,[q*12,12,q*17,17,q*19,23,q*16,29,q*12,24],armor);
-  poly(ctx,[q*12,12,q*17,17,q*18,20,q*13,19],light);
-  // Hubless wheel aperture and metallic rim.
-  ctx.save();ctx.translate(q*16,23);ctx.scale(.60,1);
-  ctx.beginPath();ctx.arc(0,0,4.4,0,TAU);ctx.fillStyle=dark;ctx.fill();
-  ctx.strokeStyle=edge;ctx.lineWidth=1.5;ctx.stroke();
-  ctx.beginPath();ctx.arc(0,0,1.65,0,TAU);ctx.fillStyle=gold;ctx.fill();ctx.restore();
-  line(ctx,q*17,15,q*19,22,gold,1);
-  // Rear split aero fins, gold edges, and twin illuminated ion nozzles.
-  poly(ctx,[q*7,15,q*13,21,q*15,31,q*12,34,q*8,31],dark);
-  poly(ctx,[q*9,20,q*12,24,q*13,30,q*10,31],light);
-  line(ctx,q*11,23,q*13,31,gold,1.1);
-  round(ctx,q*8-2.4,27,4.8,7,1.5,dark);
-  round(ctx,q*8-1.6,29,3.2,4.5,1,edge);
-  line(ctx,q*8,30,q*8,32,ice,1.2);
+  poly(ctx,[q*8,-20,q*18,-30,q*21,-21,q*19,-10,q*10,-4,q*8,-9],ink);
+  poly(ctx,[q*10,-20,q*18,-27,q*19,-21,q*17,-13,q*10,-7],armor);
+  poly(ctx,[q*18,-28,q*20,-22,q*19,-17,q*13,-12,q*16,-22],deep);
+  line(ctx,q*17,-25,q*19,-21,white,1.6);line(ctx,q*12,-9,q*17,-14,cyan,1.6);
+  // Side intakes with angular blades.
+  poly(ctx,[q*9,-3,q*14,-9,q*16,-3,q*12,5,q*11,13,q*9,7],steel);
+  poly(ctx,[q*10,-3,q*14,-6,q*12,3,q*10,7],ink);
+  line(ctx,q*14,-5,q*11,4,gold,1.25);
+  // Rear pods and upswept winglets.
+  poly(ctx,[q*9,10,q*17,13,q*21,23,q*19,32,q*11,31,q*9,24],ink);
+  poly(ctx,[q*11,12,q*16,16,q*19,23,q*17,30,q*12,27],armor);
+  poly(ctx,[q*17,15,q*20,23,q*18,29,q*16,24],deep);
+  line(ctx,q*17,16,q*20,23,gold,1.2);
+  ctx.save();ctx.translate(q*16,23);ctx.scale(.68,1);ctx.beginPath();ctx.arc(0,0,4.6,0,TAU);ctx.strokeStyle=gold;ctx.lineWidth=1.2;ctx.stroke();
+  ctx.beginPath();ctx.arc(0,0,2.6,0,TAU);ctx.fillStyle=cyan;ctx.fill();ctx.restore();
+  poly(ctx,[q*8,19,q*13,22,q*15,33,q*11,36,q*7,31],deep);
+  poly(ctx,[q*9,21,q*11,24,q*13,31,q*9,33],gold);
+  line(ctx,q*9,30,q*9,35+power*4,cyan,2.6);line(ctx,q*9,31,q*9,34+power*4,white,1.1);
  }
- // Continuous glass bubble canopy with blue/black facets and a gold halo.
- poly(ctx,[0,-19,5,-15,7,-7,7,2,4,9,0,12,-4,9,-7,2,-7,-7,-5,-15],gold);
- poly(ctx,[0,-17,4,-13,5.7,-6,5.5,2,3,8,0,10,-3,8,-5.5,2,-5.7,-6,-4,-13],'#102e45');
- poly(ctx,[0,-16,4,-12,4,-5,-1,0,-4,-8,-3,-12],'#446b86');
- line(ctx,-3,-12,0,-14,'#b1eafa',.75);
- line(ctx,0,-17,0,-10,ice,.7);
- // Rear energy reactor: two gold rails surround a luminous faceted core.
- poly(ctx,[0,12,5.7,17,5,25,0,29,-5,25,-5.7,17],dark);
- poly(ctx,[0,13,4,18,3,24,0,27,-3,24,-4,18],gold);
- poly(ctx,[0,15,2.6,19,2,23,0,25,-2,23,-2.6,19],edge);
- line(ctx,0,17,0,23,ice,1.2);
- poly(ctx,[-4,31,0,28,4,31,0,35],armor);
- line(ctx,-3,32,3,32,brake?'#ffc4a7':'#f0a25b',1.6);
- // Small omega crown emblem at the nose, visible in the garage.
- ctx.beginPath();ctx.arc(0,-24.5,2.15,.18*Math.PI,1.82*Math.PI);ctx.strokeStyle=ice;ctx.lineWidth=1;ctx.stroke();line(ctx,-2.3,-23.7,-.8,-23.7,ice,.7);line(ctx,.8,-23.7,2.3,-23.7,ice,.7);
+ // Gilded nose, faceted glass and twin gold chassis rails.
+ poly(ctx,[0,-37,7,-26,8,-15,5,-7,-5,-7,-8,-15,-7,-26],gold);
+ poly(ctx,[0,-34,5,-25,6,-17,4,-11,-4,-11,-6,-17,-5,-25],armor);
+ poly(ctx,[0,-35,2,-27,0,-23,-2,-27],white);
+ poly(ctx,[0,-19,6,-14,8,-4,7,6,0,12,-7,6,-8,-4,-6,-14],deep);
+ poly(ctx,[0,-17,5,-12,6,-4,5,5,0,10,-5,5,-6,-4,-5,-12],'#122d48');
+ poly(ctx,[0,-15,4,-11,4,-4,-1,1,-4,-6,-3,-11],'#658da4');
+ line(ctx,-3,-12,0,-14,white,.9);line(ctx,0,-17,0,-10,cyan,.9);
+ poly(ctx,[0,10,8,16,6,27,0,34,-6,27,-8,16],armor);
+ poly(ctx,[0,11,6,16,4,25,0,30,-4,25,-6,16],gold);
+ poly(ctx,[0,14,4,18,2.5,24,0,27,-2.5,24,-4,18],ink);
+ poly(ctx,[0,15,2,19,0,26,-2,19],cyan);
+ line(ctx,0,17,0,24,white,1.2);
+ line(ctx,-5,29,0,32,brake?'#ff8064':gold,1.7);line(ctx,0,32,5,29,brake?'#ff8064':gold,1.7);
+ // Three-point ceremonial crown emblem.
+ line(ctx,-3,-24,-2,-21,white,.85);line(ctx,-2,-21,0,-23,white,.85);line(ctx,0,-23,2,-21,white,.85);line(ctx,2,-21,3,-24,white,.85);line(ctx,-2,-20,2,-20,gold,.8);
  ctx.restore();
 }
 function carShape(ctx,skin,turn,brake,ghost){
@@ -1281,9 +1294,64 @@ function renderStatistics(){
 var homePreviewKey=null;function home(){updateCareerUI();text('cosmeticNavCount',fxCount()+' / '+fxItems.length);text('garageCount',unlocks()+' / '+skins.length);text('homeLevel','Level '+level());text('homeMasteries',masteryCount()+' / '+officialNames.length);pct('homeXP',(progress.xp%600)/600);try{var key=options.skin+'|'+options.wheelColor;if(homePreviewKey!==key){previewDrawing(byId('homeArt'),buildWorld(tracks[9]),true);homePreviewKey=key;}}catch(e){reportGameError('Home art',e);}}
 function cupTracks(cup){return tracks.filter(function(t){return cupOf(t)===cup;});}
 function selectCup(cup){var list=cupTracks(cup);if(!list.length)return;selected=tracks.indexOf(list[0]);byId('lastResult').hidden=true;preview();uiSound();}
+// Offline sandbox modifiers: selected per circuit; snapshotted at race start.
+var MODIFIERS=[
+ {id:'charge',name:'Quick Charge',desc:'Nitro refills in 8s instead of 30s.',group:'assist',opposite:'nonitro'},
+ {id:'grip',name:'Magnetic Grip',desc:'Sharper steering and stronger grip.',group:'assist',opposite:'ice'},
+ {id:'drift',name:'Drift Assist',desc:'Faster charge, wider perfect window.',group:'assist',opposite:'pinpoint'},
+ {id:'cushion',name:'Soft Walls',desc:'Recover some speed lost on impact.',group:'assist',opposite:'glass'},
+ {id:'ice',name:'Black Ice',desc:'Reduced grip. Expect long slides.',group:'hard',opposite:'grip'},
+ {id:'hyper',name:'Hyperspeed',desc:'+25% top speed; harder cornering.',group:'hard'},
+ {id:'nonitro',name:'Nitro Lockout',desc:'No nitro for the entire lap.',group:'hard',opposite:'charge'},
+ {id:'glass',name:'Glass Walls',desc:'Every wall impact costs extra speed.',group:'hard',opposite:'cushion'},
+ {id:'pinpoint',name:'Pinpoint',desc:'Slower drift charge; tiny perfect window.',group:'hard',opposite:'drift'},
+ {id:'reverse',name:'Mirror Hands',desc:'Left and right steering are reversed.',group:'hard'}
+],runModIds=[],activeMods={};
+function modifierTrackKey(t){return (t.custom?'custom:':'official:')+t.name;}
+function modifierAvailable(W){return !!W&&canDrive(W.def)&&mastered(W);}
+function modifierSelection(t){
+ var value=obj(read(STORE+'mods172',{}))[modifierTrackKey(t)];
+ if(!Array.isArray(value))return [];
+ var out=[];MODIFIERS.forEach(function(m){if(value.indexOf(m.id)>=0&&(!m.opposite||out.indexOf(m.opposite)<0))out.push(m.id);});return out;
+}
+function modifierRecordKey(t,ids){return JSON.stringify([modifierTrackKey(t),ids.slice().sort()]);}
+function saveModifierSelection(t,ids){
+ var all=obj(read(STORE+'mods172',{})),key=modifierTrackKey(t);if(ids.length)all[key]=ids;else delete all[key];write(STORE+'mods172',all);
+}
+function chooseModifier(id){
+ var t=tracks[selected],W=buildWorld(t);if(!modifierAvailable(W))return;
+ var m=MODIFIERS.filter(function(x){return x.id===id;})[0];if(!m)return;
+ var ids=modifierSelection(t),i=ids.indexOf(id);
+ if(i>=0)ids.splice(i,1);else{ids=ids.filter(function(k){return k!==m.opposite;});ids.push(id);}
+ saveModifierSelection(t,ids);renderModifiers(t,W);uiSound();
+}
+function setRunModifiers(ids){runModIds=ids.slice();activeMods={};runModIds.forEach(function(id){activeMods[id]=true;});}
+function renderModifiers(t,W){
+ var open=modifierAvailable(W),ids=open?modifierSelection(t):[],list=byId('modList'),scroll=list.getAttribute('data-mod-track')===modifierTrackKey(t)?list.scrollTop:0;list.innerHTML='';list.setAttribute('data-mod-track',modifierTrackKey(t));
+ text('modUnlock',open?'Unlocked · mix modifiers freely. Ranked races always use standard physics.': 'Locked · master this circuit to unlock modifiers.');
+ byId('modUnlock').style.color=open?'#347866':'#687987';
+ ['assist','hard'].forEach(function(group){
+  var h=document.createElement('div');h.className='mod-group'+(group==='hard'?' challenge':'');h.textContent=group==='assist'?'Assists':'Challenges';list.appendChild(h);
+  MODIFIERS.filter(function(m){return m.group===group;}).forEach(function(m){
+   var b=document.createElement('button'),sq=document.createElement('span'),copy=document.createElement('span'),name=document.createElement('span'),desc=document.createElement('small');
+   b.className='mod-choice'+(group==='hard'?' hard':'');b.disabled=!open;b.setAttribute('aria-pressed',String(ids.indexOf(m.id)>=0));b.title=m.desc;
+   sq.className='mod-switch';sq.setAttribute('aria-hidden','true');name.className='mod-name';name.textContent=m.name;desc.textContent=m.desc;copy.appendChild(name);copy.appendChild(desc);b.appendChild(sq);b.appendChild(copy);b.onclick=function(){chooseModifier(m.id);};list.appendChild(b);
+  });
+ });
+ list.scrollTop=scroll;text('modCount',ids.length+' active');byId('modReset').disabled=!open||!ids.length;byId('modReset').onclick=function(){if(!modifierAvailable(buildWorld(tracks[selected])))return;saveModifierSelection(tracks[selected],[]);renderModifiers(tracks[selected],buildWorld(tracks[selected]));uiSound();};
+ var pb=obj(read(STORE+'modPB172',{}))[modifierRecordKey(t,ids)];
+ text('modBest',ids.length?'Modified best: '+(pb&&finite(pb.time)?time(pb.time):'—'):'');
+ if(canDrive(t))text('drive','Race offline'+(ids.length?' · '+ids.length+' mods':''));
+ byId('drive').className=onlineCircuit(t)<0?'primary':'';
+}
+function finishModifiedLap(ms){
+ var t=world.def,ids=runModIds.slice(),key=modifierRecordKey(t,ids),all=obj(read(STORE+'modPB172',{})),old=all[key],pb=!old||!finite(old.time)||ms<old.time;
+ if(pb){all[key]={time:ms,style:Math.floor(styleScore),at:Date.now()};var keys=Object.keys(all);if(keys.length>200){keys.sort(function(a,b){return (all[b].at||0)-(all[a].at||0);});keys.slice(200).forEach(function(k){delete all[k];});}write(STORE+'modPB172',all);}
+ stopRun();cue('finish');preview();text('lastResult','Modified lap · '+time(ms)+' · '+(pb?'New modified best':'Modified best '+time(old.time))+' · '+ids.length+' modifiers · No progression awarded');byId('lastResult').hidden=false;show('picker');
+}
 function preview(dir){updateCareerUI();if(!tracks[selected])selected=0;var t=tracks[selected],cup=cupOf(t),list=cupTracks(cup),W=buildWorld(t),r=records[t.name]||{};byId('cupOrigins').setAttribute('aria-pressed',String(cup==='origins'));byId('cupVelocity').setAttribute('aria-pressed',String(cup==='velocity'));byId('cupApex').setAttribute('aria-pressed',String(cup==='apex'));byId('cupCustom').setAttribute('aria-pressed',String(cup==='custom'));byId('cupCustom').disabled=!customTracks().length;text('originsProgress',masteryCount('origins')+' / 11 mastered');text('velocityProgress',level()<40?'Unlock at Lv 40':masteryCount('velocity')+' / 11 mastered');text('apexProgress',level()<70?'Unlock at Lv 70':masteryCount('apex')+' / 11 mastered');var locked=!canDrive(t);text('cupLockNotice',locked?cupTitle(cup)+' Grand Prix unlocks at level '+cupLevel(cup)+' · Current level '+level():'');byId('cupLockNotice').hidden=!locked;byId('drive').disabled=locked;text('drive',locked?'Locked · Level '+cupLevel(cup):'Race offline');byId('apexLegend').hidden=!(W.surfaces&&W.surfaces.length);byId('velocityLegend').hidden=!(W.nitroZones.length||W.rails.length);byId('editTrack').hidden=!t.custom;masteryDisplay(W);text('trackName',t.name);text('trackDifficulty',t.difficulty);text('trackDesc',t.desc+(finite(priorRecord(r).time)?' Previous layout PB: '+time(priorRecord(r).time)+'.':'')+(oldVelocityRecord(r).mastered?' Previous mastery earned; new target applies.':''));text('trackNumber',('0'+(list.indexOf(t)+1)).slice(-2)+' / '+list.length);text('bestTime',finite(r.time)?time(r.time):finite(priorRecord(r).time)?'Old: '+time(priorRecord(r).time):'—');text('bestRank',rankDisplay(r));var bench=rankBench(W),rr=rankRules(W);
  text('rankTarget','S minimums: '+time(bench.targetTime*60/rr.sp)+' or faster · '+Math.ceil(bench.targetStyle*rr.ss/40)+'+ style · '+rr.s+' total · clean lap & technique.');
- text('rankRulesText',rr.apex?'Apex · C 58+ · B 74+ · A 88+ · S 97+ (pace 57/60, style 36/40), no impacts, perfect drift OR both precision gates + two clean sectors, AND one clean conveyor or overdrive surface traversal.':rr.velocity?'Velocity v1.61 · D: below C. C: 58+ (pace 27/60, style 9/40). B: 74+ (pace 38/60, style 16/40). A: 87+ (pace 50/60, style 28/40). S: 96+ (pace 57/60, style 36/40), no impacts, a perfect drift OR both precision gates + two clean sectors, AND a corner guide + power nitro. Earlier grades are archived; personal best times are retained.':'D: below 52 · C: 52+ · B: 68+ · A: 83+ (pace 47/60, style 25/40 minimum). S: 94+ (pace 56/60, style 34/40 minimum), no impacts, and a perfect drift OR both precision gates + two clean sectors.');text('trackLength',(W.length/9000).toFixed(2)+' km');try{previewDrawing(byId('trackPreview'),W,false);}catch(e){reportGameError('Circuit preview',e);}var dots=byId('dots');dots.innerHTML='';for(var i=0;i<list.length;i++){(function(idx){var b=document.createElement('button');b.className=idx===selected?'active':'';b.setAttribute('aria-label',tracks[idx].name);b.onclick=function(){selected=idx;byId('lastResult').hidden=true;preview();uiSound();};dots.appendChild(b);})(tracks.indexOf(list[i]));}var card=byId('trackCard');card.style.animation='none';void card.offsetWidth;card.style.animation='';onlinePickerPreview(t);}
+ text('rankRulesText',rr.apex?'Apex · C 58+ · B 74+ · A 88+ · S 97+ (pace 57/60, style 36/40), no impacts, perfect drift OR both precision gates + two clean sectors, AND one clean conveyor or overdrive surface traversal.':rr.velocity?'Velocity v1.61 · D: below C. C: 58+ (pace 27/60, style 9/40). B: 74+ (pace 38/60, style 16/40). A: 87+ (pace 50/60, style 28/40). S: 96+ (pace 57/60, style 36/40), no impacts, a perfect drift OR both precision gates + two clean sectors, AND a corner guide + power nitro. Earlier grades are archived; personal best times are retained.':'D: below 52 · C: 52+ · B: 68+ · A: 83+ (pace 47/60, style 25/40 minimum). S: 94+ (pace 56/60, style 34/40 minimum), no impacts, and a perfect drift OR both precision gates + two clean sectors.');text('trackLength',(W.length/9000).toFixed(2)+' km');try{previewDrawing(byId('trackPreview'),W,false);}catch(e){reportGameError('Circuit preview',e);}var dots=byId('dots');dots.innerHTML='';for(var i=0;i<list.length;i++){(function(idx){var b=document.createElement('button');b.className=idx===selected?'active':'';b.setAttribute('aria-label',tracks[idx].name);b.onclick=function(){selected=idx;byId('lastResult').hidden=true;preview();uiSound();};dots.appendChild(b);})(tracks.indexOf(list[i]));}var card=byId('trackCard');card.style.animation='none';void card.offsetWidth;card.style.animation='';onlinePickerPreview(t);renderModifiers(t,W);}
 function cycle(d){var list=cupTracks(cupOf(tracks[selected]||tracks[0])),i=list.indexOf(tracks[selected]);selected=tracks.indexOf(list[(i+d+list.length)%list.length]);byId('lastResult').hidden=true;preview(d);uiSound();}
 var skinSelected=options.skin,garageFilter='all',garageTier='all',thumbCache={},catalogSignature='';
 function thumbFor(s){var key=s.id+'-'+options.wheelColor;if(thumbCache[key])return thumbCache[key];var cv=document.createElement('canvas');cv.width=92;cv.height=104;var ctx=cv.getContext('2d');ctx.fillStyle='#eef2f5';ctx.fillRect(0,0,92,104);ctx.save();ctx.translate(46,52);ctx.rotate(-.18);ctx.scale(1.14,1.14);carShape(ctx,s,0,false,false);ctx.restore();thumbCache[key]=cv;return cv;}
@@ -1460,19 +1528,19 @@ function resetState(){hudTick=.031;audioTick=.031;
  sim=0;phaseAt=0;lapStart=0;gate=0;lapFrac=0;lastCount=-1;launchHeld=false;launchDone=false;launchPressed=-1;clearKeys();
  car.a=world.start.a;car.x=world.start.x-world.start.fx*(world.arena?0:63);car.y=world.start.y-world.start.fy*(world.arena?0:63);car.vx=car.vy=car.steer=car.steerRate=car.yaw=car.accel=car.side=car.throttle=0;
  drift=charge=readyAge=grace=driftDist=driftCue=driftBoost=padBoost=overdrive=flowTime=boostPower=0;driftDirection=lastDriftDir=0;perfectBoost=wasBrake=false;
- nitro=1;nitroActive=nitroLock=false;nitroUsed=0;lastDriftAt=-100;wallContact=false;wallLock=0;resetVelocity();resetSurfaces();
+ nitro=activeMods.nonitro?0:1;nitroActive=nitroLock=false;nitroUsed=0;lastDriftAt=-100;wallContact=false;wallLock=0;resetVelocity();resetSurfaces();
  styleScore=chain=chainTime=flow=flowWait=0;lastStyleType='';styleAt=-100;resetStyleHUD();stats=resetStats();runStats=resetStats();used=world.features.map(function(){return -1000;});
  runSplits=[];splitDelta=null;splitUntil=sectorStart=sectorCrashes=0;wallGap=0;nearArmed=false;nearTime=nearCooldown=impact=impactCooldown=collisionVisual=flash=0;collisionHard=false;lessonDone=lessonAwarded=false;lessonSpeed=0;lessonLaps=0;lessonGate=-1;lessonBestSpeed=0;lessonHudAt=-1;
  particles=[];marks=[];trail=[];smokeClock=trailClock=0;lastTyres=null;lapGhost=[];ghostClock=0;bestGhost=[];closest=carNearest();
- if(!practice&&!edReturn){var gh=read(ghostKey(world),[]);if(Array.isArray(gh)&&gh.length&&Array.isArray(gh[0]))bestGhost=gh;}
+ if(!practice&&!edReturn&&!runModIds.length){var gh=read(ghostKey(world),[]);if(Array.isArray(gh)&&gh.length&&Array.isArray(gh[0]))bestGhost=gh;}
  phase=practice?'practice':options.intro&&!reduced?'intro':'countdown';displayWide=options.cameraMode==='wide';cam.x=phase==='intro'||displayWide?world.cx:car.x;cam.y=phase==='intro'||displayWide?world.cy:car.y;cam.z=phase==='intro'||displayWide?overviewZoom():followZoom();cam.b=0;
  if(practice){text('lessonHint',lessons[lesson].hint);text('lessonProgress','');}
  accumulator=0;lastFrame=performance.now();setupMap();
 }
 function setHud(on){['raceHUD','mapHUD','hintHUD','styleHUD','nitroHUD','centerHUD','boostHUD','driftHUD'].forEach(function(id){byId(id).hidden=!on;});if(on){byId('raceHUD').hidden=practice;byId('gameRoot').setAttribute('data-practice',practice?'yes':'no');byId('mapHUD').hidden=!!(world&&world.arena);byId('hintHUD').hidden=!practice;byId('centerHUD').hidden=practice;byId('boostHUD').hidden=true;byId('driftHUD').hidden=true;}}
-function startRace(testDef){
+function startRace(testDef,rankedStart){
  if(!(testDef&&testDef._editorTest)&&!canDrive(tracks[selected])){preview();return;}
- cancelRanked('Ranked attempt restarted offline.');onlineMessage('rankedResult','');edReturn=!!(testDef&&testDef._editorTest);initAudio();practice=false;world=buildWorld(edReturn?testDef:tracks[selected]);show('');playing=true;paused=false;resize();resetState();setHud(true);text('mapTitle',world.def.name+(edReturn?' · TEST':''));byId('lastResult').hidden=true;cancelAnimationFrame(frame);frame=requestAnimationFrame(loop);loadRaceGhost();
+ cancelRanked('Ranked attempt restarted offline.');onlineMessage('rankedResult','');edReturn=!!(testDef&&testDef._editorTest);initAudio();practice=false;world=buildWorld(edReturn?testDef:tracks[selected]);setRunModifiers(!edReturn&&rankedStart!==true&&modifierAvailable(world)?modifierSelection(world.def):[]);show('');playing=true;paused=false;resize();resetState();setHud(true);text('mapTitle',world.def.name+(edReturn?' · TEST':runModIds.length?' · MODIFIED ('+runModIds.length+')':''));byId('lastResult').hidden=true;cancelAnimationFrame(frame);frame=requestAnimationFrame(loop);loadRaceGhost();
 }
 function prepareGuideLesson(t){
  if(t.guidePrepared)return;var W=buildWorld(t),r=W.rails[0];if(!r)return;
@@ -1481,7 +1549,7 @@ function prepareGuideLesson(t){
 }
 function startLesson(i){
  if(!lessons[i]||level()<lessonLevel(i))return;
- cancelRanked('Ranked attempt abandoned.');onlineGhost=[];++onlineGhostRun;initAudio();lesson=i;practice=true;if(i===12)prepareGuideLesson(lessons[i].track);world=lessons[i].track?buildWorld(lessons[i].track):arena();show('');playing=true;paused=false;resize();resetState();setHud(true);text('mapTitle',lessons[i].name);text('lessonTitle',lessons[i].name);text('lessonHint',lessons[i].hint);text('lessonProgress','');cancelAnimationFrame(frame);frame=requestAnimationFrame(loop);
+ cancelRanked('Ranked attempt abandoned.');setRunModifiers([]);onlineGhost=[];++onlineGhostRun;initAudio();lesson=i;practice=true;if(i===12)prepareGuideLesson(lessons[i].track);world=lessons[i].track?buildWorld(lessons[i].track):arena();show('');playing=true;paused=false;resize();resetState();setHud(true);text('mapTitle',lessons[i].name);text('lessonTitle',lessons[i].name);text('lessonHint',lessons[i].hint);text('lessonProgress','');cancelAnimationFrame(frame);frame=requestAnimationFrame(loop);
 }
 function restartRun(){
  if(!playing||onlineRestarting)return;
@@ -1490,7 +1558,7 @@ function restartRun(){
 }
 function pauseRun(){if(!playing||paused)return;cancelRanked('Paused ranked attempt: this run is now offline.');paused=true;clearKeys();cancelAnimationFrame(frame);audioFrame(false);show('pause');}
 function resumeRun(){if(!playing||!paused||onlineRestarting)return;initAudio();paused=false;show('');clearKeys();accumulator=0;lastFrame=performance.now();cancelAnimationFrame(frame);frame=requestAnimationFrame(loop);}
-function stopRun(){onlineRestarting=null;cancelRanked('Ranked attempt abandoned.');onlineGhost=[];++onlineGhostRun;trackRaster=null;if(trackRasterCanvas){trackRasterCanvas.width=1;trackRasterCanvas.height=1;}edReturn=false;playing=false;paused=false;clearKeys();cancelAnimationFrame(frame);audioFrame(false);setHud(false);}
+function stopRun(){setRunModifiers([]);onlineRestarting=null;cancelRanked('Ranked attempt abandoned.');onlineGhost=[];++onlineGhostRun;trackRaster=null;if(trackRasterCanvas){trackRasterCanvas.width=1;trackRasterCanvas.height=1;}edReturn=false;playing=false;paused=false;clearKeys();cancelAnimationFrame(frame);audioFrame(false);setHud(false);}
 function quitRun(){var p=practice,back=edReturn;stopRun();if(p){renderLessons();show('practice');}else if(back&&ed){edShow();edNote('Test drive ended. Your draft is unchanged.');}else{preview();show('picker');}}
 function resize(){
  vw=Math.max(1,c.clientWidth);vh=Math.max(1,c.clientHeight);dpr=Math.min(window.devicePixelRatio||1,options.quality==='high'?1.6:options.quality==='low'?1:1.25);
@@ -1683,7 +1751,7 @@ function surfaceProgress(z,dt,ox,oy){
 }
 
 function activeZone(){if(world.arena||!closest)return false;var f=(closest.i+closest.t)/world.count;for(var i=0;i<world.zones.length;i++){if(f>=world.zones[i].begin&&f<=world.zones[i].end)return true;}return false;}
-function perfectWindow(){return charge>=.999&&readyAge>=.12&&readyAge<.38;}
+function perfectWindow(){return charge>=.999&&readyAge>=(activeMods.drift?.04:activeMods.pinpoint?.20:.12)&&readyAge<(activeMods.drift?.56:activeMods.pinpoint?.27:.38);}
 function scored(type,pts,label,force){
  if(!practice&&phase!=='timed'&&phase!=='armed')return;
  styleEarn(type,pts,label);flash=.38;flowWait=sim;
@@ -1734,7 +1802,7 @@ function effects(dt){
  }else lastTyres=null;
  if(boostPower>.4&&sp>120&&options.quality!=='low')emit(car.x-Math.cos(car.a)*30,car.y-Math.sin(car.a)*30,-car.vx*.2,-car.vy*.2,'speed',1);
  }
- if(trailClock>.045){trailClock=0;var customTrail=fxGet('trail');if(customTrail?sp>100:boostPower>.4){trail.push({x:car.x,y:car.y,a:car.a});var cap=customTrail?(options.quality==='low'?9:17):7;if(trail.length>cap)trail.splice(0,trail.length-cap);}else if(trail.length)trail.shift();}
+ if(trailClock>.045){trailClock=0;var customTrail=fxGet('trail');if((customTrail||options.skin==='grand_sovereign')?sp>100:boostPower>.4){trail.push({x:car.x,y:car.y,a:car.a});var cap=customTrail||options.skin==='grand_sovereign'?(options.quality==='low'?9:17):7;if(trail.length>cap)trail.splice(0,trail.length-cap);}else if(trail.length)trail.shift();}
 }
 function stackedBoostPower(){
  var total=(driftBoost>0?(perfectBoost?1.65:1.3):0)+(padBoost>0?1.05:0)+(overdrive>0?1.8:0)+(flowTime>0?.85:0)+(railBoost>0?GUIDE_EXIT_POWER:0)+(nitroActive?(nitroExtended?2.46:1.23):0)+(currentSurface&&currentSurface.kind==='over'?1.65:0);
@@ -1745,40 +1813,41 @@ function boostNames(){
 }
 function physics(dt){
  var codes=controls(),th=Number(key(codes[0]))-Number(key(codes[1])),steering=Number(key(codes[3]))-Number(key(codes[2])),hb=key('Space'),nitroHeld=key('ShiftLeft')||key('ShiftRight');
- car.throttle=th;
+ car.throttle=th;if(activeMods.reverse)steering=-steering;
  var speed=hypot(car.vx,car.vy),fx=Math.cos(car.a),fy=Math.sin(car.a),forward=car.vx*fx+car.vy*fy,side=-car.vx*fy+car.vy*fx;
  var desiredDrift=hb&&speed>85?1:0;drift+= (desiredDrift-drift)*(1-Math.exp(-(desiredDrift?7.5:5.3)*dt));
  var surf=apexAt(),slick=!!surf&&surf.kind==='over';currentSurface=surf;
  var steerLimit=Math.min(.64,Math.atan((1120+900*drift)*WHEELBASE/Math.max(1,speed*speed)))*(slick?.78:1);
- var desiredSteer=steering*steerLimit,omega=9;car.steerRate+=((desiredSteer-car.steer)*omega*omega-2*omega*car.steerRate)*dt;car.steerRate=clamp(car.steerRate,-2.1,2.1);car.steer+=car.steerRate*dt;
+ if(activeMods.grip)steerLimit*=1.18;if(activeMods.hyper)steerLimit*=.85;var desiredSteer=steering*steerLimit,omega=9;car.steerRate+=((desiredSteer-car.steer)*omega*omega-2*omega*car.steerRate)*dt;car.steerRate=clamp(car.steerRate,-2.1,2.1);car.steer+=car.steerRate*dt;
  wallLock=Math.max(0,wallLock-dt);
  if(hb){
   if(!wasBrake){driftDist=0;driftCue=0;driftDirection=0;}
   driftBoost=0;perfectBoost=false;
   if(charge>=.999){readyAge+=dt;if(perfectWindow()&&driftCue===1){driftCue=2;cue('perfectReady');}}
   if(forward>78&&Math.abs(side)>23&&drift>.23&&wallLock<=0&&Math.abs(car.steer)>.035){
-   driftDist+=speed*dt;var old=charge;charge=Math.min(1,charge+dt/.48);if(charge>=.999){grace=.45;if(old<.999){readyAge=0;driftCue=1;cue('ready');}}driftDirection=car.yaw>0?1:car.yaw<0?-1:driftDirection;
+   driftDist+=speed*dt;var old=charge;charge=Math.min(1,charge+dt/(activeMods.drift?.32:activeMods.pinpoint?.65:.48));if(charge>=.999){grace=.45;if(old<.999){readyAge=0;driftCue=1;cue('ready');}}driftDirection=car.yaw>0?1:car.yaw<0?-1:driftDirection;
   }else if(grace>0){grace=Math.max(0,grace-dt);}else{charge=Math.max(0,charge-dt*2.5);if(charge<.999){readyAge=0;driftCue=0;}}
  }else if(wasBrake){
   if(charge>=.999&&th>0&&forward>78&&wallLock<=0&&driftDist>45)awardDrift(perfectWindow(),driftDirection);
   charge=grace=readyAge=driftDist=driftCue=0;
  }
  wasBrake=hb;if(th<=0){driftBoost=0;padBoost=Math.max(0,padBoost-dt*2);}
- var previousNitro=nitroActive,canNitro=nitroHeld&&th>0&&!hb&&forward>35;
+ var previousNitro=nitroActive,canNitro=!activeMods.nonitro&&nitroHeld&&th>0&&!hb&&forward>35;
  nitroActive=canNitro&&nitro>0&&(previousNitro||(!nitroLock&&nitro>=.99999));
  if(nitroActive){if(!previousNitro)nitroZoneAwarded=false;nitroExtended=!!zoneAt(world.nitroZones);if(practice&&nitroExtended)lessonPowerTime+=dt;if(nitroExtended&&!nitroZoneAwarded){nitroZoneAwarded=true;stats.nitroZones++;scored('nitrozone',165,'POWER NITRO');}nitro=Math.max(0,nitro-dt/3);nitroUsed+=dt;nitroLock=true;if(!previousNitro){cue('nitro');if(sim-lastDriftAt<2.1){stats.nitroLinks++;scored('nitro',140,'NITRO LINK');driftBoost+=.35;}}}
- else{nitroExtended=false;nitro=Math.min(1,nitro+dt/30);if(nitro>=.99999&&!nitroHeld){nitro=1;nitroLock=false;}}
+ else{nitroExtended=false;nitro=activeMods.nonitro?0:Math.min(1,nitro+dt/(activeMods.charge?8:30));if(nitro>=.99999&&!nitroHeld){nitro=1;nitroLock=false;}}
  boostPower=th>0&&!hb?stackedBoostPower():0;
  railBoost=Math.max(0,railBoost-dt);driftBoost=Math.max(0,driftBoost-dt);padBoost=Math.max(0,padBoost-dt);overdrive=Math.max(0,overdrive-dt);flowTime=Math.max(0,flowTime-dt);
  chainTime=Math.max(0,chainTime-dt);if(!chainTime)chain=0;styleTick(dt);
  if(sim-flowWait>6&&flowTime<=0)flow=Math.max(0,flow-dt*.035);
  var target=hb?th>0?MAX_SPEED*.85:0:th>0?MAX_SPEED*(1+.25*boostPower+styleSpeedBonus()):th<0?-150:0;
  var braking=hb||(th!==0&&forward*th<0),limit=hb?th>0?115:245:braking?490:th?340*(1-.58*clamp(Math.abs(forward)/MAX_SPEED,0,1)):70+speed*.28;
+ if(activeMods.hyper&&th>0){target*=1.25;if(!braking)limit*=1.15;}
  if(boostPower>0)limit+=260*boostPower;
  if(th>0&&!braking)limit*=1+styleSpeedBonus()*.6;
  var request=clamp((target-forward)*3.4,-limit,limit);car.accel+=(request-car.accel)*(1-Math.exp(-6*dt));var next=forward+car.accel*dt;
  if((target-forward)*(target-next)<=0){forward=target;car.accel=0;}else forward=next;
- var grip=(800-665*drift)*(slick?.57:1);var loss=Math.min(Math.abs(side),Math.min(grip,Math.abs(side)*(7-6.3*drift)*(slick?.58:1))*dt);side-=(side<0?-1:side>0?1:0)*loss;
+ var grip=(800-665*drift)*(slick?.57:1);var gripScale=activeMods.ice?.48:activeMods.grip?1.35:1;if(gripScale!==1)grip*=gripScale;var loss=Math.min(Math.abs(side),Math.min(grip,Math.abs(side)*(7-6.3*drift)*(slick?.58:1)*gripScale)*dt);side-=(side<0?-1:side>0?1:0)*loss;
  car.vx=forward*fx-side*fy;car.vy=forward*fy+side*fx;car.side=side;apexForce(surf,dt);
  // Arcade drift assist limits extreme slip angles, so a charged drift
  // doesn't turn into an uncontrollable spin just before the release window.
@@ -1786,7 +1855,7 @@ function physics(dt){
  if(drift>.18&&forward>0){var slipAngle=Math.atan2(side,Math.max(1,forward)),slipAbs=Math.abs(slipAngle);if(wanted*slipAngle<0&&slipAbs>.58)wanted*=clamp((.99-slipAbs)/.41,0,1);wanted+=slipAngle*drift*1.20;}
  wanted=clamp(wanted,-3.5,3.5);car.yaw+=(wanted-car.yaw)*(1-Math.exp(-(6.7-1.6*drift)*dt));
  var ox=car.x,oy=car.y,oa=car.a;car.a+=car.yaw*dt;car.x+=car.vx*dt;car.y+=car.vy*dt;
- var pre=hypot(car.vx,car.vy),guided=railRide?guideFollow(dt,th,hb,steering):guideTry(dt,th,hb,steering);if(!guided)contain(ox,oy,oa);speed=hypot(car.vx,car.vy);closest=carNearest();
+ var pre=hypot(car.vx,car.vy),guided=railRide?guideFollow(dt,th,hb,steering):guideTry(dt,th,hb,steering);if(!guided)contain(ox,oy,oa);if(wallContact&&activeMods.glass){car.vx*=.89;car.vy*=.89;}else if(wallContact&&activeMods.cushion){var after=hypot(car.vx,car.vy);if(after>1&&after<pre){var recovery=1+Math.min(.24,(pre-after)*.30/after);car.vx*=recovery;car.vy*=recovery;}}speed=hypot(car.vx,car.vy);closest=carNearest();
  nearCooldown=Math.max(0,nearCooldown-dt);impactCooldown=Math.max(0,impactCooldown-dt);impact=Math.max(0,impact-dt);flash=Math.max(0,flash-dt);
  collisionVisual=Math.max(0,collisionVisual-dt);if(collisionVisual===0)collisionHard=false;
  if(wallContact){collisionVisual=.55;railBoost=0;wallLock=.65;charge=grace=readyAge=0;nearArmed=false;nearTime=0;nearCooldown=1.4;if(pre-speed>10&&impactCooldown<=0){impact=.28;impactCooldown=.40;collisionHard=true;stats.crashes++;styleImpact();chain=0;chainTime=0;flow=Math.max(0,flow-.20);overdrive=0;driftBoost=0;padBoost=0;emit(car.x,car.y,-car.vx*.14,-car.vy*.14,'spark',options.quality==='low'?5:12);noiseHit(pre-speed);tone(70,.14,.12,'triangle',0,40);}}
@@ -1837,13 +1906,13 @@ function timing(ox,oy,dt){
  if(f<0)return;
  var stamp=sim-dt*(1-f);
  if(phase==='armed'){phase='timed';lapStart=stamp;gate=0;lapFrac=0;sectorStart=stamp;sectorCrashes=stats.crashes;lapGhost=[[Math.round(car.x),Math.round(car.y),Math.round(car.a*1000)]];ghostClock=0;used=world.features.map(function(){return -1000;});}
- else if(gate<12){gate++;var split=(stamp-lapStart)*1000;runSplits.push(split);var rec=edReturn?null:records[world.def.name];if(rec&&Array.isArray(rec.splits)&&finite(rec.splits[gate-1])){splitDelta=split-rec.splits[gate-1];splitUntil=sim+2.8;}
+ else if(gate<12){gate++;var split=(stamp-lapStart)*1000;runSplits.push(split);var rec=edReturn||runModIds.length?null:records[world.def.name];if(rec&&Array.isArray(rec.splits)&&finite(rec.splits[gate-1])){splitDelta=split-rec.splits[gate-1];splitUntil=sim+2.8;}
  if(gate%4===0){var pace=(world.length*4/13)/Math.max(.1,stamp-sectorStart);if(stats.crashes===sectorCrashes&&pace>300){stats.sectors++;scored('sector',110,'CLEAN SECTOR');}sectorStart=stamp;sectorCrashes=stats.crashes;}
  }
  else finishLap((stamp-lapStart)*1000);
 }
 function finishLap(ms){
- if(!playing||practice)return;finishRanked();
+ if(!playing||practice)return;if(runModIds.length){finishModifiedLap(ms);return;}finishRanked();
  if(edReturn){stopRun();cue('finish');edShow();edNote('Test lap: '+time(ms)+' · '+Math.floor(styleScore)+' style. No records or XP awarded.');return;}
  var before=unlockedIds(),name=world.def.name,grade=gradeRun(ms,styleScore),old=obj(records[name]),pb=!finite(old.time)||ms<old.time,hadPB=finite(old.time),wasMastered=mastered(world);
  if(stats.crashes===0){styleScore+=180;progress.clean++;grade=gradeRun(ms,styleScore);}
@@ -1900,7 +1969,7 @@ function drawTimedGhost(samples,wr){
  var delta=Math.atan2(Math.sin(b-a),Math.cos(b-a));g.save();g.translate(lerp(p[0],q[0],f),lerp(p[1],q[1],f));g.rotate(a+delta*f+Math.PI/2);g.globalAlpha=wr ? .42 : .25;carShape(g,wr?{dark:'#7156b0',color:'#c5b0f3',accent:'#f0e6ff',pattern:'stripe'}:{dark:'#638aa9',color:'#a1bfda',accent:'#e4eff8',pattern:'stripe'},0,false,true);g.restore();
 }
 function drawGhost(){
- if(practice||phase!=='timed')return;
+ if(practice||runModIds.length||phase!=='timed')return;
  if(options.ghostMode==='pb'||options.ghostMode==='both')drawTimedGhost(bestGhost,false);
  if(options.ghostMode==='wr'||options.ghostMode==='both')drawTimedGhost(onlineGhost,true);
 }
@@ -1908,7 +1977,8 @@ function drawEffects(){
  g.save();g.lineCap='round';var pad=160,l=cam.x-vw/(2*cam.z)-pad,r=cam.x+vw/(2*cam.z)+pad,t=cam.y-vh/(2*cam.z)-pad,b=cam.y+vh/(2*cam.z)+pad;var markFx=fxGet('marks'),smokeFx=fxGet('smoke'),guideFx=fxGet('guide'),trailFx=fxGet('trail');for(var i=0;i<marks.length;i++){var m=marks[i];if((m.x<l&&m.xx<l)||(m.x>r&&m.xx>r)||(m.y<t&&m.yy<t)||(m.y>b&&m.yy>b))continue;g.globalAlpha=1;if(markFx)fxMark(g,m,markFx);else{g.globalAlpha=.25*Math.min(1,m.life/2);line(g,m.x,m.y,m.xx,m.yy,'#64717b',3);}}
  var smokeColor=options.smokeColor==='blue'?'#71bbdd':options.smokeColor==='purple'?'#a58ac7':options.smokeColor==='gold'?'#c6a66a':'#8e9aa4';
  for(i=0;i<particles.length;i++){var p=particles[i],alpha=p.life/p.max;if(p.x<l||p.x>r||p.y<t||p.y>b)continue;g.globalAlpha=p.type==='smoke'?alpha*.27:alpha*.75;if(p.type==='smoke'&&smokeFx){g.globalAlpha=1;fxSmokeParticle(g,p,smokeFx,alpha);}else if(p.type==='guideSpark'&&guideFx){g.globalAlpha=1;fxGuideParticle(g,p,guideFx,alpha);}else if(p.type==='smoke'){g.fillStyle=smokeColor;g.beginPath();g.arc(p.x,p.y,p.r,0,TAU);g.fill();}else{line(g,p.x,p.y,p.x-p.vx*.035,p.y-p.vy*.035,p.type==='guideSpark'?'#e8ac42':p.type==='spark'?'#c48530':'rgb('+tint()+')',p.type==='spark'?2.5:3);}}
- g.globalAlpha=1;if(trailFx)fxTrailDraw(g,trail,trailFx);else for(i=0;i<trail.length;i++){var tr=trail[i];g.save();g.globalAlpha=.018+.12*(i+1)/trail.length;g.translate(tr.x,tr.y);g.rotate(tr.a+Math.PI/2);round(g,-15,-35,30,70,9,'rgb('+tint()+')');g.restore();}
+ g.globalAlpha=1;if(options.skin==='grand_sovereign'&&!trailFx){for(i=1;i<trail.length;i++){var before=trail[i-1],afterTrail=trail[i],fade=i/trail.length;g.globalAlpha=.16+.38*fade;for(var wing=-1;wing<=1;wing+=2){var bx=before.x-Math.cos(before.a)*27-Math.sin(before.a)*wing*9,by=before.y-Math.sin(before.a)*27+Math.cos(before.a)*wing*9,ax=afterTrail.x-Math.cos(afterTrail.a)*27-Math.sin(afterTrail.a)*wing*9,ay=afterTrail.y-Math.sin(afterTrail.a)*27+Math.cos(afterTrail.a)*wing*9;line(g,bx,by,ax,ay,'#d5ac59',2.8*fade);line(g,bx,by,ax,ay,'#83e5e8',1.05*fade);}}g.globalAlpha=1;}
+ else if(trailFx)fxTrailDraw(g,trail,trailFx);else for(i=0;i<trail.length;i++){var tr=trail[i];g.save();g.globalAlpha=.018+.12*(i+1)/trail.length;g.translate(tr.x,tr.y);g.rotate(tr.a+Math.PI/2);round(g,-15,-35,30,70,9,'rgb('+tint()+')');g.restore();}
  if(nitroActive&&fxGet('nitro')){g.save();g.globalAlpha=1;g.translate(car.x,car.y);g.rotate(car.a+Math.PI/2);fxNitro(g,fxGet('nitro'),sim,options.quality);g.restore();}
  if(flash>0){g.globalAlpha=flash/.38*.65;g.strokeStyle='rgb('+tint()+')';g.lineWidth=2.5;g.beginPath();g.arc(car.x,car.y,42+(1-flash/.38)*75,0,TAU);g.stroke();}
  g.restore();
@@ -1959,13 +2029,13 @@ function updateHUD(){
   else if(phase==='countdown'){var count=Math.max(1,Math.ceil(3-(sim-phaseAt)));text('clock',count);text('raceStatus','Get ready');text('centerBig',count);text('centerSmall','Accelerate when GO appears');byId('centerHUD').hidden=false;}
   else if(phase==='armed'){text('clock','GO');text('raceStatus','Cross the starting line');text('centerBig','GO');text('centerSmall','Timer starts at the line');byId('centerHUD').hidden=sim-phaseAt>1.15;}
   else{var elapsed=(sim-lapStart)*1000;text('clock',time(elapsed));var seg=closest&&world.segments[closest.i],wrong=seg&&sp>90&&(car.vx*seg.dx+car.vy*seg.dy)<-sp*seg.len*.45;text('raceStatus',wrong?'Wrong way · turn around':speedText+' · timed lap');byId('centerHUD').hidden=true;}
-  var r=records[world.def.name],deltaVisible=splitDelta!==null&&sim<splitUntil;text('split',deltaVisible?'Split '+(splitDelta<0?'−':'+')+(Math.abs(splitDelta)/1000).toFixed(2)+'s':r&&finite(r.time)?'PB '+time(r.time):'Personal best —');byId('split').style.color=deltaVisible?(splitDelta<0?'#24836c':'#b35d40'):'#617383';
+  var r=runModIds.length?null:records[world.def.name],deltaVisible=splitDelta!==null&&sim<splitUntil;text('split',runModIds.length?'OFFLINE · MODIFIED':deltaVisible?'Split '+(splitDelta<0?'−':'+')+(Math.abs(splitDelta)/1000).toFixed(2)+'s':r&&finite(r.time)?'PB '+time(r.time):'Personal best —');byId('split').style.color=deltaVisible?(splitDelta<0?'#24836c':'#b35d40'):'#617383';
   // The ordered gates cap progress even if the player turns around.
   var p=closest?(closest.i+closest.t)/world.count:0;if(phase==='timed'){if(gate===12&&p<.08)p=1;lapFrac=clamp(p,gate/13,(gate+1)/13);}else lapFrac=0;
   text('mapProgress','LAP '+Math.floor(lapFrac*100)+'% · '+gate+'/12');pct('lapProgress',lapFrac);
  }
  updateStyleHUD();
- text('nitroLabel',nitroActive?(nitroExtended?'NITRO POWER ACTIVE':'NITRO ACTIVE'):nitroLock?(nitro>=.99999?'RELEASE SHIFT':'RECHARGING'):zoneAt(world.nitroZones)?'NITRO POWER · SHIFT':'NITRO · SHIFT');text('nitroPct',Math.floor(nitro*100+.00001)+'%');pct('nitroFill',nitro);
+ text('nitroLabel',activeMods.nonitro?'NITRO DISABLED':nitroActive?(nitroExtended?'NITRO POWER ACTIVE':'NITRO ACTIVE'):nitroLock?(nitro>=.99999?'RELEASE SHIFT':'RECHARGING'):zoneAt(world.nitroZones)?'NITRO POWER · SHIFT':'NITRO · SHIFT');text('nitroPct',Math.floor(nitro*100+.00001)+'%');pct('nitroFill',nitro);
  
  var active=boostPower>.1||!!railRide||railBoost>0||!!currentSurface;byId('boostHUD').hidden=!active;
  if(active){var labels=boostNames(),name=labels.join(' + ');text('boostName',labels.length>1?'×'+labels.length+' STACK · '+name:name);pct('boostFill',railRide?1-clamp((railRide.p/world.count-railRide.def.begin)/(railRide.def.end-railRide.def.begin),0,1):railBoost>0?railBoost/GUIDE_EXIT_DURATION:overdrive>0?overdrive/4.5:nitroActive?nitro:flowTime>0?flowTime/5:driftBoost>0?driftBoost/(perfectBoost?1.75:1.35):padBoost/1.15);byId('boostFill').style.background='rgb('+tint()+')';}
@@ -2487,7 +2557,7 @@ async function beginRankedSession(id,intro){
  return session;
 }
 function enterRankedSession(session){
- startRace();
+ startRace(null,true);
  onlineRace={id:session.id,circuit:session.circuit_id,inputs:[],ticks:0,previous:0};
  onlineLastRaceText='';onlineMessage('rankedPickerStatus','');onlineMessage('rankedResult','');text('mapTitle',world.def.name+' · RANKED');
 }
@@ -2542,6 +2612,7 @@ function finishRanked(){
 }
 async function loadRaceGhost(){
  var run=++onlineGhostRun;onlineGhost=[];
+ if(runModIds.length)return;
  if(options.ghostMode!=='wr'&&options.ghostMode!=='both')return;
  var id=onlineCircuit(world&&world.def);if(id<0||!window.location||window.location.protocol==='file:')return;
  try{
