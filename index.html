@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
-<title>Car Sandbox v1.89</title>
+<title>Car Sandbox v1.90</title>
 <meta name="claude:search" content="A top-down arcade drift racer for the browser. Drive time-attack laps on eleven built-in circuits, practise techniques in the driving academy, unlock car liveries, and build, save and race your own circuits in the track editor. Light, minimal 2D look in the style of classic top-down drift games.">
 <style>
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden}body{display:flex;padding:clamp(7px,2vw,24px);background:#e6e9ed;font:14px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#25323e}main{position:relative;flex:1;min-width:0;min-height:0;overflow:hidden;border-radius:14px;border:1px solid #a8b1bc;background:#f6f7f8;box-shadow:0 8px 30px #21334815}canvas{display:block}#game{width:100%;height:100%}button,select,input{font:inherit}button{border:1px solid #c6ced6;background:#fff;border-radius:8px;padding:11px 16px;color:#283743;cursor:pointer;font-weight:650;transition:background .16s,transform .16s,border-color .16s}button:hover:not(:disabled){background:#eef2f5;border-color:#8493a2;transform:translateY(-1px)}button:active:not(:disabled){transform:translateY(1px)}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #26879b;outline-offset:3px}button:disabled{cursor:not-allowed;opacity:.48}button.primary{background:#263745;border-color:#263745;color:#fff}button.primary:hover:not(:disabled){background:#405464}.subtle{color:#697987;line-height:1.5}.small{font-size:12px}.screen{position:absolute;inset:0;background:#f7f8fa;display:flex;align-items:center;justify-content:center;overflow:auto;padding:18px}.screen[hidden],[hidden]{display:none!important}.panel{width:min(100%,880px);max-height:100%;overflow:auto;padding:12px 4px;animation:appear .22s ease both}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#657888;font-weight:750}h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,6vw,64px);letter-spacing:-.065em;font-weight:800;line-height:.98}h2{font-size:27px;letter-spacing:-.035em}h3{font-size:17px}.row{display:flex;align-items:center;gap:10px}.between{display:flex;align-items:center;justify-content:space-between;gap:10px}.stack{display:grid;gap:12px}.home{display:grid;grid-template-columns:minmax(240px,1fr) minmax(260px,1fr);gap:35px;align-items:center}.home nav{display:grid;gap:9px;margin-top:24px}.home nav button{text-align:left;display:flex;justify-content:space-between;align-items:center;padding:15px 17px}.home-art{background:#fff;border:1px solid #dce2e7;border-radius:15px;padding:16px;position:relative;overflow:hidden}.home-art canvas{width:100%;aspect-ratio:1.05}.home-art .between{border-top:1px solid #e6eaee;padding-top:12px}.home-stats{display:flex;gap:16px;align-items:center;margin-top:14px;font-variant-numeric:tabular-nums}.home-stats b{display:block;font-size:17px}.progress{height:5px;background:#e1e6eb;border-radius:9px;overflow:hidden}.progress>div{height:100%;background:#368e9c;transition:width .15s}.picker-content{width:min(100%,760px)}.picker-head{margin-bottom:12px}.cycle{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:12px;align-items:center}.cycle>button{height:50px;font-size:24px;padding:0}.track-card{border:1px solid #d5dde4;border-radius:14px;background:white;overflow:hidden;animation:appear .21s ease both}.track-preview{width:100%;height:clamp(170px,34vh,330px);background:#f1f3f5}.track-info{padding:15px 18px;display:grid;gap:8px}.track-info h3{font-size:23px;letter-spacing:-.04em}.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-top:10px;border-top:1px solid #e5e9ed}.statgrid>div{padding:3px 0}.statgrid b{display:block;font-size:16px;font-variant-numeric:tabular-nums}.statgrid span{font-size:11px;color:#667787}.dots{display:flex;justify-content:center;gap:6px;margin:12px 0}.dots button{border:0;width:9px;height:9px;padding:0;background:#cbd3db;border-radius:50%;transform:none}.dots button.active{background:#374b5e;width:22px;border-radius:6px}.actions{display:flex;gap:9px}.actions .primary{flex:1}.notice{border:1px solid #c3dce0;background:#eaf5f5;border-radius:9px;padding:10px 13px;color:#1c6470;font-weight:650;margin:0 0 10px;line-height:1.4}.garage-layout{display:grid;grid-template-columns:minmax(210px,.85fr) minmax(250px,1.15fr);gap:15px}.garage-show{background:white;border:1px solid #d7dfe6;border-radius:14px;padding:14px;display:grid;gap:9px;align-content:start}.garage-show canvas{width:100%;height:230px;background:#f3f5f7;border-radius:10px}.skin-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:49vh;overflow:auto;padding:2px}.skin-option{text-align:left;padding:9px;display:flex;gap:9px;align-items:center;min-height:60px}.skin-option.active{border:2px solid #368e9c;background:#e9f3f4}.skin-option.locked{color:#75818c}.swatch{height:39px;width:24px;flex:none;border-radius:7px;border:2px solid #25323e44;box-shadow:inset 0 0 0 2px #ffffff55}.skin-option small{display:block;font-weight:400;font-size:11px;color:#6c7a88;margin-top:3px}.selects{display:grid;grid-template-columns:1fr 1fr;gap:8px}.selects label{display:grid;gap:4px;color:#607180;font-size:12px}select{width:100%;padding:8px;background:white;border:1px solid #c5cfd8;border-radius:7px;color:#283743}.settings-panel{max-width:470px}.setting{display:grid;gap:8px;padding:13px 0;border-top:1px solid #e0e5e9}.setting .row>button{flex:1}.setting button[aria-pressed=true]{background:#dcecef;border-color:#408e98}.setting input[type=range]{width:100%;accent-color:#368e9c}.setting input[type=checkbox]{accent-color:#368e9c}.lesson-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}.lesson-grid button{text-align:left;padding:12px}.lesson-grid small{display:block;font-weight:400;font-size:12px;color:#687888;margin-top:4px;line-height:1.4}.result-panel{width:min(100%,600px);display:grid;gap:14px}.result-main{background:#fff;border:1px solid #d4dce3;border-radius:14px;padding:20px}.grade{font-size:84px;font-weight:850;letter-spacing:-.06em;color:#2b7984;line-height:1}.result-time{font-size:34px;font-weight:750;letter-spacing:-.04em;white-space:nowrap;font-variant-numeric:tabular-nums}.rankbar{margin:10px 0}.result-events{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}.result-events div{background:#eef2f4;border-radius:8px;padding:9px}.result-events b{display:block;font-size:18px}.hud{position:absolute;pointer-events:none;user-select:none}.hud-card{background:#ffffffeb;border:1px solid #cfd7df;border-radius:10px;box-shadow:0 2px 9px #2c3a4610;padding:9px 12px}.hud h3{font-size:12px;letter-spacing:.02em}.hud small{font-size:11px;color:#617383}#raceHUD{top:12px;right:12px;text-align:right;min-width:145px}#clock{font-size:25px;font-weight:750;font-variant-numeric:tabular-nums;letter-spacing:-.04em}#raceStatus{color:#5a6d7d;font-size:12px;margin-top:2px}#mapHUD{top:12px;left:12px;width:158px;padding:9px}#mini{width:138px;height:105px;margin:5px 0}#mapProgress{font-size:10px;color:#5f7281}#styleHUD{bottom:12px;left:12px;width:178px}#styleScore{font-size:23px;font-weight:750;font-variant-numeric:tabular-nums}#styleInfo{font-size:11px;color:#657684}#nitroHUD{right:12px;bottom:12px;width:150px}#nitroLabel{font-size:10px;font-weight:750;letter-spacing:.035em}#nitroPct{font-size:22px;font-weight:750;font-variant-numeric:tabular-nums}#nitroFill{background:#0b9caa}#hintHUD{top:12px;left:12px;width:min(330px,49%);line-height:1.4}#lessonHint{margin-top:4px;color:#526574;font-size:12px}#centerHUD{top:17%;left:50%;transform:translateX(-50%);text-align:center;max-width:70%;font-size:12px;font-weight:700;letter-spacing:.04em;color:#2d4355;text-shadow:0 1px 5px white}#centerBig{font-size:42px;font-weight:850;letter-spacing:-.05em;line-height:1.12}#boostHUD{bottom:13px;left:50%;transform:translateX(-50%);width:min(200px,33%);text-align:center;color:#1c617a;font-weight:750;font-size:11px}#boostFill{background:#358daa}#driftHUD{position:absolute;left:50%;top:70%;transform:translate(-50%,-50%);width:124px;pointer-events:none;text-align:center;color:#794d18;font-size:10px;font-weight:800;letter-spacing:.04em;text-shadow:0 1px 4px white}#driftBar{height:7px;border-radius:6px;background:#c1cbd3;position:relative;margin-top:5px;border:1px solid #fff;overflow:hidden}#driftFill{height:100%;background:#b48738}#driftPerfect{position:absolute;left:66.4%;width:13.9%;height:100%;top:0;background:#50a3db}#driftHUD.perfect{color:#1576a8}#driftHUD.perfect #driftFill{background:#248cc6}.pause-box{width:min(370px,100%);display:grid;gap:9px;background:white;border:1px solid #d7dfe5;border-radius:14px;padding:22px}#pause{background:#e6ebefbe;backdrop-filter:blur(3px)}#error{position:absolute;bottom:8px;left:8px;right:8px;padding:8px;background:#fff5db;color:#7d3c17;border-radius:6px;z-index:30;font-size:12px}kbd{display:inline-block;border:1px solid #cbd3da;border-bottom-width:2px;background:#fff;padding:2px 4px;border-radius:4px;font:11px system-ui}
@@ -331,7 +331,7 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 @media(prefers-reduced-motion:reduce){#driver .creator-banner *,#driver .creator-banner:after,#driver .creator-banner .initials:before{animation:none!important}}
 #driver .creator-banner.still *,#driver .creator-banner.still:after,#driver .creator-banner.still .initials:before{animation:none!important}
 
-/* v1.89: results diagnostics and public career-level leaderboard */
+/* v1.90: results diagnostics and public career-level leaderboard */
 .home-side{display:grid;gap:10px;min-width:0}
 .home-side .home-art{padding:12px}
 .home-side .home-art canvas{width:100%;height:auto;max-height:clamp(140px,34vh,330px);object-fit:contain;background:#f1f3f5}
@@ -361,13 +361,13 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 @media(max-width:520px){.level-row{grid-template-columns:24px minmax(0,1fr) 53px 73px;gap:4px;padding:8px 7px;font-size:12px}}
 @media(max-height:620px) and (min-width:691px){.home-side .home-art canvas{max-height:170px}.home-side .home-art .between{padding-top:6px}.level-mini-row{padding:4px 3px}}
 
-/* v1.89: optional social sign-in, same white account design. */
+/* v1.90: optional social sign-in, same white account design. */
 .google-login{display:flex;align-items:center;justify-content:center;min-height:42px;width:100%;font-weight:650;color:#263746;border:1px solid #aebdc8;background:#fff;border-radius:8px}
 .google-login:hover:not(:disabled){background:#f1f5f7;border-color:#8095a4}
 .auth-divider{display:flex;align-items:center;gap:10px;color:#687c89;font-size:11px;margin:0 0 2px}
 .auth-divider:before,.auth-divider:after{content:'';height:1px;flex:1;background:#dce3e7}
 #onlineGoogleNameHint{line-height:1.45;margin:-2px 0 0}
-/* v1.89: responsive mobile shell and dedicated touch driving controls. */
+/* v1.90: responsive mobile shell and dedicated touch driving controls. */
 #touchControls{position:absolute;left:0;right:0;bottom:0;z-index:5;pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:none;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:end;gap:8px;padding:8px 10px 10px}
 #touchControls[hidden]{display:none!important}
 .touch-steer,.touch-pedals,.touch-tools{display:grid;gap:7px;pointer-events:none}
@@ -581,15 +581,22 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 #touchEscape{position:absolute;left:50%;bottom:56px;transform:translateX(-50%);z-index:5;font-size:12px;font-weight:750;padding:10px 15px;min-height:44px;background:#f8fafbf2;border-color:#b3bec8;touch-action:manipulation}
 #touchEscape:hover,#touchEscape:active{transform:translateX(-50%)}
 
+/* v1.90: bot-check panel follows the existing white account UI. */
+.captcha-panel{display:grid;gap:7px;padding:8px;background:#f2f5f7;border:1px solid #d6dfe5;border-radius:8px;min-width:0}
+#onlineCaptchaWidget{min-width:0;max-width:100%;display:flex;justify-content:flex-start;overflow:hidden}
+#onlineCaptchaRetry{font-size:11px;padding:7px 9px;white-space:nowrap}
+#onlineCaptchaStatus{min-width:0}
+#picker .picker-head .row{flex-wrap:nowrap;flex-shrink:0}
+@media(max-width:690px){#picker .picker-head h2{font-size:20px}#picker .picker-head .row{gap:5px}#picker #back{padding:8px 10px}}
 </style>
 </head>
 <body><main id="gameRoot">
 <canvas id="game" aria-label="Driving circuit"></canvas>
 <section class="screen" id="driver" hidden><div class="panel social-panel"><div class="between"><h2>Driver profile</h2><button id="driverBack">Back</button></div><p class="small subtle" id="driverStatus" role="status"></p><div id="driverContent"></div></div></section>
 <section class="screen" id="friends" hidden><div class="panel social-panel"><div class="between"><h2>Friends</h2><button id="friendsBack">Back</button></div><div class="row"><input type="search" id="friendSearch" maxlength="20" placeholder="Find a driver by username" aria-label="Username"><button class="primary" id="friendFind">Search</button><button id="friendClear">Clear search</button></div><p class="small subtle" id="friendStatus" role="status"></p><div id="friendsContent"></div></div></section>
-<section class="screen" id="menu"><div class="panel home"><div><div class="eyebrow">Arcade driving · v1.89</div><h1>Car<br>Sandbox</h1><p class="subtle" style="margin-top:12px">Master the line. Chain the drift. Chase your best.</p><button id="myDriver"><b>My profile</b><span id="onlineNavLabel">Sign in</span><span>→</span></button><div class="menu-group"><button id="tabRace" aria-pressed="true">Race</button><button id="tabDriver" aria-pressed="false">Driver</button><button id="tabMore" aria-pressed="false">More</button></div><nav id="linksRace"><button class="primary" id="enter">Choose circuit <span>→</span></button><button id="boardHome">World leaderboard <span>→</span></button><button id="practiceOpen">Practice <span>→</span></button><button id="editorOpen">Track editor <span>→</span></button></nav><nav id="linksDriver" hidden><button id="friendsNav">Friends <span>→</span></button><button id="garageOpen">Garage <span id="garageCount">4 / 77</span></button><button id="cosmeticNav">Cosmetics <span id="cosmeticNavCount">0 / 42</span></button></nav><nav id="linksMore" hidden><button id="achievementNav">Achievements <span id="achievementNavCount">0 / 0</span></button><button id="statsOpen">Statistics <span>→</span></button><button id="settingsOpen">Settings <span>→</span></button></nav><div class="home-stats"><div><b id="homeLevel">Level 1</b><span class="subtle small">Driver progress</span></div><div><b id="homeMasteries">0 / 33</b><span class="subtle small">Circuits mastered</span></div></div><div class="progress" style="margin-top:8px"><div id="homeXP" style="width:0%"></div></div></div><div class="home-side"><div class="home-art"><canvas id="homeArt" width="490" height="460" aria-label="Circuit and car preview"></canvas><div class="between"><div><b>Time attack</b><div class="small subtle">Original circuits · best-lap ghosts</div></div><span class="eyebrow" id="trackCount">33 tracks</span></div></div>
+<section class="screen" id="menu"><div class="panel home"><div><div class="eyebrow">Arcade driving · v1.90</div><h1>Car<br>Sandbox</h1><p class="subtle" style="margin-top:12px">Master the line. Chain the drift. Chase your best.</p><button id="myDriver"><b>My profile</b><span id="onlineNavLabel">Sign in</span><span>→</span></button><div class="menu-group"><button id="tabRace" aria-pressed="true">Race</button><button id="tabDriver" aria-pressed="false">Driver</button><button id="tabMore" aria-pressed="false">More</button></div><nav id="linksRace"><button class="primary" id="enter">Choose circuit <span>→</span></button><button id="boardHome">World leaderboard <span>→</span></button><button id="practiceOpen">Practice <span>→</span></button><button id="editorOpen">Track editor <span>→</span></button></nav><nav id="linksDriver" hidden><button id="friendsNav">Friends <span>→</span></button><button id="garageOpen">Garage <span id="garageCount">4 / 77</span></button><button id="cosmeticNav">Cosmetics <span id="cosmeticNavCount">0 / 42</span></button></nav><nav id="linksMore" hidden><button id="achievementNav">Achievements <span id="achievementNavCount">0 / 0</span></button><button id="statsOpen">Statistics <span>→</span></button><button id="settingsOpen">Settings <span>→</span></button></nav><div class="home-stats"><div><b id="homeLevel">Level 1</b><span class="subtle small">Driver progress</span></div><div><b id="homeMasteries">0 / 33</b><span class="subtle small">Circuits mastered</span></div></div><div class="progress" style="margin-top:8px"><div id="homeXP" style="width:0%"></div></div></div><div class="home-side"><div class="home-art"><canvas id="homeArt" width="490" height="460" aria-label="Circuit and car preview"></canvas><div class="between"><div><b>Time attack</b><div class="small subtle">Original circuits · best-lap ghosts</div></div><span class="eyebrow" id="trackCount">33 tracks</span></div></div>
  <aside class="level-card" aria-label="Global level leaderboard"><div class="between"><h3>Level leaders</h3><button id="homeLevelBoard" class="small">View all →</button></div><p id="homeLevelStatus" class="small subtle" role="status">Loading levels…</p><div id="homeLevelRows"></div></aside></div></div></section>
-<section class="screen" id="picker" hidden><div class="panel picker-content"><div class="between picker-head"><div><div class="eyebrow">Time attack</div><h2>Choose circuit</h2></div><div class="row"><div class="small subtle" id="trackNumber">01 / 11</div></div></div><div class="cup-tabs"><button id="cupOrigins" aria-pressed="true">Origins Grand Prix <span id="originsProgress"></span></button><button id="cupVelocity" aria-pressed="false">Velocity Grand Prix <span id="velocityProgress"></span></button><button id="cupApex" aria-pressed="false">Apex Grand Prix <span id="apexProgress"></span></button><button id="cupCustom" aria-pressed="false">Custom</button></div><div id="cupLockNotice" class="notice" hidden></div><div id="lastResult" class="notice" hidden></div><div id="masteryBanner" class="mastery-banner"><b id="masteryBadge">◇ MASTERY</b><span id="masteryTarget"></span><span id="masteryReward"></span></div><div class="picker-layout"><div><div class="cycle"><button id="prev" aria-label="Previous circuit">‹</button><article class="track-card" id="trackCard"><canvas id="trackPreview" class="track-preview" width="700" height="340" aria-label="Circuit layout"></canvas><div class="track-info"><div class="between"><h3 id="trackName"></h3><span id="trackDifficulty" class="eyebrow"></span></div><p id="trackDesc" class="subtle small"></p><div class="small subtle"><span style="color:#198d9b">● Boost pads</span> &nbsp; <span style="color:#428b69">● Precision gates</span> &nbsp; <span style="color:#a37b2f">● Drift zones</span><span id="velocityLegend" hidden> &nbsp; <span style="color:#7560ca">● Nitro power</span> &nbsp; <span style="color:#ab771c">● Corner guides</span></span><span id="apexLegend" hidden> &nbsp; <span style="color:#b75d40">● Conveyor</span> &nbsp; <span style="color:#087f89">● Overdrive surface</span></span></div><div class="statgrid"><div><span>Personal best</span><b id="bestTime">—</b></div><div><span>Best rank</span><b id="bestRank">—</b></div><div><span>Distance</span><b id="trackLength">—</b></div></div><div id="wrPanel" hidden><div><div class="small subtle">World record · <span id="wrHolder">—</span></div><b id="wrTime">—</b></div><div class="row"><button id="wrWatch" hidden>▶ Watch WR</button><button id="wrViewButton">Leaderboard</button></div></div><p id="rankTarget" class="small subtle"></p><details class="rank-rules"><summary>Rank requirements</summary><p id="rankRulesText">D: below 52 · C: 52+ · B: 68+ · A: 83+ (pace 47/60, style 25/40 minimum). S: 94+ (pace 56/60, style 34/40 minimum), no impacts, and a perfect drift OR both precision gates + two clean sectors. Earlier grades are marked old. Velocity v1.58 uses new personal bests; old layout records remain archived. Distinct speed boosts stack, with diminishing gains on the strongest combinations.</p></details></div></article><button id="next" aria-label="Next circuit">›</button></div><div class="dots" id="dots"></div></div><aside class="mod-panel"><div class="mod-head"><h3>Modifiers</h3><span class="mod-tag">Offline only</span></div><p id="modUnlock"></p><div class="mod-list" id="modList"></div><div class="mod-foot"><div class="between"><b class="small" id="modCount">0 active</b><button id="modReset">Reset</button></div><p>Modified runs are just for fun. No times, style, records, XP or mastery are saved.</p></div></aside></div><p id="rankedPickerStatus" class="notice" hidden></p><div class="actions"><button id="back">Back</button><button id="newTrack">New track</button><button id="editTrack" hidden>Edit</button><button id="drive">Race offline</button><button id="rankedDrive" class="primary" hidden>Ranked race</button></div></div></section>
+<section class="screen" id="picker" hidden><div class="panel picker-content"><div class="between picker-head"><div><div class="eyebrow">Time attack</div><h2>Choose circuit</h2></div><div class="row"><div class="small subtle" id="trackNumber">01 / 11</div><button id="back">Back</button></div></div><div class="cup-tabs"><button id="cupOrigins" aria-pressed="true">Origins Grand Prix <span id="originsProgress"></span></button><button id="cupVelocity" aria-pressed="false">Velocity Grand Prix <span id="velocityProgress"></span></button><button id="cupApex" aria-pressed="false">Apex Grand Prix <span id="apexProgress"></span></button><button id="cupCustom" aria-pressed="false">Custom</button></div><div id="cupLockNotice" class="notice" hidden></div><div id="lastResult" class="notice" hidden></div><div id="masteryBanner" class="mastery-banner"><b id="masteryBadge">◇ MASTERY</b><span id="masteryTarget"></span><span id="masteryReward"></span></div><div class="picker-layout"><div><div class="cycle"><button id="prev" aria-label="Previous circuit">‹</button><article class="track-card" id="trackCard"><canvas id="trackPreview" class="track-preview" width="700" height="340" aria-label="Circuit layout"></canvas><div class="track-info"><div class="between"><h3 id="trackName"></h3><span id="trackDifficulty" class="eyebrow"></span></div><p id="trackDesc" class="subtle small"></p><div class="small subtle"><span style="color:#198d9b">● Boost pads</span> &nbsp; <span style="color:#428b69">● Precision gates</span> &nbsp; <span style="color:#a37b2f">● Drift zones</span><span id="velocityLegend" hidden> &nbsp; <span style="color:#7560ca">● Nitro power</span> &nbsp; <span style="color:#ab771c">● Corner guides</span></span><span id="apexLegend" hidden> &nbsp; <span style="color:#b75d40">● Conveyor</span> &nbsp; <span style="color:#087f89">● Overdrive surface</span></span></div><div class="statgrid"><div><span>Personal best</span><b id="bestTime">—</b></div><div><span>Best rank</span><b id="bestRank">—</b></div><div><span>Distance</span><b id="trackLength">—</b></div></div><div id="wrPanel" hidden><div><div class="small subtle">World record · <span id="wrHolder">—</span></div><b id="wrTime">—</b></div><div class="row"><button id="wrWatch" hidden>▶ Watch WR</button><button id="wrViewButton">Leaderboard</button></div></div><p id="rankTarget" class="small subtle"></p><details class="rank-rules"><summary>Rank requirements</summary><p id="rankRulesText">D: below 52 · C: 52+ · B: 68+ · A: 83+ (pace 47/60, style 25/40 minimum). S: 94+ (pace 56/60, style 34/40 minimum), no impacts, and a perfect drift OR both precision gates + two clean sectors. Earlier grades are marked old. Velocity v1.58 uses new personal bests; old layout records remain archived. Distinct speed boosts stack, with diminishing gains on the strongest combinations.</p></details></div></article><button id="next" aria-label="Next circuit">›</button></div><div class="dots" id="dots"></div></div><aside class="mod-panel"><div class="mod-head"><h3>Modifiers</h3><span class="mod-tag">Offline only</span></div><p id="modUnlock"></p><div class="mod-list" id="modList"></div><div class="mod-foot"><div class="between"><b class="small" id="modCount">0 active</b><button id="modReset">Reset</button></div><p>Modified runs are just for fun. No times, style, records, XP or mastery are saved.</p></div></aside></div><p id="rankedPickerStatus" class="notice" hidden></p><div class="actions"><button id="newTrack">New track</button><button id="editTrack" hidden>Edit</button><button id="drive">Race offline</button><button id="rankedDrive" class="primary" hidden>Ranked race</button></div></div></section>
 <section class="screen" id="online" hidden><div class="panel online-panel">
 <div class="between"><div><h2>Account settings</h2><p class="small subtle">Sign-in, username and cloud saves</p></div><button id="onlineBack">Back</button></div>
 <div id="onlineStatus" class="notice" hidden></div>
@@ -599,6 +606,7 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 <label>Email<input type="email" id="onlineEmail" autocomplete="email" placeholder="you@example.com"></label>
 <label>Password<input type="password" id="onlinePassword" autocomplete="current-password" placeholder="At least 8 characters"></label>
 <label>Username (for new accounts)<input id="onlineRegisterName" type="text" maxlength="20" autocomplete="username" placeholder="3–20 letters, numbers, underscores"></label>
+<div id="onlineCaptcha" class="captcha-panel" hidden><div id="onlineCaptchaWidget"></div><div class="between"><p id="onlineCaptchaStatus" class="small subtle" role="status"></p><button type="button" id="onlineCaptchaRetry">Retry check</button></div></div>
 <div class="row"><button class="primary" id="onlineSignIn">Sign in</button><button id="onlineSignUp">Create account</button><button id="onlineForgot">Forgot password</button></div>
 <p class="small subtle">Your email is private. Your public username, verified records and synced career level appear on leaderboards. Offline progress is not automatically submitted as a world record.</p>
 </div>
@@ -626,7 +634,7 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
  <div class="replay-view"><canvas id="replayCanvas" aria-label="Recorded race replay"></canvas><div class="replay-clock"><b id="replayTime">0.000s</b><span id="replayPace">REPLAY</span></div><div id="replayNotice" class="replay-notice">Loading verified replay…</div></div>
  <footer class="replay-footer"><div class="replay-seek"><span id="replayElapsed">0.000s</span><input id="replayScrub" type="range" min="0" max="1" value="0" step="0.01" aria-label="Replay position" disabled><span id="replayDuration">—</span></div><div class="replay-buttons"><button id="replayToggle" class="primary" disabled>Pause</button><button id="replayRestart" disabled>Restart</button><select id="replaySpeed" aria-label="Playback speed" disabled><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select><button id="replayCamera" disabled>Overview</button><span class="small subtle replay-note">Verified ghost playback</span></div></footer>
 </section>
-<section class="screen" id="practice" hidden><div class="panel picker-content"><div class="eyebrow">Driving academy</div><h2>Practice</h2><p class="subtle small">Learn each technique, then complete a checkpoint-verified lap. New mechanics unlock with their Grand Prix.</p><div id="lessonList" class="lesson-grid"></div><button id="practiceBack">Back</button></div></section>
+<section class="screen" id="practice" hidden><div class="panel picker-content"><div class="between"><div><div class="eyebrow">Driving academy</div><h2>Practice</h2></div><button id="practiceBack">Back</button></div><p class="subtle small">Learn each technique, then complete a checkpoint-verified lap. New mechanics unlock with their Grand Prix.</p><div id="lessonList" class="lesson-grid"></div></div></section>
 <section class="screen" id="garage" hidden><div class="panel garage-panel">
 <div class="between garage-heading"><div><h2>Garage</h2><p class="small subtle" id="garageProgress"></p></div><button id="garageBack">Back</button></div>
 <div class="garage-layout">
@@ -1224,7 +1232,7 @@ function unlockedIds(){return skins.filter(function(s){return s.test();}).map(fu
 function earnedSkins(before){var added=skins.filter(function(s){return !s.special&&s.test()&&before.indexOf(s.id)<0;}).map(function(s){return s.name;});rememberSkins();return added;}
 function taskLine(t){if(t.masteryTrack){var W=buildWorld(t.masteryTrack),r=records[W.def.name]||{};return time(r.time)+' / sub '+time(masteryTime(W));}return Math.min(t.goal,Math.max(0,Math.floor(t.get())))+' / '+t.goal;}
 function skinProgress(s){if(s.test())return 1;return s.tasks.reduce(function(v,t){return v+clamp(t.get()/t.goal,0,1);},0)/Math.max(1,s.tasks.length);}
-function show(id){if(id!=='cosmetic')fxPreviewStop();if(id!=='replay'&&replaySession)releaseReplay();['menu','picker','practice','garage','settings','statistics','results','pause','editor','cosmetic','achievements','online','board','levelBoard','replay','driver','friends'].forEach(function(k){byId(k).hidden=k!==id;});if(id!=='editor'&&edPointer!==null&&edPointer!==undefined)edEndPointer();touchSync();if(id&&touchEnabled)byId(id).scrollTop=0;if(id==='menu')home();if(id==='statistics')renderStatistics();if(id==='achievements')renderAchievements();}
+function show(id){if(id!=='online'&&(captchaWidget!=null||captchaRendering))captchaRemove();if(id!=='cosmetic')fxPreviewStop();if(id!=='replay'&&replaySession)releaseReplay();['menu','picker','practice','garage','settings','statistics','results','pause','editor','cosmetic','achievements','online','board','levelBoard','replay','driver','friends'].forEach(function(k){byId(k).hidden=k!==id;});if(id!=='editor'&&edPointer!==null&&edPointer!==undefined)edEndPointer();touchSync();if(id&&touchEnabled)byId(id).scrollTop=0;if(id==='menu')home();if(id==='statistics')renderStatistics();if(id==='achievements')renderAchievements();}
 function text(id,v){var node=byId(id);v=String(v);if(node.textContent!==v)node.textContent=v;}
 function pct(id,v){var p=Math.round(clamp(v,0,1)*100)+'%',el=byId(id);if(el.style.width!==p)el.style.width=p;}
 function round(ctx,x,y,w,h,r,color){r=Math.min(r,w/2,h/2);ctx.fillStyle=color;ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();ctx.fill();}
@@ -3313,12 +3321,98 @@ function renderOnlineAccount(){
  byId('onlineRecovery').hidden=!onlineRecovery;byId('onlineGoogleNameHint').hidden=!active||profile||!googleIdentity(onlineUser)||onlineRecovery;
  text('onlineNameDisplay',profile?onlineProfile.display_name:'Choose your player name');
  text('onlineEmailDisplay',active?onlineUser.email||'Signed in':'');
- text('onlineNavLabel',profile?onlineProfile.display_name:active?'Finish profile':'Sign in');cloudRender();
+ text('onlineNavLabel',profile?onlineProfile.display_name:active?'Finish profile':'Sign in');cloudRender();if(active||onlineRecovery){if(captchaWidget!=null||captchaRendering)captchaRemove();}else if(!byId('online').hidden)captchaWarm();
 }
 var accountFromDriver=false;function openOnline(){accountFromDriver=!byId('driver').hidden;
  show('online');renderOnlineAccount();onlineMessage('onlineStatus',onlineHosted()?'':'Use the official Car Sandbox website for ranked racing.');
  loadOnline().catch(function(e){onlineMessage('onlineStatus',onlineError(e));});uiSound();
 }
+// Turnstile is activated through a PUBLIC key in the security migration.
+// The matching secret is set only in Supabase Auth, which verifies the token.
+// Never keep a CAPTCHA response in a save, log, or persistent browser storage.
+var captchaKey=null,captchaConfigAt=0,captchaConfigTask=null,captchaScriptTask=null,captchaWidget=null,captchaToken='',captchaEpoch=0,captchaRendering=null,emailAuthBusy=false;
+function captchaStatus(s){text('onlineCaptchaStatus',s);}
+function captchaRemove(){
+ ++captchaEpoch;captchaToken='';captchaRendering=null;
+ if(captchaWidget!==null&&captchaWidget!==undefined&&window.turnstile){try{window.turnstile.remove(captchaWidget);}catch(e){}}
+ captchaWidget=null;
+ byId('onlineCaptcha').hidden=true;
+}
+function captchaReset(){
+ captchaToken='';
+ if(captchaWidget!==null&&window.turnstile){captchaStatus('Checking again…');try{window.turnstile.reset(captchaWidget);}catch(e){captchaRemove();captchaWarm();}}
+}
+function captchaConfig(api){
+ if(captchaKey!==null&&Date.now()-captchaConfigAt<30000)return Promise.resolve(captchaKey);
+ if(captchaConfigTask)return captchaConfigTask;
+ // An older database may not have the optional setup yet. Server-side Auth
+ // still enforces CAPTCHA if enabled there; the client never bypasses it.
+ if(!api||typeof api.rpc!=='function')return Promise.resolve('');
+ captchaConfigTask=Promise.resolve().then(function(){return api.rpc('cs_security_config');}).then(function(r){
+  if(r.error&&r.error.code!=='PGRST202'&&r.error.code!=='42883')throw Error('Could not load sign-in security settings. Try again.');
+  var key=r.error?'':String(r.data&&r.data.turnstile_site_key||'');
+  if(key&&!/^[A-Za-z0-9_-]{10,150}$/.test(key))throw Error('Sign-in security is misconfigured. Contact the game owner.');
+  if(captchaKey!==null&&key!==captchaKey)captchaRemove();
+  captchaKey=key;captchaConfigAt=Date.now();return key;
+ }).finally(function(){captchaConfigTask=null;});
+ return captchaConfigTask;
+}
+function captchaScript(){
+ if(window.turnstile&&window.turnstile.render)return Promise.resolve(window.turnstile);
+ if(captchaScriptTask)return captchaScriptTask;
+ captchaScriptTask=new Promise(function(resolve,reject){
+  var s=document.createElement('script'),done=false;
+  var timer=setTimeout(function(){finish(Error('Bot check took too long. Check your connection and retry.'));},15000);
+  function finish(err){if(done)return;done=true;clearTimeout(timer);s.onload=s.onerror=null;
+   if(err){if(s.remove)s.remove();reject(err);}else resolve(window.turnstile);
+  }
+  s.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';s.async=true;s.defer=true;
+  s.onload=function(){if(window.turnstile&&window.turnstile.render)finish();else finish(Error('Bot check unavailable. Retry.'));};
+  s.onerror=function(){finish(Error('Bot check blocked or unavailable. Allow Cloudflare Turnstile and retry.'));};
+  document.head.appendChild(s);
+ }).catch(function(e){captchaScriptTask=null;throw e;});
+ return captchaScriptTask;
+}
+function captchaVisible(){return !byId('online').hidden&&!onlineUser&&!onlineRecovery;}
+async function captchaPrepare(api,forSubmit){
+ var key=await captchaConfig(api);
+ if(!key){if(captchaWidget!==null||captchaRendering)captchaRemove();else byId('onlineCaptcha').hidden=true;return '';}
+ if(!captchaVisible()&&!forSubmit)return key;
+ byId('onlineCaptcha').hidden=false;
+ if(captchaWidget!==null)return key;
+ if(captchaRendering){await captchaRendering;return key;}
+ var epoch=++captchaEpoch;
+ captchaStatus('Loading security check…');
+ var work=captchaScript().then(function(ts){
+  if(epoch!==captchaEpoch||(!captchaVisible()&&!forSubmit))return;
+  var target=byId('onlineCaptchaWidget');
+  target.innerHTML='';
+  captchaWidget=ts.render('#onlineCaptchaWidget',{
+   sitekey:key,theme:'light',size:target.clientWidth<304?'compact':'normal',
+   'response-field':false,
+   callback:function(token){if(epoch===captchaEpoch){captchaToken=String(token||'');captchaStatus('Security check complete.');}},
+   'expired-callback':function(){if(epoch===captchaEpoch){captchaToken='';captchaStatus('Security check expired. Please try again.');}},
+   'timeout-callback':function(){if(epoch===captchaEpoch){captchaToken='';captchaStatus('Security check timed out. Please try again.');}},
+   'error-callback':function(){if(epoch===captchaEpoch){captchaToken='';captchaStatus('Security check unavailable. Retry or check your connection.');}}
+  });
+  if(captchaWidget===null||captchaWidget===undefined)throw Error('Could not start security check.');
+  if(!captchaToken)captchaStatus('Complete the security check, then continue.');
+ }).catch(function(e){if(epoch===captchaEpoch){captchaWidget=null;captchaStatus(onlineError(e));}throw e;});
+ captchaRendering=work;
+ try{await work;}finally{if(captchaRendering===work)captchaRendering=null;}
+ return key;
+}
+function captchaWarm(){
+ if(!onlineHosted()||!captchaVisible())return;
+ loadOnline().then(function(api){if(captchaVisible())return captchaPrepare(api,false);}).catch(function(e){if(captchaVisible()){byId('onlineCaptcha').hidden=false;captchaStatus(onlineError(e));}});
+}
+async function captchaForAuth(api){
+ var required=await captchaPrepare(api,true);
+ if(!required)return '';
+ if(!captchaToken)throw Error('Complete the security check above, then try again.');
+ var token=captchaToken;captchaToken='';return token;
+}
+
 function onlineLockButtons(lock,ids){ids.forEach(function(id){byId(id).disabled=lock;});}
 function usernameAllowed(name){
  if(!/^[A-Za-z0-9_]{3,20}$/.test(name))return false;
@@ -3330,7 +3424,7 @@ function usernameAllowed(name){
  return !parts.some(function(p){return short.test(p);});
 }
 async function onlineGoogleAuth(){
- if(googleStarting||onlineUser||onlineRecovery)return;
+ if(googleStarting||emailAuthBusy||onlineUser||onlineRecovery)return;
  if(!onlineHosted()){onlineMessage('onlineStatus','Google sign-in is available on the official Car Sandbox website.');return;}
  var ids=['onlineGoogle','onlineSignIn','onlineSignUp','onlineForgot'];
  googleStarting=true;onlineLockButtons(true,ids);onlineMessage('onlineStatus','Connecting to Google…');
@@ -3347,25 +3441,27 @@ async function onlineGoogleAuth(){
  finally{googleStarting=false;onlineLockButtons(false,ids);}
 }
 async function onlineAuth(kind){
+ if(emailAuthBusy||googleStarting||onlineUser||onlineRecovery)return;
  var email=String(byId('onlineEmail').value||'').trim(),password=String(byId('onlinePassword').value||'');
  var name=String(byId('onlineRegisterName').value||'').trim();
  if(!email){onlineMessage('onlineStatus','Enter your email.');return;}
  if(kind!=='reset'&&password.length<8){onlineMessage('onlineStatus','Use a password of at least 8 characters.');return;}
  if(kind==='signup'&&!/^[A-Za-z0-9_]{3,20}$/.test(name)){onlineMessage('onlineStatus','Choose a name of 3–20 letters, numbers or underscores.');return;}
  if(kind==='signup'&&!usernameAllowed(name)){onlineMessage('onlineStatus','Please choose a respectful, appropriate username.');return;}
- var ids=['onlineSignIn','onlineSignUp','onlineForgot','onlineGoogle'];onlineLockButtons(true,ids);onlineMessage('onlineStatus','Connecting…');
+ var ids=['onlineSignIn','onlineSignUp','onlineForgot','onlineGoogle'],usedCaptcha=false;emailAuthBusy=true;onlineLockButtons(true,ids);onlineMessage('onlineStatus','Connecting…');
  try{
-  var api=await loadOnline(),r;
-  if(kind==='signup'){r=await api.auth.signUp({email:email,password:password,options:{data:{display_name:name},emailRedirectTo:onlineRedirect()}});}
-  else if(kind==='reset')r=await api.auth.resetPasswordForEmail(email,{redirectTo:onlineRedirect()});
-  else r=await api.auth.signInWithPassword({email:email,password:password});
+  var api=await loadOnline(),r,token=await captchaForAuth(api);usedCaptcha=!!token;
+  var captchaOptions=token?{captchaToken:token}:{};
+  if(kind==='signup'){r=await api.auth.signUp({email:email,password:password,options:Object.assign({data:{display_name:name},emailRedirectTo:onlineRedirect()},captchaOptions)});}
+  else if(kind==='reset')r=await api.auth.resetPasswordForEmail(email,Object.assign({redirectTo:onlineRedirect()},captchaOptions));
+  else r=await api.auth.signInWithPassword({email:email,password:password,options:captchaOptions});
   if(r.error)throw r.error;
   byId('onlinePassword').value='';
   if(kind==='reset'){onlineMessage('onlineStatus','If an account exists, check your email for the reset link.');return;}
   if(r.data.session){await receiveOnlineSession(r.data.session);onlineMessage('onlineStatus',onlineProfile?'Signed in.':'Signed in. Choose your public username.');}
   else onlineMessage('onlineStatus','Check your email to confirm your account, then sign in.');
  }catch(e){onlineMessage('onlineStatus',onlineError(e));}
- finally{onlineLockButtons(false,ids);}
+ finally{emailAuthBusy=false;if(usedCaptcha)captchaReset();onlineLockButtons(false,ids);}
 }
 async function onlineSaveProfile(){
  var name=String(byId('onlineName').value||'').trim();
@@ -3901,7 +3997,7 @@ function cloudRender(){
 function cloudMessage(c,msg){if(c!==cloudState)return;c.message=msg;cloudRender();}
 function cloudQueue(){
  var c=cloudState;if(!c||c.mode!=='ready'||c.busy||!onlineUser||onlineUser.id!==c.user)return;
- clearTimeout(cloudTimer);cloudTimer=setTimeout(function(){cloudPush(false);},1800);
+ clearTimeout(cloudTimer);cloudTimer=setTimeout(function(){cloudPush(false);},Math.max(1800,(c.retryAt||0)-Date.now()));
 }
 function cloudActivate(c,revision,stamp,updatedAt){
  if(c!==cloudState)return;c.mode='ready';c.revision=revision;c.stamp=stamp;c.updatedAt=updatedAt||null;c.busy=false;
@@ -3947,6 +4043,7 @@ async function cloudRead(c,manual){
 }
 async function cloudPush(force){
  var c=cloudState;if(playing||!c||c.mode!=='ready'||c.busy||!onlineClient||!onlineUser||onlineUser.id!==c.user)return;
+ if((c.retryAt||0)>Date.now()){cloudMessage(c,'Cloud save cooling down; local progress is safe.');clearTimeout(cloudTimer);cloudTimer=setTimeout(function(){if(c===cloudState)cloudPush(false);},Math.max(1000,c.retryAt-Date.now()));return;}
  var entries=collectLocalSave(),stamp=cloudStamp(entries);
  if(c.revision>0&&stamp===c.stamp){if(force)await cloudRead(c,true);return;}
  if(!cloudEntriesValid(entries)){cloudMessage(c,'Local save is too large or invalid; export it from Settings instead.');return;}
@@ -3956,7 +4053,7 @@ async function cloudPush(force){
   if(c!==cloudState)return;if(r.error)throw r.error;
   var d=r.data||{};c.busy=false;
   if(d.status==='conflict'){c.mode='loading';await cloudRead(c,true);return;}
-  if(d.status==='rate_limited'){cloudMessage(c,'Waiting briefly to finish sync…');clearTimeout(cloudTimer);cloudTimer=setTimeout(function(){cloudPush(false);},4000);return;}
+  if(d.status==='rate_limited'){var delay=clamp(Number(d.retry_after)||4,4,60)*1000;c.retryAt=Date.now()+delay;cloudMessage(c,'Cloud save cooling down; local progress is safe.');clearTimeout(cloudTimer);cloudTimer=setTimeout(function(){if(c===cloudState)cloudPush(false);},delay);return;}c.retryAt=0;
   if(d.status!=='saved'||!finite(Number(d.revision)))throw Error('Invalid cloud response');
   c.revision=Number(d.revision);c.stamp=stamp;c.updatedAt=d.updated_at;c.mode='ready';cloudBind(c.user,c.revision,stamp);
   cloudMessage(c,'Cloud save synced · automatic backup enabled.');levelBoardAt=0;if(!byId('menu').hidden||!byId('levelBoard').hidden)refreshLevelBoard(true);
@@ -3987,7 +4084,7 @@ function bindOnlineUI(){
  byId('saveExport').onclick=exportLocalSave;byId('saveImport').onclick=function(){byId('saveFile').click();};byId('saveFile').onchange=function(){var f=this.files&&this.files[0];this.value='';importLocalSave(f);};
  var select=byId('boardCircuit');tracks.slice(0,officialNames.length).forEach(function(t,i){var opt=document.createElement('option');opt.value=String(i);opt.textContent=t.name;select.appendChild(opt);});
  byId('onlineBack').onclick=function(){if(accountFromDriver){accountFromDriver=false;driverProfile(socialReady(),'menu');}else show('menu');uiSound();};
- byId('onlineGoogle').onclick=onlineGoogleAuth;byId('onlineSignIn').onclick=function(){onlineAuth('login');};byId('onlineSignUp').onclick=function(){onlineAuth('signup');};byId('onlineForgot').onclick=function(){onlineAuth('reset');};
+ byId('onlineGoogle').onclick=onlineGoogleAuth;byId('onlineCaptchaRetry').onclick=function(){if(emailAuthBusy||googleStarting)return;captchaConfigAt=0;if(captchaWidget!==null)captchaReset();captchaWarm();};byId('onlineSignIn').onclick=function(){onlineAuth('login');};byId('onlineSignUp').onclick=function(){onlineAuth('signup');};byId('onlineForgot').onclick=function(){onlineAuth('reset');};
  byId('onlineRename').onclick=function(){onlineEditingName=true;byId('onlineName').value=onlineProfile.display_name;renderOnlineAccount();};byId('onlineCancelName').onclick=function(){onlineEditingName=false;renderOnlineAccount();};byId('cloudSync').onclick=cloudSyncNow;byId('cloudUseRemote').onclick=cloudChooseRemote;byId('cloudUseDevice').onclick=cloudChooseDevice;byId('onlineCreateProfile').onclick=onlineSaveProfile;byId('onlineLogOut').onclick=onlineSignOut;byId('onlineSetPassword').onclick=onlineUpdatePassword;
  byId('onlineBoard').onclick=function(){openLeaderboard(Math.max(0,onlineCircuit(tracks[selected])),'online');};byId('boardHome').onclick=function(){openLeaderboard(Math.max(0,onlineCircuit(tracks[selected])),'menu');};
  byId('wrViewButton').onclick=function(){openLeaderboard(onlineCircuit(tracks[selected]),'picker');};byId('rankedDrive').onclick=startRanked;
