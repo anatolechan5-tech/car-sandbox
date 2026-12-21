@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
-<title>Car Sandbox v1.90</title>
+<title>Car Sandbox v1.91</title>
 <meta name="claude:search" content="A top-down arcade drift racer for the browser. Drive time-attack laps on eleven built-in circuits, practise techniques in the driving academy, unlock car liveries, and build, save and race your own circuits in the track editor. Light, minimal 2D look in the style of classic top-down drift games.">
 <style>
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden}body{display:flex;padding:clamp(7px,2vw,24px);background:#e6e9ed;font:14px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#25323e}main{position:relative;flex:1;min-width:0;min-height:0;overflow:hidden;border-radius:14px;border:1px solid #a8b1bc;background:#f6f7f8;box-shadow:0 8px 30px #21334815}canvas{display:block}#game{width:100%;height:100%}button,select,input{font:inherit}button{border:1px solid #c6ced6;background:#fff;border-radius:8px;padding:11px 16px;color:#283743;cursor:pointer;font-weight:650;transition:background .16s,transform .16s,border-color .16s}button:hover:not(:disabled){background:#eef2f5;border-color:#8493a2;transform:translateY(-1px)}button:active:not(:disabled){transform:translateY(1px)}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #26879b;outline-offset:3px}button:disabled{cursor:not-allowed;opacity:.48}button.primary{background:#263745;border-color:#263745;color:#fff}button.primary:hover:not(:disabled){background:#405464}.subtle{color:#697987;line-height:1.5}.small{font-size:12px}.screen{position:absolute;inset:0;background:#f7f8fa;display:flex;align-items:center;justify-content:center;overflow:auto;padding:18px}.screen[hidden],[hidden]{display:none!important}.panel{width:min(100%,880px);max-height:100%;overflow:auto;padding:12px 4px;animation:appear .22s ease both}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#657888;font-weight:750}h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,6vw,64px);letter-spacing:-.065em;font-weight:800;line-height:.98}h2{font-size:27px;letter-spacing:-.035em}h3{font-size:17px}.row{display:flex;align-items:center;gap:10px}.between{display:flex;align-items:center;justify-content:space-between;gap:10px}.stack{display:grid;gap:12px}.home{display:grid;grid-template-columns:minmax(240px,1fr) minmax(260px,1fr);gap:35px;align-items:center}.home nav{display:grid;gap:9px;margin-top:24px}.home nav button{text-align:left;display:flex;justify-content:space-between;align-items:center;padding:15px 17px}.home-art{background:#fff;border:1px solid #dce2e7;border-radius:15px;padding:16px;position:relative;overflow:hidden}.home-art canvas{width:100%;aspect-ratio:1.05}.home-art .between{border-top:1px solid #e6eaee;padding-top:12px}.home-stats{display:flex;gap:16px;align-items:center;margin-top:14px;font-variant-numeric:tabular-nums}.home-stats b{display:block;font-size:17px}.progress{height:5px;background:#e1e6eb;border-radius:9px;overflow:hidden}.progress>div{height:100%;background:#368e9c;transition:width .15s}.picker-content{width:min(100%,760px)}.picker-head{margin-bottom:12px}.cycle{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:12px;align-items:center}.cycle>button{height:50px;font-size:24px;padding:0}.track-card{border:1px solid #d5dde4;border-radius:14px;background:white;overflow:hidden;animation:appear .21s ease both}.track-preview{width:100%;height:clamp(170px,34vh,330px);background:#f1f3f5}.track-info{padding:15px 18px;display:grid;gap:8px}.track-info h3{font-size:23px;letter-spacing:-.04em}.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-top:10px;border-top:1px solid #e5e9ed}.statgrid>div{padding:3px 0}.statgrid b{display:block;font-size:16px;font-variant-numeric:tabular-nums}.statgrid span{font-size:11px;color:#667787}.dots{display:flex;justify-content:center;gap:6px;margin:12px 0}.dots button{border:0;width:9px;height:9px;padding:0;background:#cbd3db;border-radius:50%;transform:none}.dots button.active{background:#374b5e;width:22px;border-radius:6px}.actions{display:flex;gap:9px}.actions .primary{flex:1}.notice{border:1px solid #c3dce0;background:#eaf5f5;border-radius:9px;padding:10px 13px;color:#1c6470;font-weight:650;margin:0 0 10px;line-height:1.4}.garage-layout{display:grid;grid-template-columns:minmax(210px,.85fr) minmax(250px,1.15fr);gap:15px}.garage-show{background:white;border:1px solid #d7dfe6;border-radius:14px;padding:14px;display:grid;gap:9px;align-content:start}.garage-show canvas{width:100%;height:230px;background:#f3f5f7;border-radius:10px}.skin-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:49vh;overflow:auto;padding:2px}.skin-option{text-align:left;padding:9px;display:flex;gap:9px;align-items:center;min-height:60px}.skin-option.active{border:2px solid #368e9c;background:#e9f3f4}.skin-option.locked{color:#75818c}.swatch{height:39px;width:24px;flex:none;border-radius:7px;border:2px solid #25323e44;box-shadow:inset 0 0 0 2px #ffffff55}.skin-option small{display:block;font-weight:400;font-size:11px;color:#6c7a88;margin-top:3px}.selects{display:grid;grid-template-columns:1fr 1fr;gap:8px}.selects label{display:grid;gap:4px;color:#607180;font-size:12px}select{width:100%;padding:8px;background:white;border:1px solid #c5cfd8;border-radius:7px;color:#283743}.settings-panel{max-width:470px}.setting{display:grid;gap:8px;padding:13px 0;border-top:1px solid #e0e5e9}.setting .row>button{flex:1}.setting button[aria-pressed=true]{background:#dcecef;border-color:#408e98}.setting input[type=range]{width:100%;accent-color:#368e9c}.setting input[type=checkbox]{accent-color:#368e9c}.lesson-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}.lesson-grid button{text-align:left;padding:12px}.lesson-grid small{display:block;font-weight:400;font-size:12px;color:#687888;margin-top:4px;line-height:1.4}.result-panel{width:min(100%,600px);display:grid;gap:14px}.result-main{background:#fff;border:1px solid #d4dce3;border-radius:14px;padding:20px}.grade{font-size:84px;font-weight:850;letter-spacing:-.06em;color:#2b7984;line-height:1}.result-time{font-size:34px;font-weight:750;letter-spacing:-.04em;white-space:nowrap;font-variant-numeric:tabular-nums}.rankbar{margin:10px 0}.result-events{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}.result-events div{background:#eef2f4;border-radius:8px;padding:9px}.result-events b{display:block;font-size:18px}.hud{position:absolute;pointer-events:none;user-select:none}.hud-card{background:#ffffffeb;border:1px solid #cfd7df;border-radius:10px;box-shadow:0 2px 9px #2c3a4610;padding:9px 12px}.hud h3{font-size:12px;letter-spacing:.02em}.hud small{font-size:11px;color:#617383}#raceHUD{top:12px;right:12px;text-align:right;min-width:145px}#clock{font-size:25px;font-weight:750;font-variant-numeric:tabular-nums;letter-spacing:-.04em}#raceStatus{color:#5a6d7d;font-size:12px;margin-top:2px}#mapHUD{top:12px;left:12px;width:158px;padding:9px}#mini{width:138px;height:105px;margin:5px 0}#mapProgress{font-size:10px;color:#5f7281}#styleHUD{bottom:12px;left:12px;width:178px}#styleScore{font-size:23px;font-weight:750;font-variant-numeric:tabular-nums}#styleInfo{font-size:11px;color:#657684}#nitroHUD{right:12px;bottom:12px;width:150px}#nitroLabel{font-size:10px;font-weight:750;letter-spacing:.035em}#nitroPct{font-size:22px;font-weight:750;font-variant-numeric:tabular-nums}#nitroFill{background:#0b9caa}#hintHUD{top:12px;left:12px;width:min(330px,49%);line-height:1.4}#lessonHint{margin-top:4px;color:#526574;font-size:12px}#centerHUD{top:17%;left:50%;transform:translateX(-50%);text-align:center;max-width:70%;font-size:12px;font-weight:700;letter-spacing:.04em;color:#2d4355;text-shadow:0 1px 5px white}#centerBig{font-size:42px;font-weight:850;letter-spacing:-.05em;line-height:1.12}#boostHUD{bottom:13px;left:50%;transform:translateX(-50%);width:min(200px,33%);text-align:center;color:#1c617a;font-weight:750;font-size:11px}#boostFill{background:#358daa}#driftHUD{position:absolute;left:50%;top:70%;transform:translate(-50%,-50%);width:124px;pointer-events:none;text-align:center;color:#794d18;font-size:10px;font-weight:800;letter-spacing:.04em;text-shadow:0 1px 4px white}#driftBar{height:7px;border-radius:6px;background:#c1cbd3;position:relative;margin-top:5px;border:1px solid #fff;overflow:hidden}#driftFill{height:100%;background:#b48738}#driftPerfect{position:absolute;left:66.4%;width:13.9%;height:100%;top:0;background:#50a3db}#driftHUD.perfect{color:#1576a8}#driftHUD.perfect #driftFill{background:#248cc6}.pause-box{width:min(370px,100%);display:grid;gap:9px;background:white;border:1px solid #d7dfe5;border-radius:14px;padding:22px}#pause{background:#e6ebefbe;backdrop-filter:blur(3px)}#error{position:absolute;bottom:8px;left:8px;right:8px;padding:8px;background:#fff5db;color:#7d3c17;border-radius:6px;z-index:30;font-size:12px}kbd{display:inline-block;border:1px solid #cbd3da;border-bottom-width:2px;background:#fff;padding:2px 4px;border-radius:4px;font:11px system-ui}
@@ -331,7 +331,7 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 @media(prefers-reduced-motion:reduce){#driver .creator-banner *,#driver .creator-banner:after,#driver .creator-banner .initials:before{animation:none!important}}
 #driver .creator-banner.still *,#driver .creator-banner.still:after,#driver .creator-banner.still .initials:before{animation:none!important}
 
-/* v1.90: results diagnostics and public career-level leaderboard */
+/* v1.91: results diagnostics and public career-level leaderboard */
 .home-side{display:grid;gap:10px;min-width:0}
 .home-side .home-art{padding:12px}
 .home-side .home-art canvas{width:100%;height:auto;max-height:clamp(140px,34vh,330px);object-fit:contain;background:#f1f3f5}
@@ -361,13 +361,13 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 @media(max-width:520px){.level-row{grid-template-columns:24px minmax(0,1fr) 53px 73px;gap:4px;padding:8px 7px;font-size:12px}}
 @media(max-height:620px) and (min-width:691px){.home-side .home-art canvas{max-height:170px}.home-side .home-art .between{padding-top:6px}.level-mini-row{padding:4px 3px}}
 
-/* v1.90: optional social sign-in, same white account design. */
+/* v1.91: optional social sign-in, same white account design. */
 .google-login{display:flex;align-items:center;justify-content:center;min-height:42px;width:100%;font-weight:650;color:#263746;border:1px solid #aebdc8;background:#fff;border-radius:8px}
 .google-login:hover:not(:disabled){background:#f1f5f7;border-color:#8095a4}
 .auth-divider{display:flex;align-items:center;gap:10px;color:#687c89;font-size:11px;margin:0 0 2px}
 .auth-divider:before,.auth-divider:after{content:'';height:1px;flex:1;background:#dce3e7}
 #onlineGoogleNameHint{line-height:1.45;margin:-2px 0 0}
-/* v1.90: responsive mobile shell and dedicated touch driving controls. */
+/* v1.91: responsive mobile shell and dedicated touch driving controls. */
 #touchControls{position:absolute;left:0;right:0;bottom:0;z-index:5;pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:none;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:end;gap:8px;padding:8px 10px 10px}
 #touchControls[hidden]{display:none!important}
 .touch-steer,.touch-pedals,.touch-tools{display:grid;gap:7px;pointer-events:none}
@@ -581,20 +581,29 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 #touchEscape{position:absolute;left:50%;bottom:56px;transform:translateX(-50%);z-index:5;font-size:12px;font-weight:750;padding:10px 15px;min-height:44px;background:#f8fafbf2;border-color:#b3bec8;touch-action:manipulation}
 #touchEscape:hover,#touchEscape:active{transform:translateX(-50%)}
 
-/* v1.90: bot-check panel follows the existing white account UI. */
+/* v1.91: bot-check panel follows the existing white account UI. */
 .captcha-panel{display:grid;gap:7px;padding:8px;background:#f2f5f7;border:1px solid #d6dfe5;border-radius:8px;min-width:0}
 #onlineCaptchaWidget{min-width:0;max-width:100%;display:flex;justify-content:flex-start;overflow:hidden}
 #onlineCaptchaRetry{font-size:11px;padding:7px 9px;white-space:nowrap}
 #onlineCaptchaStatus{min-width:0}
 #picker .picker-head .row{flex-wrap:nowrap;flex-shrink:0}
 @media(max-width:690px){#picker .picker-head h2{font-size:20px}#picker .picker-head .row{gap:5px}#picker #back{padding:8px 10px}}
+/* v1.91: custom controls use the same compact settings card as other options. */
+.keybind-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.keybind-row{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0;padding:5px 7px;border:1px solid #d9e0e5;border-radius:7px;background:#f5f7f8}
+.keybind-row span{font-size:12px;color:#425361;min-width:0}
+.keybind-row button{font-size:12px;font-weight:750;padding:7px 9px;min-width:83px;max-width:55%;overflow-wrap:anywhere;min-height:34px}
+.keybind-row button[aria-pressed="true"]{background:#243644;color:#fff;border-color:#243644}
+.keybind-feedback{min-height:28px;align-items:center}.keybind-feedback p{margin:0;min-width:0}
+#bindCancel{flex:none;padding:7px 10px}
+@media(max-width:520px){.keybind-grid{grid-template-columns:1fr}.keybind-row button{min-width:112px;min-height:38px}}
 </style>
 </head>
 <body><main id="gameRoot">
 <canvas id="game" aria-label="Driving circuit"></canvas>
 <section class="screen" id="driver" hidden><div class="panel social-panel"><div class="between"><h2>Driver profile</h2><button id="driverBack">Back</button></div><p class="small subtle" id="driverStatus" role="status"></p><div id="driverContent"></div></div></section>
 <section class="screen" id="friends" hidden><div class="panel social-panel"><div class="between"><h2>Friends</h2><button id="friendsBack">Back</button></div><div class="row"><input type="search" id="friendSearch" maxlength="20" placeholder="Find a driver by username" aria-label="Username"><button class="primary" id="friendFind">Search</button><button id="friendClear">Clear search</button></div><p class="small subtle" id="friendStatus" role="status"></p><div id="friendsContent"></div></div></section>
-<section class="screen" id="menu"><div class="panel home"><div><div class="eyebrow">Arcade driving · v1.90</div><h1>Car<br>Sandbox</h1><p class="subtle" style="margin-top:12px">Master the line. Chain the drift. Chase your best.</p><button id="myDriver"><b>My profile</b><span id="onlineNavLabel">Sign in</span><span>→</span></button><div class="menu-group"><button id="tabRace" aria-pressed="true">Race</button><button id="tabDriver" aria-pressed="false">Driver</button><button id="tabMore" aria-pressed="false">More</button></div><nav id="linksRace"><button class="primary" id="enter">Choose circuit <span>→</span></button><button id="boardHome">World leaderboard <span>→</span></button><button id="practiceOpen">Practice <span>→</span></button><button id="editorOpen">Track editor <span>→</span></button></nav><nav id="linksDriver" hidden><button id="friendsNav">Friends <span>→</span></button><button id="garageOpen">Garage <span id="garageCount">4 / 77</span></button><button id="cosmeticNav">Cosmetics <span id="cosmeticNavCount">0 / 42</span></button></nav><nav id="linksMore" hidden><button id="achievementNav">Achievements <span id="achievementNavCount">0 / 0</span></button><button id="statsOpen">Statistics <span>→</span></button><button id="settingsOpen">Settings <span>→</span></button></nav><div class="home-stats"><div><b id="homeLevel">Level 1</b><span class="subtle small">Driver progress</span></div><div><b id="homeMasteries">0 / 33</b><span class="subtle small">Circuits mastered</span></div></div><div class="progress" style="margin-top:8px"><div id="homeXP" style="width:0%"></div></div></div><div class="home-side"><div class="home-art"><canvas id="homeArt" width="490" height="460" aria-label="Circuit and car preview"></canvas><div class="between"><div><b>Time attack</b><div class="small subtle">Original circuits · best-lap ghosts</div></div><span class="eyebrow" id="trackCount">33 tracks</span></div></div>
+<section class="screen" id="menu"><div class="panel home"><div><div class="eyebrow">Arcade driving · v1.91</div><h1>Car<br>Sandbox</h1><p class="subtle" style="margin-top:12px">Master the line. Chain the drift. Chase your best.</p><button id="myDriver"><b>My profile</b><span id="onlineNavLabel">Sign in</span><span>→</span></button><div class="menu-group"><button id="tabRace" aria-pressed="true">Race</button><button id="tabDriver" aria-pressed="false">Driver</button><button id="tabMore" aria-pressed="false">More</button></div><nav id="linksRace"><button class="primary" id="enter">Choose circuit <span>→</span></button><button id="boardHome">World leaderboard <span>→</span></button><button id="practiceOpen">Practice <span>→</span></button><button id="editorOpen">Track editor <span>→</span></button></nav><nav id="linksDriver" hidden><button id="friendsNav">Friends <span>→</span></button><button id="garageOpen">Garage <span id="garageCount">4 / 77</span></button><button id="cosmeticNav">Cosmetics <span id="cosmeticNavCount">0 / 42</span></button></nav><nav id="linksMore" hidden><button id="achievementNav">Achievements <span id="achievementNavCount">0 / 0</span></button><button id="statsOpen">Statistics <span>→</span></button><button id="settingsOpen">Settings <span>→</span></button></nav><div class="home-stats"><div><b id="homeLevel">Level 1</b><span class="subtle small">Driver progress</span></div><div><b id="homeMasteries">0 / 33</b><span class="subtle small">Circuits mastered</span></div></div><div class="progress" style="margin-top:8px"><div id="homeXP" style="width:0%"></div></div></div><div class="home-side"><div class="home-art"><canvas id="homeArt" width="490" height="460" aria-label="Circuit and car preview"></canvas><div class="between"><div><b>Time attack</b><div class="small subtle">Original circuits · best-lap ghosts</div></div><span class="eyebrow" id="trackCount">33 tracks</span></div></div>
  <aside class="level-card" aria-label="Global level leaderboard"><div class="between"><h3>Level leaders</h3><button id="homeLevelBoard" class="small">View all →</button></div><p id="homeLevelStatus" class="small subtle" role="status">Loading levels…</p><div id="homeLevelRows"></div></aside></div></div></section>
 <section class="screen" id="picker" hidden><div class="panel picker-content"><div class="between picker-head"><div><div class="eyebrow">Time attack</div><h2>Choose circuit</h2></div><div class="row"><div class="small subtle" id="trackNumber">01 / 11</div><button id="back">Back</button></div></div><div class="cup-tabs"><button id="cupOrigins" aria-pressed="true">Origins Grand Prix <span id="originsProgress"></span></button><button id="cupVelocity" aria-pressed="false">Velocity Grand Prix <span id="velocityProgress"></span></button><button id="cupApex" aria-pressed="false">Apex Grand Prix <span id="apexProgress"></span></button><button id="cupCustom" aria-pressed="false">Custom</button></div><div id="cupLockNotice" class="notice" hidden></div><div id="lastResult" class="notice" hidden></div><div id="masteryBanner" class="mastery-banner"><b id="masteryBadge">◇ MASTERY</b><span id="masteryTarget"></span><span id="masteryReward"></span></div><div class="picker-layout"><div><div class="cycle"><button id="prev" aria-label="Previous circuit">‹</button><article class="track-card" id="trackCard"><canvas id="trackPreview" class="track-preview" width="700" height="340" aria-label="Circuit layout"></canvas><div class="track-info"><div class="between"><h3 id="trackName"></h3><span id="trackDifficulty" class="eyebrow"></span></div><p id="trackDesc" class="subtle small"></p><div class="small subtle"><span style="color:#198d9b">● Boost pads</span> &nbsp; <span style="color:#428b69">● Precision gates</span> &nbsp; <span style="color:#a37b2f">● Drift zones</span><span id="velocityLegend" hidden> &nbsp; <span style="color:#7560ca">● Nitro power</span> &nbsp; <span style="color:#ab771c">● Corner guides</span></span><span id="apexLegend" hidden> &nbsp; <span style="color:#b75d40">● Conveyor</span> &nbsp; <span style="color:#087f89">● Overdrive surface</span></span></div><div class="statgrid"><div><span>Personal best</span><b id="bestTime">—</b></div><div><span>Best rank</span><b id="bestRank">—</b></div><div><span>Distance</span><b id="trackLength">—</b></div></div><div id="wrPanel" hidden><div><div class="small subtle">World record · <span id="wrHolder">—</span></div><b id="wrTime">—</b></div><div class="row"><button id="wrWatch" hidden>▶ Watch WR</button><button id="wrViewButton">Leaderboard</button></div></div><p id="rankTarget" class="small subtle"></p><details class="rank-rules"><summary>Rank requirements</summary><p id="rankRulesText">D: below 52 · C: 52+ · B: 68+ · A: 83+ (pace 47/60, style 25/40 minimum). S: 94+ (pace 56/60, style 34/40 minimum), no impacts, and a perfect drift OR both precision gates + two clean sectors. Earlier grades are marked old. Velocity v1.58 uses new personal bests; old layout records remain archived. Distinct speed boosts stack, with diminishing gains on the strongest combinations.</p></details></div></article><button id="next" aria-label="Next circuit">›</button></div><div class="dots" id="dots"></div></div><aside class="mod-panel"><div class="mod-head"><h3>Modifiers</h3><span class="mod-tag">Offline only</span></div><p id="modUnlock"></p><div class="mod-list" id="modList"></div><div class="mod-foot"><div class="between"><b class="small" id="modCount">0 active</b><button id="modReset">Reset</button></div><p>Modified runs are just for fun. No times, style, records, XP or mastery are saved.</p></div></aside></div><p id="rankedPickerStatus" class="notice" hidden></p><div class="actions"><button id="newTrack">New track</button><button id="editTrack" hidden>Edit</button><button id="drive">Race offline</button><button id="rankedDrive" class="primary" hidden>Ranked race</button></div></div></section>
 <section class="screen" id="online" hidden><div class="panel online-panel">
@@ -674,7 +683,7 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 <h3>Career</h3><div id="statsCareer" class="stats-grid"></div>
 <h3>Driving techniques</h3><div id="statsTechniques" class="stats-grid"></div><p class="small subtle stats-note">Drifts, impacts, nitro links, boost zones and clean sectors are tracked from v1.48; new Velocity techniques from v1.51. Completed laps only.</p>
 <h3>Origins Grand Prix records</h3><div id="statsTracks" class="stats-records"></div><h3>Velocity Grand Prix records</h3><div id="statsVelocity" class="stats-records"></div><h3>Apex Grand Prix records</h3><div id="statsApex" class="stats-records"></div><div id="statsCustomWrap" hidden><h3>Custom circuit records</h3><div id="statsCustom" class="stats-records"></div></div>
-</div></div></section><section class="screen" id="settings" hidden><div class="panel settings-panel"><div class="between" style="margin-bottom:14px"><h2>Settings</h2><button id="settingsBack">Back</button></div><div class="setting"><b>Driving controls</b><div class="row"><button id="arrows">Arrow keys</button><button id="wasd">WASD</button></div><p id="controlHint" class="small subtle"></p>
+</div></div></section><section class="screen" id="settings" hidden><div class="panel settings-panel"><div class="between" style="margin-bottom:14px"><h2>Settings</h2><button id="settingsBack">Back</button></div><div class="setting"><b>Driving controls</b><div class="row"><button id="arrows">Arrow keys</button><button id="wasd">WASD</button></div><p class="small subtle">Choose a preset to reset all keys, or select an individual action to change it.</p><div class="keybind-grid"><div class="keybind-row"><span>Accelerate</span><button type="button" id="bindKey0" aria-pressed="false"></button></div><div class="keybind-row"><span>Brake / reverse</span><button type="button" id="bindKey1" aria-pressed="false"></button></div><div class="keybind-row"><span>Steer left</span><button type="button" id="bindKey2" aria-pressed="false"></button></div><div class="keybind-row"><span>Steer right</span><button type="button" id="bindKey3" aria-pressed="false"></button></div><div class="keybind-row"><span>Drift</span><button type="button" id="bindKey4" aria-pressed="false"></button></div><div class="keybind-row"><span>Nitro</span><button type="button" id="bindKey5" aria-pressed="false"></button></div><div class="keybind-row"><span>Restart race</span><button type="button" id="bindKey6" aria-pressed="false"></button></div><div class="keybind-row"><span>Toggle camera</span><button type="button" id="bindKey7" aria-pressed="false"></button></div><div class="keybind-row"><span>Pause / resume</span><button type="button" id="bindKey8" aria-pressed="false"></button></div></div><div class="between keybind-feedback"><p id="bindStatus" class="small subtle" role="status" aria-live="polite">Select a key to change it.</p><button id="bindCancel" type="button" hidden>Cancel</button></div><p id="controlHint" class="small subtle"></p>
 <label>Input mode<select id="touchMode"><option value="auto">Automatic (detect touchscreen)</option><option value="touch">Touch controls</option><option value="keyboard">Keyboard only</option></select></label>
 <label>Touch acceleration<select id="touchThrottle"><option value="toggle">Tap to hold (two-thumb mode)</option><option value="hold">Hold Gas manually</option></select></label>
 <p id="touchHelp" class="small subtle"></p></div><div class="setting"><label class="between"><b>Sound volume</b><span id="volumeText">65%</span></label><input type="range" id="volume" min="0" max="100" step="5"><label><input type="checkbox" id="soundToggle"> Engine and effects</label></div><div class="setting"><b>Camera</b><select id="cameraMode"><option value="follow">Cinematic follow</option><option value="wide">Full circuit</option></select><label><input type="checkbox" id="introToggle"> Cinematic race introduction</label></div><div class="setting"><label for="styleSide"><b>Style bar position</b></label><select id="styleSide"><option value="right">Right</option><option value="left">Left</option></select></div><div class="setting"><b>Visuals</b><select id="quality"><option value="standard">Standard effects</option><option value="low">Lightweight (Chromebook)</option><option value="high">High quality effects</option></select><label>Ghosts<select id="ghostMode"><option value="off">Off</option><option value="pb">Personal best</option><option value="wr">World record</option><option value="both">Both (blue PB, violet WR)</option></select></label><input type="checkbox" id="ghostToggle" hidden aria-hidden="true"><label><input type="checkbox" id="ghostNamesToggle"> Show ghost usernames</label><label><input type="checkbox" id="motionToggle"> Screen-space boost effects</label></div><div class="setting"><b>Accessibility</b><label><input type="checkbox" id="collisionToggle"> High-contrast collision indicator</label><p class="small subtle">Tint the car red and show a contact label on wall impacts or scrapes, even with screen effects disabled.</p></div><div class="setting"><b>Local save</b><div class="row"><button id="saveExport">Export save</button><button id="saveImport">Import save</button><input id="saveFile" type="file" accept=".json,application/json" hidden></div><p class="small subtle">Transfer your local progress, skins, settings and custom tracks to another browser or the new website. Online records stay on your account.</p><p id="saveStatus" class="small subtle" hidden></p></div></div></section>
@@ -714,7 +723,7 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 <div class="touch-pedals"><button type="button" id="touchDrift" aria-pressed="false">DRIFT</button><button type="button" id="touchNitro" aria-pressed="false">NITRO</button><button type="button" id="touchBrake" aria-pressed="false">BRAKE</button><button type="button" id="touchGas" aria-pressed="false">GAS<span id="touchGasState">TAP TO HOLD</span></button></div>
 </div>
 <button id="touchEscape" type="button" aria-label="Pause race" hidden>Ⅱ Pause</button>
-<section class="screen" id="pause" hidden><div class="pause-box"><h2>Paused</h2><p id="pauseMode" class="notice small" hidden></p><p class="small subtle keyboard-pause-hint"><kbd>R</kbd> Restart · <kbd>M</kbd> Toggle camera · <kbd>Esc</kbd> Resume</p><p class="small subtle touch-pause-hint">Your touch inputs have been released. Tap Gas again after resuming.</p><button class="primary" id="resume">Resume</button><button id="restart">Restart run</button><button id="quit">Return to menu</button></div></section>
+<section class="screen" id="pause" hidden><div class="pause-box"><h2>Paused</h2><p id="pauseMode" class="notice small" hidden></p><p class="small subtle keyboard-pause-hint"><kbd id="pauseRestartKey">R</kbd> Restart · <kbd id="pauseResumeKey">Esc</kbd> Resume</p><p class="small subtle touch-pause-hint">Your touch inputs have been released. Tap Gas again after resuming.</p><button class="primary" id="resume">Resume</button><button id="restart">Restart run</button><button id="quit">Return to menu</button></div></section>
 <div id="error">The game is loading. If this stays visible, JavaScript did not start. Download the file and open it directly in Chrome.</div><noscript><div style="position:absolute;bottom:46px;left:8px;right:8px;background:white;padding:10px;z-index:40">JavaScript is disabled or blocked. Open the downloaded HTML directly in Chrome with JavaScript enabled.</div></noscript>
 </main>
 <script>
@@ -746,11 +755,79 @@ function write(key,v){try{localStorage.setItem(key,JSON.stringify(v));if(cloudSt
 function obj(v){return v&&typeof v==='object'&&!Array.isArray(v)?v:{};}
 function finite(v){return typeof v==='number'&&isFinite(v);}
 function time(ms){if(!finite(ms)||ms<0)return '—';ms=Math.floor(ms);return Math.floor(ms/60000)+':'+('0'+Math.floor(ms/1000)%60).slice(-2)+'.'+('00'+ms%1000).slice(-3);}
+// Key codes are physical keyboard positions. Only six digital race actions
+// are sent to the ranked verifier; the choice of physical key never affects it.
+var BIND_ACTIONS=['Accelerate','Brake / reverse','Steer left','Steer right','Drift','Nitro','Restart race','Toggle camera','Pause / resume'];
+var BIND_ARROW=['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space','ShiftLeft','KeyR','KeyM','Escape'];
+var BIND_WASD=['KeyW','KeyS','KeyA','KeyD','Space','ShiftLeft','KeyR','KeyM','Escape'];
+var bindCapture=-1;
+function bindableCode(code){
+ return typeof code==='string'&&/^(Key[A-Z]|Digit[0-9]|Arrow(Up|Down|Left|Right)|Numpad([0-9]|Add|Subtract|Multiply|Divide|Decimal|Enter|Equal)|Space|Shift(Left|Right)|Control(Left|Right)|Alt(Left|Right)|Escape|Enter|Backspace|Delete|Insert|Home|End|PageUp|PageDown|Minus|Equal|Backquote|BracketLeft|BracketRight|Backslash|Semicolon|Quote|Comma|Period|Slash|IntlBackslash|IntlRo|IntlYen|F[2346789]|F10)$/.test(code);
+}
+function validBindings(arr){
+ return Array.isArray(arr)&&arr.length===BIND_ACTIONS.length&&arr.every(function(code,i){return bindableCode(code)&&(code!=='Escape'||i===8)&&arr.indexOf(code)===i;});
+}
+function activeBindings(){return options.controls==='custom'?options.bindings:options.controls==='wasd'?BIND_WASD:BIND_ARROW;}
+function bindName(code){
+ var names={ArrowUp:'↑ Up',ArrowDown:'↓ Down',ArrowLeft:'← Left',ArrowRight:'→ Right',Space:'Space',ShiftLeft:'Left Shift',ShiftRight:'Right Shift',ControlLeft:'Left Ctrl',ControlRight:'Right Ctrl',AltLeft:'Left Alt',AltRight:'Right Alt',Escape:'Esc',Backquote:'`',Minus:'-',Equal:'=',BracketLeft:'[',BracketRight:']',Backslash:'\\',Semicolon:';',Quote:"'",Comma:',',Period:'.',Slash:'/',IntlBackslash:'Intl \\',IntlRo:'Intl Ro',IntlYen:'Intl Yen',PageUp:'Page Up',PageDown:'Page Down'};
+ if(names[code])return names[code];if(/^Key[A-Z]$/.test(code))return code.slice(3);if(/^Digit[0-9]$/.test(code))return code.slice(5);if(/^Numpad/.test(code))return 'Numpad '+code.slice(6);return code;
+}
+function nitroAlias(code){var b=activeBindings();return code==='ShiftRight'&&b[5]==='ShiftLeft'&&b.indexOf('ShiftRight')<0;}
+function actionLabel(i){var b=activeBindings();return i===5&&nitroAlias('ShiftRight')?'Shift (either)':bindName(b[i]);}
+function keyboardCode(e){
+ if(e.code&&e.code!=='Unidentified')return e.code;
+ var n=e.keyCode||e.which||0,loc=e.location===2?'Right':'Left';
+ if(n>=65&&n<=90)return 'Key'+String.fromCharCode(n);
+ if(n>=48&&n<=57)return 'Digit'+String.fromCharCode(n);
+ if(n>=96&&n<=105)return 'Numpad'+(n-96);
+ if(n>=112&&n<=123)return 'F'+(n-111);
+ if(n===16)return 'Shift'+loc;if(n===17)return 'Control'+loc;if(n===18)return 'Alt'+loc;
+ if(n===13&&e.location===3)return 'NumpadEnter';
+ var old={8:'Backspace',13:'Enter',27:'Escape',32:'Space',33:'PageUp',34:'PageDown',35:'End',36:'Home',37:'ArrowLeft',38:'ArrowUp',39:'ArrowRight',40:'ArrowDown',45:'Insert',46:'Delete',106:'NumpadMultiply',107:'NumpadAdd',109:'NumpadSubtract',110:'NumpadDecimal',111:'NumpadDivide',186:'Semicolon',187:'Equal',188:'Comma',189:'Minus',190:'Period',191:'Slash',192:'Backquote',219:'BracketLeft',220:'Backslash',221:'BracketRight',222:'Quote',226:'IntlBackslash'};
+ if(old[n])return old[n];
+ if(typeof e.key==='string'){if(/^[a-z]$/i.test(e.key))return 'Key'+e.key.toUpperCase();if(/^[0-9]$/.test(e.key))return 'Digit'+e.key;if(e.key===' ')return 'Space';if(e.key==='Shift'||e.key==='Control'||e.key==='Alt')return e.key+loc;if(bindableCode(e.key))return e.key;}
+ return '';
+}
+function resetBindingsFor(preset){options.controls=preset;options.bindings=(preset==='wasd'?BIND_WASD:BIND_ARROW).slice();}
+function updateBindingUI(){
+ for(var i=0;i<BIND_ACTIONS.length;i++){var el=byId('bindKey'+i);el.textContent=bindCapture===i?'Press a key…':actionLabel(i);el.setAttribute('aria-pressed',String(bindCapture===i));el.setAttribute('aria-label',BIND_ACTIONS[i]+': '+(bindCapture===i?'press new key':actionLabel(i)));}
+ byId('bindCancel').hidden=bindCapture<0;
+}
+function cancelBinding(message){
+ if(bindCapture<0)return;
+ bindCapture=-1;clearKeys();updateBindingUI();text('bindStatus',message||'Key change cancelled.');
+}
+function beginBinding(i){
+ if(bindCapture===i){cancelBinding();return;}
+ bindCapture=i;clearKeys();updateBindingUI();text('bindStatus','Press a key for '+BIND_ACTIONS[i].toLowerCase()+'. '+(i===8?'Esc sets the default pause key.':'Esc cancels.'));
+}
+function acceptBinding(e){
+ var i=bindCapture,code=keyboardCode(e);
+ // Tab remains available for accessible navigation and cannot be captured.
+ if(code==='Tab'||e.key==='Tab'){cancelBinding();return false;}
+ e.preventDefault();if(e.stopImmediatePropagation)e.stopImmediatePropagation();
+ if(e.repeat||e.isComposing)return true;
+ if(code==='Escape'&&i!==8){cancelBinding();return true;}
+ if(!bindableCode(code)){text('bindStatus','That key is reserved or unsupported. Choose another key, or Cancel.');return true;}
+ var b=activeBindings().slice(),previous=b[i],other=b.indexOf(code);
+ if(other!==-1&&other!==i){
+  // Escape is only used for pause / menu navigation. Avoid creating
+  // an ambiguous binding when swapping the pause key into another action.
+  if(previous==='Escape'&&other!==8){text('bindStatus','That key is already assigned. Change '+BIND_ACTIONS[other].toLowerCase()+' first, or choose an unused key.');return true;}
+  b[other]=previous;
+ }
+ b[i]=code;if(!validBindings(b)){text('bindStatus','Choose a different key.');return true;}
+ options.bindings=b;options.controls=b.every(function(v,j){return v===BIND_ARROW[j];})?'arrows':b.every(function(v,j){return v===BIND_WASD[j];})?'wasd':'custom';
+ bindCapture=-1;clearKeys();saveOptions();settingsUI();
+ text('bindStatus',other!==-1&&other!==i?'Swapped '+BIND_ACTIONS[i]+' and '+BIND_ACTIONS[other]+'.':BIND_ACTIONS[i]+' set to '+actionLabel(i)+'.');return true;
+}
+
 var STORE='sandbox:134:', oldOptions=obj(read('sandboxStyle',{})), saved=obj(read(STORE+'options',{}));
-var options={controls:'arrows',skin:'red',smokeColor:'grey',wheelColor:'dark',boostColor:'blue',sound:true,volume:65,ghost:true,ghostNames:true,ghostMode:'pb',cameraMode:'follow',quality:'standard',intro:true,motion:true,styleSide:'right',collision:false};
+var options={controls:'arrows',bindings:null,skin:'red',smokeColor:'grey',wheelColor:'dark',boostColor:'blue',sound:true,volume:65,ghost:true,ghostNames:true,ghostMode:'pb',cameraMode:'follow',quality:'standard',intro:true,motion:true,styleSide:'right',collision:false};
 try{if(localStorage.getItem('sandboxControls')==='wasd')options.controls='wasd';}catch(e){}
 Object.keys(options).forEach(function(k){if(oldOptions[k]!==undefined)options[k]=oldOptions[k];if(saved[k]!==undefined)options[k]=saved[k];});if(!saved.skin&&oldOptions.paint)options.skin=oldOptions.paint;if(!saved.ghostMode&&options.ghost===false)options.ghostMode='off';if(['off','pb','wr','both'].indexOf(options.ghostMode)<0)options.ghostMode='pb';
 if(!saved.quality&&(/CrOS/.test(window.navigator&&window.navigator.userAgent||'')||(window.matchMedia&&window.matchMedia('(pointer: coarse)').matches)))options.quality='low';
+if(options.controls!=='custom'||!validBindings(options.bindings))resetBindingsFor(options.controls==='wasd'?'wasd':'arrows');
 options.volume=clamp(Number(options.volume)||0,0,100);options.styleSide=options.styleSide==='left'?'left':'right';
 var reduced=false;try{reduced=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);}catch(e){}
 function saveOptions(){write(STORE+'options',options);}
@@ -1232,7 +1309,7 @@ function unlockedIds(){return skins.filter(function(s){return s.test();}).map(fu
 function earnedSkins(before){var added=skins.filter(function(s){return !s.special&&s.test()&&before.indexOf(s.id)<0;}).map(function(s){return s.name;});rememberSkins();return added;}
 function taskLine(t){if(t.masteryTrack){var W=buildWorld(t.masteryTrack),r=records[W.def.name]||{};return time(r.time)+' / sub '+time(masteryTime(W));}return Math.min(t.goal,Math.max(0,Math.floor(t.get())))+' / '+t.goal;}
 function skinProgress(s){if(s.test())return 1;return s.tasks.reduce(function(v,t){return v+clamp(t.get()/t.goal,0,1);},0)/Math.max(1,s.tasks.length);}
-function show(id){if(id!=='online'&&(captchaWidget!=null||captchaRendering))captchaRemove();if(id!=='cosmetic')fxPreviewStop();if(id!=='replay'&&replaySession)releaseReplay();['menu','picker','practice','garage','settings','statistics','results','pause','editor','cosmetic','achievements','online','board','levelBoard','replay','driver','friends'].forEach(function(k){byId(k).hidden=k!==id;});if(id!=='editor'&&edPointer!==null&&edPointer!==undefined)edEndPointer();touchSync();if(id&&touchEnabled)byId(id).scrollTop=0;if(id==='menu')home();if(id==='statistics')renderStatistics();if(id==='achievements')renderAchievements();}
+function show(id){if(id!=='settings'&&bindCapture>=0)cancelBinding();if(id!=='online'&&(captchaWidget!=null||captchaRendering))captchaRemove();if(id!=='cosmetic')fxPreviewStop();if(id!=='replay'&&replaySession)releaseReplay();['menu','picker','practice','garage','settings','statistics','results','pause','editor','cosmetic','achievements','online','board','levelBoard','replay','driver','friends'].forEach(function(k){byId(k).hidden=k!==id;});if(id!=='editor'&&edPointer!==null&&edPointer!==undefined)edEndPointer();touchSync();if(id&&touchEnabled)byId(id).scrollTop=0;if(id==='menu')home();if(id==='statistics')renderStatistics();if(id==='achievements')renderAchievements();}
 function text(id,v){var node=byId(id);v=String(v);if(node.textContent!==v)node.textContent=v;}
 function pct(id,v){var p=Math.round(clamp(v,0,1)*100)+'%',el=byId(id);if(el.style.width!==p)el.style.width=p;}
 function round(ctx,x,y,w,h,r,color){r=Math.min(r,w/2,h/2);ctx.fillStyle=color;ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();ctx.fill();}
@@ -1577,8 +1654,8 @@ function baseMasteryTime(W){if(W.baseMasteryTarget)return W.baseMasteryTarget;if
 function masteryTime(W){
  if(W.masteryTarget)return W.masteryTarget;
  var base=baseMasteryTime(W);
- // Apex mastery is 5% quicker, without changing the base time used for rank scoring.
- return W.masteryTarget=apexOfficial(W)?Math.round(base*.95/50)*50:velocityOfficial(W)?Math.round(base*1.135/50)*50:base;
+ // Apex mastery is 10% quicker than base (~5.3% quicker than v1.90). Rank scoring is unchanged.
+ return W.masteryTarget=apexOfficial(W)?Math.round(base*.90/50)*50:velocityOfficial(W)?Math.round(base*1.135/50)*50:base;
 }
 function mastered(W){var r=records[W.def.name];return !!(r&&finite(r.time)&&r.time>0&&r.time<masteryTime(W));}
 function masteryTask(t){var task=challenge('Master '+t.name+' · time only',1,function(){var r=records[t.name];if(!r)return 0;var W=buildWorld(t);if(mastered(W))return 1;return finite(r.time)&&r.time>0?Math.min(.999,masteryTime(W)/r.time):0;});task.masteryTrack=t;return task;}
@@ -2081,7 +2158,7 @@ var runSplits=[],splitDelta=null,splitUntil=0,sectorStart=0,sectorCrashes=0;
 var stats={},runStats={},used=[],wallGap=0,nearArmed=false,nearTime=0,nearCooldown=0,impact=0,impactCooldown=0,collisionVisual=0,collisionHard=false,flash=0,lessonDone=false,lessonSpeed=0,lessonAwarded=false;
 var particles=[],marks=[],trail=[],smokeClock=0,lastTyres=null,trailClock=0,lapGhost=[],ghostClock=0,bestGhost=[],closest=null,minimapTick=0;
 var cam={x:0,y:0,z:1,b:0},vw=800,vh=500,dpr=1,displayWide=false;
-function controls(){return options.controls==='wasd'?['KeyW','KeyS','KeyA','KeyD']:['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'];}
+function controls(){return activeBindings().slice(0,4);}
 // Touch input is a second source of the SAME six digital driving inputs.
 // No new physics, verification flags, server rules or saved performance data.
 var touchPrefs=obj(read('carsandbox-touch-device-v1',{}));
@@ -2096,7 +2173,7 @@ function touchDevice(){
  }catch(e){return false;}
 }
 function wantsTouch(){return touchPrefs.mode==='touch'||(touchPrefs.mode==='auto'&&touchDevice());}
-function touchMaskForKey(k){var cc=controls();return k===cc[0]?1:k===cc[1]?2:k===cc[2]?4:k===cc[3]?8:k==='Space'?16:k==='ShiftLeft'||k==='ShiftRight'?32:0;}
+function touchMaskForKey(k){var i=activeBindings().indexOf(k);return i>=0&&i<6?1<<i:nitroAlias(k)?32:0;}
 function touchPaint(){
  for(var i=0;i<touchIds.length;i++)byId(touchIds[i]).setAttribute('aria-pressed',String(!!(touchMask&(1<<i))));
  text('touchGasState',touchPrefs.throttle==='toggle'?(touchGasLatched?'TAP TO STOP':'TAP TO HOLD'):'HOLD');
@@ -2189,8 +2266,8 @@ function mobileReveal(id,activeSelector,force){
  if(target.scrollIntoView)try{target.scrollIntoView({block:'start',inline:'nearest',behavior:reduced?'auto':'smooth'});}catch(e){target.scrollIntoView();}
 }
 function mobileLessonHint(s){
- if(!touchEnabled)return s;
- return s.replace(/Space: drift · Shift: nitro/g,'Hold Drift or Nitro').replace(/Space/g,'Drift').replace(/Shift/g,'Nitro');
+ if(touchEnabled)return s.replace(/Space: drift · Shift: nitro/g,'Hold Drift or Nitro').replace(/Space/g,'Drift').replace(/Shift/g,'Nitro');
+ return s.replace(/Space|Shift/g,function(k){return actionLabel(k==='Space'?4:5);});
 }
 function mobileViewportResize(){
  var vv=window.visualViewport;
@@ -2207,7 +2284,8 @@ function mobileViewportResize(){
 
 function key(k){return !!keys[k]||!!(touchMask&& (touchMask&touchMaskForKey(k)));}
 function clearKeys(){keys={};touchClear();}
-function controlHint(){return (options.controls==='wasd'?'W/S accelerate & brake · A/D steer':'↑/↓ accelerate & brake · ←/→ steer')+' · Space drift · Shift nitro · R restart · M camera · Esc pause';}
+function actionHeld(i){return key(activeBindings()[i])||(i===5&&nitroAlias('ShiftRight')&&key('ShiftRight'));}
+function controlHint(){return actionLabel(0)+' / '+actionLabel(1)+' accelerate & brake · '+actionLabel(2)+' / '+actionLabel(3)+' steer · '+actionLabel(4)+' drift · '+actionLabel(5)+' nitro · '+actionLabel(6)+' restart · '+actionLabel(7)+' camera · '+actionLabel(8)+' pause';}
 function resetStats(){return {drifts:0,perfects:0,close:0,overdrives:0,transfers:0,flows:0,pads:0,precision:0,nitroLinks:0,zone:0,sectors:0,crashes:0,nitroZones:0,railRides:0,conveyors:0,surfaces:0};}
 function resetState(){hudTick=.031;audioTick=.031;
  sim=0;phaseAt=0;lapStart=0;gate=0;lapFrac=0;lastCount=-1;launchHeld=false;launchDone=false;launchPressed=-1;clearKeys();
@@ -2247,6 +2325,7 @@ function pauseRun(){if(!playing||paused||onlineRestarting)return;
  // session. Focus loss must not silently change the race mode.
  paused=true;clearKeys();cancelAnimationFrame(frame);audioFrame(false);
  var ranked=!!onlineRace||runRankedIntent;
+ text('pauseRestartKey',actionLabel(6));text('pauseResumeKey',actionLabel(8));
  text('pauseMode',ranked?'Ranked session paused · Resume keeps this run ranked. Restart requests a fresh ranked session.':'');
  byId('pauseMode').hidden=!ranked;text('resume',ranked?'Resume ranked race':'Resume');text('restart',ranked?'Restart ranked race':'Restart run');show('pause');
 }
@@ -2552,7 +2631,7 @@ function boostNames(){
  var labels=[];if(currentSurface&&currentSurface.kind==='over')labels.push('SURFACE OVERDRIVE');if(currentSurface&&currentSurface.kind==='belt')labels.push('CONVEYOR '+(currentSurface.side>0?'RIGHT':'LEFT'));if(railRide)labels.push('GUIDE');if(railBoost>0)labels.push('GUIDE EXIT');if(overdrive>0)labels.push('OVERDRIVE');if(nitroActive)labels.push(nitroExtended?'POWER NITRO':'NITRO');if(flowTime>0)labels.push('FLOW');if(driftBoost>0)labels.push(perfectBoost?'PERFECT DRIFT':'DRIFT');if(padBoost>0)labels.push('PAD');return labels;
 }
 function physics(dt){
- var codes=controls(),th=Number(key(codes[0]))-Number(key(codes[1])),steering=Number(key(codes[3]))-Number(key(codes[2])),hb=key('Space'),nitroHeld=key('ShiftLeft')||key('ShiftRight');
+ var codes=controls(),th=Number(key(codes[0]))-Number(key(codes[1])),steering=Number(key(codes[3]))-Number(key(codes[2])),hb=actionHeld(4),nitroHeld=actionHeld(5);
  car.throttle=th;if(activeMods.reverse)steering=-steering;
  var speed=hypot(car.vx,car.vy),fx=Math.cos(car.a),fy=Math.sin(car.a),forward=car.vx*fx+car.vy*fy,side=-car.vx*fy+car.vy*fx;
  var desiredDrift=hb&&speed>85?1:0;drift+= (desiredDrift-drift)*(1-Math.exp(-(desiredDrift?7.5:5.3)*dt));
@@ -2744,7 +2823,7 @@ function checkLesson(dt){
  var speed=hypot(car.vx,car.vy);if(lesson===1){lessonSpeed=speed>250&&!wallContact?lessonSpeed+dt:0;lessonBestSpeed=Math.max(lessonBestSpeed,lessonSpeed);}
  var goal=lessonObjective(lesson),ok=lessonLaps>=1&&goal.value>=goal.goal;
  if(sim-lessonHudAt>.12||ok){lessonHudAt=sim;var v=Math.min(goal.goal,goal.value);text('lessonProgress',(goal.value>=goal.goal?'✓ ':'')+goal.label+' · '+(goal.goal<3&&goal.label.indexOf('seconds')>=0?v.toFixed(1):Math.floor(v))+' / '+goal.goal+'   |   '+(lessonLaps?'✓ Lap complete':'Lap '+Math.max(0,lessonGate)+' / 12 checkpoints') );}
- if(ok){lessonDone=true;var before=unlockedIds(),first=!academy[lessonKey(lesson)];if(first){academy[lessonKey(lesson)]=true;write(STORE+'academy',academy);progress.xp+=150;progress.perfects+=stats.perfects;progress.close+=stats.close;progress.overdrives+=stats.overdrives;progress.transfers+=stats.transfers;progress.flows+=stats.flows;progress.pads+=stats.pads;progress.precision+=stats.precision;saveProgress();}var added=earnedSkins(before),bonus=first?awardAchievements():{items:[]};if(first)added=added.concat(fxRemember());text('lessonProgress','✓ Technique mastered · ✓ Lap complete');text('lessonHint','Complete! '+(first?'+150 XP. ':'')+(bonus.items.length?'Achievements: '+bonus.items.length+'. ':'')+(added.length?'Unlocked '+added.join(', ')+'. ':'')+'Keep driving or press Esc to return.');cue('finish');}
+ if(ok){lessonDone=true;var before=unlockedIds(),first=!academy[lessonKey(lesson)];if(first){academy[lessonKey(lesson)]=true;write(STORE+'academy',academy);progress.xp+=150;progress.perfects+=stats.perfects;progress.close+=stats.close;progress.overdrives+=stats.overdrives;progress.transfers+=stats.transfers;progress.flows+=stats.flows;progress.pads+=stats.pads;progress.precision+=stats.precision;saveProgress();}var added=earnedSkins(before),bonus=first?awardAchievements():{items:[]};if(first)added=added.concat(fxRemember());text('lessonProgress','✓ Technique mastered · ✓ Lap complete');text('lessonHint','Complete! '+(first?'+150 XP. ':'')+(bonus.items.length?'Achievements: '+bonus.items.length+'. ':'')+(added.length?'Unlocked '+added.join(', ')+'. ':'')+'Keep driving or '+(touchEnabled?'tap Pause':'press '+actionLabel(8))+' to pause and return.');cue('finish');}
 }
 function overviewZoom(){return world?fit(world,vw,vh,Math.min(vw,vh)*.07):1;}
 function followZoom(){return touchEnabled?Math.min(vw/870,vh/670):Math.min(vw/1280,vh/815);}
@@ -2870,12 +2949,13 @@ function applyStyleSide(){byId('gameRoot').className=options.styleSide==='left'?
 function settingsUI(){
  byId('styleSide').value=options.styleSide;applyStyleSide();
  ['arrows','wasd'].forEach(function(k){byId(k).setAttribute('aria-pressed',String(options.controls===k));});
- touchSettingsUI();byId('volume').value=options.volume;text('volumeText',options.volume+'%');
+ updateBindingUI();touchSettingsUI();byId('volume').value=options.volume;text('volumeText',options.volume+'%');
  byId('cameraMode').value=options.cameraMode;byId('quality').value=options.quality;
  byId('soundToggle').checked=!!options.sound;byId('ghostToggle').checked=!!options.ghost;byId('ghostMode').value=options.ghostMode;byId('ghostNamesToggle').checked=!!options.ghostNames;byId('introToggle').checked=!!options.intro;byId('motionToggle').checked=!!options.motion;byId('collisionToggle').checked=!!options.collision;
 }
-function setControls(k){options.controls=k;clearKeys();saveOptions();settingsUI();uiSound();}
+function setControls(k){bindCapture=-1;resetBindingsFor(k);clearKeys();saveOptions();settingsUI();text('bindStatus',(k==='wasd'?'WASD':'Arrow keys')+' preset restored.');uiSound();}
 byId('arrows').onclick=function(){setControls('arrows');};byId('wasd').onclick=function(){setControls('wasd');};
+BIND_ACTIONS.forEach(function(_,i){byId('bindKey'+i).onclick=function(){beginBinding(i);};});byId('bindCancel').onclick=function(){cancelBinding();};
 ['sound','ghost','ghostNames','intro','motion','collision'].forEach(function(k){byId(k+'Toggle').onchange=function(){options[k]=this.checked;saveOptions();if(k==='sound'){if(options.sound)uiSound();else audioFrame(false);}};});
 byId('volume').oninput=function(){options.volume=Number(this.value);text('volumeText',options.volume+'%');saveOptions();if(master&&audio)master.gain.setTargetAtTime(options.volume/100*.52,audio.currentTime,.05);};
 byId('styleSide').onchange=function(){options.styleSide=this.value==='left'?'left':'right';saveOptions();applyStyleSide();};
@@ -2903,32 +2983,34 @@ function retryCompletedRace(){
 }
 byId('retry').onclick=retryCompletedRace;byId('resultBack').onclick=function(){preview();show('picker');uiSound();};byId('resume').onclick=resumeRun;byId('restart').onclick=restartRun;byId('quit').onclick=quitRun;
 window.addEventListener('keydown',function(e){
+ if(bindCapture>=0&&!byId('settings').hidden){if(acceptBinding(e))return;}
  if(!playing&&e.target&&/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
- var code=e.code||({37:'ArrowLeft',38:'ArrowUp',39:'ArrowRight',40:'ArrowDown',27:'Escape',32:'Space',16:'ShiftLeft',82:'KeyR',77:'KeyM',87:'KeyW',65:'KeyA',83:'KeyS',68:'KeyD'}[e.keyCode]);
+ var code=keyboardCode(e),b=activeBindings();
  if(replaySession&&!byId('replay').hidden){
   if(code==='Escape'){e.preventDefault();if(!e.repeat)closeReplay();}
-  else if(code==='Space'&&!(e.target&&/BUTTON|INPUT|SELECT/.test(e.target.tagName))){e.preventDefault();if(!e.repeat)toggleReplay();}
-  else if(code==='KeyR'){e.preventDefault();if(!e.repeat)seekReplay(0,true);}
+  else if(code===b[4]&&!(e.target&&/BUTTON|INPUT|SELECT/.test(e.target.tagName))){e.preventDefault();if(!e.repeat)toggleReplay();}
+  else if(code===b[6]){e.preventDefault();if(!e.repeat)seekReplay(0,true);}
+  else if(code===b[7]){e.preventDefault();if(!e.repeat)byId('replayCamera').onclick();}
   return;
  }
- if(onlineRestarting){e.preventDefault();if(code==='Escape'&&!e.repeat)leaveRankedRestart('Ranked restart cancelled.');return;}
+ if(onlineRestarting){e.preventDefault();if((code==='Escape'||code===b[8])&&!e.repeat)leaveRankedRestart('Ranked restart cancelled.');return;}
  if(!playing){
-  if(code==='KeyR'&&!e.repeat&&(!byId('results').hidden||(!byId('picker').hidden&&!byId('lastResult').hidden&&retryRankedCircuit!==null&&onlineCircuit(tracks[selected])===retryRankedCircuit))){e.preventDefault();retryCompletedRace();return;}
+  if(code===b[6]&&!e.repeat&&(!byId('results').hidden||(!byId('picker').hidden&&!byId('lastResult').hidden&&retryRankedCircuit!==null&&onlineCircuit(tracks[selected])===retryRankedCircuit))){e.preventDefault();retryCompletedRace();return;}
   if(!byId('picker').hidden&&(code==='ArrowLeft'||code==='ArrowRight')){e.preventDefault();cycle(code==='ArrowLeft'?-1:1);}
   if(code==='Escape'){if(!byId('driver').hidden){byId('driverBack').onclick();return;}if(!byId('friends').hidden){byId('friendsBack').onclick();return;}if(!byId('results').hidden){show('picker');}else if(!byId('menu').hidden){return;}else show('menu');}
   return;
  }
- if(code==='Escape'){e.preventDefault();if(!e.repeat){if(paused)resumeRun();else pauseRun();}return;}
- if(paused&&code!=='KeyR')return;
- if(code==='KeyR'){e.preventDefault();if(!e.repeat)restartRun();return;}
- if(code==='KeyM'){e.preventDefault();if(!e.repeat)displayWide=!displayWide;return;}
- if(controls().indexOf(code)>=0||code==='Space'||code==='ShiftLeft'||code==='ShiftRight'){
+ if(code===b[8]){e.preventDefault();if(!e.repeat){if(paused)resumeRun();else pauseRun();}return;}
+ if(paused&&code!==b[6])return;
+ if(code===b[6]){e.preventDefault();if(!e.repeat)restartRun();return;}
+ if(code===b[7]){e.preventDefault();if(!e.repeat)displayWide=!displayWide;return;}
+ if((b.indexOf(code)>=0&&b.indexOf(code)<6)||nitroAlias(code)){
   e.preventDefault();if(!onlineRace&&code===controls()[0]&&!key(code)&&phase==='armed'){launchPressed=sim;launchHeld=false;}keys[code]=true;
  }
 });
-window.addEventListener('keyup',function(e){var code=e.code||({37:'ArrowLeft',38:'ArrowUp',39:'ArrowRight',40:'ArrowDown',32:'Space',16:'ShiftLeft',87:'KeyW',65:'KeyA',83:'KeyS',68:'KeyD'}[e.keyCode]);delete keys[code];if(!onlineRace&&code===controls()[0]&&phase==='armed'&&!key(code))launchHeld=false;});
-window.addEventListener('blur',function(){clearKeys();if(playing&&!paused)pauseRun();});
-document.addEventListener('visibilitychange',function(){if(document.hidden)clearKeys();if(document.hidden&&playing&&!paused)pauseRun();if(document.hidden&&replaySession&&replaySession.samples&&replaySession.running)toggleReplay();});
+window.addEventListener('keyup',function(e){var code=keyboardCode(e);delete keys[code];if(!onlineRace&&code===controls()[0]&&phase==='armed'&&!key(code))launchHeld=false;});
+window.addEventListener('blur',function(){if(bindCapture>=0)cancelBinding();clearKeys();if(playing&&!paused)pauseRun();});
+document.addEventListener('visibilitychange',function(){if(document.hidden&&bindCapture>=0)cancelBinding();if(document.hidden)clearKeys();if(document.hidden&&playing&&!paused)pauseRun();if(document.hidden&&replaySession&&replaySession.samples&&replaySession.running)toggleReplay();});
 // ---- Track workshop. Offline files are data, never executable code. ----
 var edTints=['#8097a7','#769585','#a69075','#78a0ac','#a48c9c','#b4756a'],edNames=['Slate','Sage','Sand','Sky','Plum','Rust'];
 var ed=null,edDrag=-1,edReturn=false,CUSTOM=STORE+'custom',ED_LIMIT=40,edUndo=[],edRedo=[],edBefore=null,edSaved='',edTool='edit',edCache=null,edCacheKey='',edMode='library',edCodeMode='share',edCodeDraft=null,edParent='menu',edSerial=0,edPending=0;
@@ -3843,7 +3925,7 @@ function toggleReplay(){
  else seekReplay(r.at>=r.ms?0:r.at,true);
 }
 function rankedMask(){
- var c=controls();return (key(c[0])?1:0)|(key(c[1])?2:0)|(key(c[2])?4:0)|(key(c[3])?8:0)|(key('Space')?16:0)|((key('ShiftLeft')||key('ShiftRight'))?32:0);
+ var c=controls();return (key(c[0])?1:0)|(key(c[1])?2:0)|(key(c[2])?4:0)|(key(c[3])?8:0)|(actionHeld(4)?16:0)|(actionHeld(5)?32:0);
 }
 function captureRankedTick(){
  var r=onlineRace;if(!r)return;var mask=rankedMask(),list=r.inputs,prev=list[list.length-1];
