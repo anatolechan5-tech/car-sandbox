@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Car Sandbox v1.81</title>
+<title>Car Sandbox v1.82</title>
 <meta name="claude:search" content="A top-down arcade drift racer for the browser. Drive time-attack laps on eleven built-in circuits, practise techniques in the driving academy, unlock car liveries, and build, save and race your own circuits in the track editor. Light, minimal 2D look in the style of classic top-down drift games.">
 <style>
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden}body{display:flex;padding:clamp(7px,2vw,24px);background:#e6e9ed;font:14px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#25323e}main{position:relative;flex:1;min-width:0;min-height:0;overflow:hidden;border-radius:14px;border:1px solid #a8b1bc;background:#f6f7f8;box-shadow:0 8px 30px #21334815}canvas{display:block}#game{width:100%;height:100%}button,select,input{font:inherit}button{border:1px solid #c6ced6;background:#fff;border-radius:8px;padding:11px 16px;color:#283743;cursor:pointer;font-weight:650;transition:background .16s,transform .16s,border-color .16s}button:hover:not(:disabled){background:#eef2f5;border-color:#8493a2;transform:translateY(-1px)}button:active:not(:disabled){transform:translateY(1px)}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #26879b;outline-offset:3px}button:disabled{cursor:not-allowed;opacity:.48}button.primary{background:#263745;border-color:#263745;color:#fff}button.primary:hover:not(:disabled){background:#405464}.subtle{color:#697987;line-height:1.5}.small{font-size:12px}.screen{position:absolute;inset:0;background:#f7f8fa;display:flex;align-items:center;justify-content:center;overflow:auto;padding:18px}.screen[hidden],[hidden]{display:none!important}.panel{width:min(100%,880px);max-height:100%;overflow:auto;padding:12px 4px;animation:appear .22s ease both}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#657888;font-weight:750}h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,6vw,64px);letter-spacing:-.065em;font-weight:800;line-height:.98}h2{font-size:27px;letter-spacing:-.035em}h3{font-size:17px}.row{display:flex;align-items:center;gap:10px}.between{display:flex;align-items:center;justify-content:space-between;gap:10px}.stack{display:grid;gap:12px}.home{display:grid;grid-template-columns:minmax(240px,1fr) minmax(260px,1fr);gap:35px;align-items:center}.home nav{display:grid;gap:9px;margin-top:24px}.home nav button{text-align:left;display:flex;justify-content:space-between;align-items:center;padding:15px 17px}.home-art{background:#fff;border:1px solid #dce2e7;border-radius:15px;padding:16px;position:relative;overflow:hidden}.home-art canvas{width:100%;aspect-ratio:1.05}.home-art .between{border-top:1px solid #e6eaee;padding-top:12px}.home-stats{display:flex;gap:16px;align-items:center;margin-top:14px;font-variant-numeric:tabular-nums}.home-stats b{display:block;font-size:17px}.progress{height:5px;background:#e1e6eb;border-radius:9px;overflow:hidden}.progress>div{height:100%;background:#368e9c;transition:width .15s}.picker-content{width:min(100%,760px)}.picker-head{margin-bottom:12px}.cycle{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:12px;align-items:center}.cycle>button{height:50px;font-size:24px;padding:0}.track-card{border:1px solid #d5dde4;border-radius:14px;background:white;overflow:hidden;animation:appear .21s ease both}.track-preview{width:100%;height:clamp(170px,34vh,330px);background:#f1f3f5}.track-info{padding:15px 18px;display:grid;gap:8px}.track-info h3{font-size:23px;letter-spacing:-.04em}.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-top:10px;border-top:1px solid #e5e9ed}.statgrid>div{padding:3px 0}.statgrid b{display:block;font-size:16px;font-variant-numeric:tabular-nums}.statgrid span{font-size:11px;color:#667787}.dots{display:flex;justify-content:center;gap:6px;margin:12px 0}.dots button{border:0;width:9px;height:9px;padding:0;background:#cbd3db;border-radius:50%;transform:none}.dots button.active{background:#374b5e;width:22px;border-radius:6px}.actions{display:flex;gap:9px}.actions .primary{flex:1}.notice{border:1px solid #c3dce0;background:#eaf5f5;border-radius:9px;padding:10px 13px;color:#1c6470;font-weight:650;margin:0 0 10px;line-height:1.4}.garage-layout{display:grid;grid-template-columns:minmax(210px,.85fr) minmax(250px,1.15fr);gap:15px}.garage-show{background:white;border:1px solid #d7dfe6;border-radius:14px;padding:14px;display:grid;gap:9px;align-content:start}.garage-show canvas{width:100%;height:230px;background:#f3f5f7;border-radius:10px}.skin-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:49vh;overflow:auto;padding:2px}.skin-option{text-align:left;padding:9px;display:flex;gap:9px;align-items:center;min-height:60px}.skin-option.active{border:2px solid #368e9c;background:#e9f3f4}.skin-option.locked{color:#75818c}.swatch{height:39px;width:24px;flex:none;border-radius:7px;border:2px solid #25323e44;box-shadow:inset 0 0 0 2px #ffffff55}.skin-option small{display:block;font-weight:400;font-size:11px;color:#6c7a88;margin-top:3px}.selects{display:grid;grid-template-columns:1fr 1fr;gap:8px}.selects label{display:grid;gap:4px;color:#607180;font-size:12px}select{width:100%;padding:8px;background:white;border:1px solid #c5cfd8;border-radius:7px;color:#283743}.settings-panel{max-width:470px}.setting{display:grid;gap:8px;padding:13px 0;border-top:1px solid #e0e5e9}.setting .row>button{flex:1}.setting button[aria-pressed=true]{background:#dcecef;border-color:#408e98}.setting input[type=range]{width:100%;accent-color:#368e9c}.setting input[type=checkbox]{accent-color:#368e9c}.lesson-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}.lesson-grid button{text-align:left;padding:12px}.lesson-grid small{display:block;font-weight:400;font-size:12px;color:#687888;margin-top:4px;line-height:1.4}.result-panel{width:min(100%,600px);display:grid;gap:14px}.result-main{background:#fff;border:1px solid #d4dce3;border-radius:14px;padding:20px}.grade{font-size:84px;font-weight:850;letter-spacing:-.06em;color:#2b7984;line-height:1}.result-time{font-size:34px;font-weight:750;letter-spacing:-.04em;white-space:nowrap;font-variant-numeric:tabular-nums}.rankbar{margin:10px 0}.result-events{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}.result-events div{background:#eef2f4;border-radius:8px;padding:9px}.result-events b{display:block;font-size:18px}.hud{position:absolute;pointer-events:none;user-select:none}.hud-card{background:#ffffffeb;border:1px solid #cfd7df;border-radius:10px;box-shadow:0 2px 9px #2c3a4610;padding:9px 12px}.hud h3{font-size:12px;letter-spacing:.02em}.hud small{font-size:11px;color:#617383}#raceHUD{top:12px;right:12px;text-align:right;min-width:145px}#clock{font-size:25px;font-weight:750;font-variant-numeric:tabular-nums;letter-spacing:-.04em}#raceStatus{color:#5a6d7d;font-size:12px;margin-top:2px}#mapHUD{top:12px;left:12px;width:158px;padding:9px}#mini{width:138px;height:105px;margin:5px 0}#mapProgress{font-size:10px;color:#5f7281}#styleHUD{bottom:12px;left:12px;width:178px}#styleScore{font-size:23px;font-weight:750;font-variant-numeric:tabular-nums}#styleInfo{font-size:11px;color:#657684}#nitroHUD{right:12px;bottom:12px;width:150px}#nitroLabel{font-size:10px;font-weight:750;letter-spacing:.035em}#nitroPct{font-size:22px;font-weight:750;font-variant-numeric:tabular-nums}#nitroFill{background:#0b9caa}#hintHUD{top:12px;left:12px;width:min(330px,49%);line-height:1.4}#lessonHint{margin-top:4px;color:#526574;font-size:12px}#centerHUD{top:17%;left:50%;transform:translateX(-50%);text-align:center;max-width:70%;font-size:12px;font-weight:700;letter-spacing:.04em;color:#2d4355;text-shadow:0 1px 5px white}#centerBig{font-size:42px;font-weight:850;letter-spacing:-.05em;line-height:1.12}#boostHUD{bottom:13px;left:50%;transform:translateX(-50%);width:min(200px,33%);text-align:center;color:#1c617a;font-weight:750;font-size:11px}#boostFill{background:#358daa}#driftHUD{position:absolute;left:50%;top:70%;transform:translate(-50%,-50%);width:124px;pointer-events:none;text-align:center;color:#794d18;font-size:10px;font-weight:800;letter-spacing:.04em;text-shadow:0 1px 4px white}#driftBar{height:7px;border-radius:6px;background:#c1cbd3;position:relative;margin-top:5px;border:1px solid #fff;overflow:hidden}#driftFill{height:100%;background:#b48738}#driftPerfect{position:absolute;left:66.4%;width:13.9%;height:100%;top:0;background:#50a3db}#driftHUD.perfect{color:#1576a8}#driftHUD.perfect #driftFill{background:#248cc6}.pause-box{width:min(370px,100%);display:grid;gap:9px;background:white;border:1px solid #d7dfe5;border-radius:14px;padding:22px}#pause{background:#e6ebefbe;backdrop-filter:blur(3px)}#error{position:absolute;bottom:8px;left:8px;right:8px;padding:8px;background:#fff5db;color:#7d3c17;border-radius:6px;z-index:30;font-size:12px}kbd{display:inline-block;border:1px solid #cbd3da;border-bottom-width:2px;background:#fff;padding:2px 4px;border-radius:4px;font:11px system-ui}
@@ -300,6 +300,12 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 #driver .driver-stats b{font-size:24px;letter-spacing:-.04em}
 #driver .driver-lap{border-color:#dce4e9;border-radius:10px}
 #driver .driver-lap:hover{background:#eef3f6}
+.driver-equipped{display:flex;align-items:center;gap:18px;padding:12px 16px;background:#fff;border:1px solid #dde4e9;border-radius:14px;min-width:0}
+.driver-equipped canvas{display:block;width:152px;height:108px;flex:none;border:1px solid #e1e7eb;border-radius:10px;background:#edf1f4}
+.driver-equipped .equipped-copy{display:grid;gap:5px;min-width:0;flex:1}
+.driver-equipped strong{font-size:20px;letter-spacing:-.035em;overflow-wrap:anywhere;line-height:1.2}
+.driver-equipped .equipped-tier{font-size:12px;font-weight:700}
+@media(max-width:480px){.driver-equipped{gap:12px;padding:10px}.driver-equipped canvas{width:112px;height:90px}.driver-equipped strong{font-size:17px}}
 .photo-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;width:100%;border-block:1px solid #e0e6eb;padding:12px 0}
 .photo-controls span{order:5;width:100%}#driver .photo-controls .initials{width:58px;height:58px;font-size:16px;background-color:#43596b}
 @media(max-width:560px){#driver .driver-head{padding:14px;gap:12px}#driver .initials{width:64px;height:64px}.secondary-account{margin-left:0}}
@@ -330,7 +336,7 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 <canvas id="game" aria-label="Driving circuit"></canvas>
 <section class="screen" id="driver" hidden><div class="panel social-panel"><div class="between"><h2>Driver profile</h2><button id="driverBack">Back</button></div><p class="small subtle" id="driverStatus" role="status"></p><div id="driverContent"></div></div></section>
 <section class="screen" id="friends" hidden><div class="panel social-panel"><div class="between"><h2>Friends</h2><button id="friendsBack">Back</button></div><div class="row"><input type="search" id="friendSearch" maxlength="20" placeholder="Find a driver by username" aria-label="Username"><button class="primary" id="friendFind">Search</button><button id="friendClear">Clear search</button></div><p class="small subtle" id="friendStatus" role="status"></p><div id="friendsContent"></div></div></section>
-<section class="screen" id="menu"><div class="panel home"><div><div class="eyebrow">Arcade driving · v1.81</div><h1>Car<br>Sandbox</h1><p class="subtle" style="margin-top:12px">Master the line. Chain the drift. Chase your best.</p><button id="myDriver"><b>My profile</b><span id="onlineNavLabel">Sign in</span><span>→</span></button><div class="menu-group"><button id="tabRace" aria-pressed="true">Race</button><button id="tabDriver" aria-pressed="false">Driver</button><button id="tabMore" aria-pressed="false">More</button></div><nav id="linksRace"><button class="primary" id="enter">Choose circuit <span>→</span></button><button id="boardHome">World leaderboard <span>→</span></button><button id="practiceOpen">Practice <span>→</span></button><button id="editorOpen">Track editor <span>→</span></button></nav><nav id="linksDriver" hidden><button id="friendsNav">Friends <span>→</span></button><button id="garageOpen">Garage <span id="garageCount">4 / 77</span></button><button id="cosmeticNav">Cosmetics <span id="cosmeticNavCount">0 / 42</span></button></nav><nav id="linksMore" hidden><button id="achievementNav">Achievements <span id="achievementNavCount">0 / 0</span></button><button id="statsOpen">Statistics <span>→</span></button><button id="settingsOpen">Settings <span>→</span></button></nav><div class="home-stats"><div><b id="homeLevel">Level 1</b><span class="subtle small">Driver progress</span></div><div><b id="homeMasteries">0 / 33</b><span class="subtle small">Circuits mastered</span></div></div><div class="progress" style="margin-top:8px"><div id="homeXP" style="width:0%"></div></div></div><div class="home-art"><canvas id="homeArt" width="490" height="460" aria-label="Circuit and car preview"></canvas><div class="between"><div><b>Time attack</b><div class="small subtle">Original circuits · best-lap ghosts</div></div><span class="eyebrow" id="trackCount">33 tracks</span></div></div></div></section>
+<section class="screen" id="menu"><div class="panel home"><div><div class="eyebrow">Arcade driving · v1.82</div><h1>Car<br>Sandbox</h1><p class="subtle" style="margin-top:12px">Master the line. Chain the drift. Chase your best.</p><button id="myDriver"><b>My profile</b><span id="onlineNavLabel">Sign in</span><span>→</span></button><div class="menu-group"><button id="tabRace" aria-pressed="true">Race</button><button id="tabDriver" aria-pressed="false">Driver</button><button id="tabMore" aria-pressed="false">More</button></div><nav id="linksRace"><button class="primary" id="enter">Choose circuit <span>→</span></button><button id="boardHome">World leaderboard <span>→</span></button><button id="practiceOpen">Practice <span>→</span></button><button id="editorOpen">Track editor <span>→</span></button></nav><nav id="linksDriver" hidden><button id="friendsNav">Friends <span>→</span></button><button id="garageOpen">Garage <span id="garageCount">4 / 77</span></button><button id="cosmeticNav">Cosmetics <span id="cosmeticNavCount">0 / 42</span></button></nav><nav id="linksMore" hidden><button id="achievementNav">Achievements <span id="achievementNavCount">0 / 0</span></button><button id="statsOpen">Statistics <span>→</span></button><button id="settingsOpen">Settings <span>→</span></button></nav><div class="home-stats"><div><b id="homeLevel">Level 1</b><span class="subtle small">Driver progress</span></div><div><b id="homeMasteries">0 / 33</b><span class="subtle small">Circuits mastered</span></div></div><div class="progress" style="margin-top:8px"><div id="homeXP" style="width:0%"></div></div></div><div class="home-art"><canvas id="homeArt" width="490" height="460" aria-label="Circuit and car preview"></canvas><div class="between"><div><b>Time attack</b><div class="small subtle">Original circuits · best-lap ghosts</div></div><span class="eyebrow" id="trackCount">33 tracks</span></div></div></div></section>
 <section class="screen" id="picker" hidden><div class="panel picker-content"><div class="between picker-head"><div><div class="eyebrow">Time attack</div><h2>Choose circuit</h2></div><div class="row"><div class="small subtle" id="trackNumber">01 / 11</div></div></div><div class="cup-tabs"><button id="cupOrigins" aria-pressed="true">Origins Grand Prix <span id="originsProgress"></span></button><button id="cupVelocity" aria-pressed="false">Velocity Grand Prix <span id="velocityProgress"></span></button><button id="cupApex" aria-pressed="false">Apex Grand Prix <span id="apexProgress"></span></button><button id="cupCustom" aria-pressed="false">Custom</button></div><div id="cupLockNotice" class="notice" hidden></div><div id="lastResult" class="notice" hidden></div><div id="masteryBanner" class="mastery-banner"><b id="masteryBadge">◇ MASTERY</b><span id="masteryTarget"></span><span id="masteryReward"></span></div><div class="picker-layout"><div><div class="cycle"><button id="prev" aria-label="Previous circuit">‹</button><article class="track-card" id="trackCard"><canvas id="trackPreview" class="track-preview" width="700" height="340" aria-label="Circuit layout"></canvas><div class="track-info"><div class="between"><h3 id="trackName"></h3><span id="trackDifficulty" class="eyebrow"></span></div><p id="trackDesc" class="subtle small"></p><div class="small subtle"><span style="color:#198d9b">● Boost pads</span> &nbsp; <span style="color:#428b69">● Precision gates</span> &nbsp; <span style="color:#a37b2f">● Drift zones</span><span id="velocityLegend" hidden> &nbsp; <span style="color:#7560ca">● Nitro power</span> &nbsp; <span style="color:#ab771c">● Corner guides</span></span><span id="apexLegend" hidden> &nbsp; <span style="color:#b75d40">● Conveyor</span> &nbsp; <span style="color:#087f89">● Overdrive surface</span></span></div><div class="statgrid"><div><span>Personal best</span><b id="bestTime">—</b></div><div><span>Best rank</span><b id="bestRank">—</b></div><div><span>Distance</span><b id="trackLength">—</b></div></div><div id="wrPanel" hidden><div><div class="small subtle">World record · <span id="wrHolder">—</span></div><b id="wrTime">—</b></div><div class="row"><button id="wrWatch" hidden>▶ Watch WR</button><button id="wrViewButton">Leaderboard</button></div></div><p id="rankTarget" class="small subtle"></p><details class="rank-rules"><summary>Rank requirements</summary><p id="rankRulesText">D: below 52 · C: 52+ · B: 68+ · A: 83+ (pace 47/60, style 25/40 minimum). S: 94+ (pace 56/60, style 34/40 minimum), no impacts, and a perfect drift OR both precision gates + two clean sectors. Earlier grades are marked old. Velocity v1.58 uses new personal bests; old layout records remain archived. Distinct speed boosts stack, with diminishing gains on the strongest combinations.</p></details></div></article><button id="next" aria-label="Next circuit">›</button></div><div class="dots" id="dots"></div></div><aside class="mod-panel"><div class="mod-head"><h3>Modifiers</h3><span class="mod-tag">Offline only</span></div><p id="modUnlock"></p><div class="mod-list" id="modList"></div><div class="mod-foot"><div class="between"><b class="small" id="modCount">0 active</b><button id="modReset">Reset</button></div><p>Modified runs are just for fun. No times, style, records, XP or mastery are saved.</p></div></aside></div><p id="rankedPickerStatus" class="notice" hidden></p><div class="actions"><button id="back">Back</button><button id="newTrack">New track</button><button id="editTrack" hidden>Edit</button><button id="drive">Race offline</button><button id="rankedDrive" class="primary" hidden>Ranked race</button></div></div></section>
 <section class="screen" id="online" hidden><div class="panel online-panel">
 <div class="between"><div><h2>Account settings</h2><p class="small subtle">Sign-in, username and cloud saves</p></div><button id="onlineBack">Back</button></div>
@@ -888,7 +894,10 @@ function specialAvailable(id){return !!(onlineUser&&specialOwner===onlineUser.id
 function isSpecialId(id){return skins.some(function(s){return s.special&&s.id===id;});}
 function catalogSkins(){return skins.filter(function(s){return !s.special||s.test();});}
 function catalogCount(){return catalogSkins().length;}
-function getSkin(id){for(var i=0;i<skins.length;i++)if(skins[i].id===id)return !skins[i].special||skins[i].test()?skins[i]:skins[0];return skins[0];}
+// A remote appearance is display-only. Keep raw artwork lookup separate from
+// the local garage's account-bound ownership check.
+function appearanceSkin(id){for(var i=0;i<skins.length;i++)if(skins[i].id===id)return skins[i];return null;}
+function getSkin(id){var s=appearanceSkin(id);return s&&(!s.special||s.test())?s:skins[0];}
 function updateSpecialUI(){
  catalogSignature='';homePreviewKey=null;
  if(!byId('garage').hidden)renderGarage();
@@ -916,7 +925,7 @@ function refreshSpecialCars(user){
   (r.data||[]).forEach(function(g){if(isSpecialId(g.car_key))next[g.car_key]=true;});
   specialGrants=next;specialState='ready';
   if(isSpecialId(options.skin)&&!specialAvailable(options.skin)){options.skin='red';saveOptions();}
-  updateSpecialUI();
+  updateSpecialUI();publishEquippedCar();
  }).catch(function(){
   if(seq!==specialSeq||!onlineUser||onlineUser.id!==uid)return;
   specialGrants=Object.create(null);specialState='error';updateSpecialUI();
@@ -1810,7 +1819,7 @@ function restartRun(){
  if(!playing||onlineRestarting)return;
  if(onlineRace){restartRanked();return;}
  if(runRankedIntent){leaveRankedRestart('Ranked session unavailable. Select Ranked race to retry.');return;}
- paused=false;show('');resetState();setHud(true);cancelAnimationFrame(frame);frame=requestAnimationFrame(loop);
+ paused=false;show('');resetState();setHud(true);cancelAnimationFrame(frame);frame=requestAnimationFrame(loop);loadRaceGhost();
 }
 function pauseRun(){if(!playing||paused||onlineRestarting)return;
  // Simulation and input capture stop together; resuming uses the SAME server
@@ -2276,7 +2285,7 @@ function camera(dt){
  var f=1-Math.exp(-dt*6.5);cam.x+=(tx-cam.x)*f;cam.y+=(ty-cam.y)*f;cam.z+=(zoom-cam.z)*(1-Math.exp(-dt*3.5));
 }
 function tint(){return railRide||railBoost>0?'196,134,38':currentSurface&&currentSurface.kind==='over'?'8,145,150':nitroExtended?'117,96,202':overdrive>0?'104,68,190':flowTime>0?'28,144,110':nitroActive?'12,139,167':options.boostColor==='purple'?'112,72,181':options.boostColor==='gold'?'188,127,29':options.boostColor==='pink'?'189,73,122':'30,107,190';}
-var wrCreator=false,wrGhostName='',pbGhostName='',lastGhostLabel=null;
+var wrCreator=false,wrGhostName='',pbGhostName='',lastGhostLabel=null,wrAppearance=null,wrAppearanceOwner=null;
 function ghostLabel(x,y,wr){
  if(!options.ghostNames)return;
  var z=Math.max(.01,cam.z),sx=(x-cam.x)*z+vw/2,sy=(y-cam.y)*z+vh/2-42*z-13;
@@ -2290,7 +2299,7 @@ function ghostLabel(x,y,wr){
 }
 function drawTimedGhost(samples,wr){
  if(!samples.length)return;var t=Math.max(0,sim-lapStart)*10,i=Math.floor(t),p=samples[i];if(!p||p.length<3||!finite(p[0])||!finite(p[1]))return;var q=samples[i+1]||p,f=t-i,a=p[2]/1000,b=q[2]/1000;
- var delta=Math.atan2(Math.sin(b-a),Math.cos(b-a));g.save();g.translate(lerp(p[0],q[0],f),lerp(p[1],q[1],f));g.rotate(a+delta*f+Math.PI/2);g.globalAlpha=wr ? .42 : .25;carShape(g,wr?{dark:'#7156b0',color:'#c5b0f3',accent:'#f0e6ff',pattern:'stripe'}:{dark:'#638aa9',color:'#a1bfda',accent:'#e4eff8',pattern:'stripe'},0,false,true);g.restore();ghostLabel(lerp(p[0],q[0],f),lerp(p[1],q[1],f),wr);
+ var delta=Math.atan2(Math.sin(b-a),Math.cos(b-a));g.save();g.translate(lerp(p[0],q[0],f),lerp(p[1],q[1],f));g.rotate(a+delta*f+Math.PI/2);g.globalAlpha=wr ? .54 : .42;var skin=wr?(wrAppearanceOwner&&onlineUser&&wrAppearanceOwner===onlineUser.id?getSkin(options.skin):wrAppearance||skins[0]):getSkin(options.skin);carShape(g,skin,0,false,true);g.restore();ghostLabel(lerp(p[0],q[0],f),lerp(p[1],q[1],f),wr);
 }
 function drawGhost(){lastGhostLabel=null;
  if(practice||runModIds.length||phase!=='timed')return;
@@ -2402,12 +2411,12 @@ byId('styleSide').onchange=function(){options.styleSide=this.value==='left'?'lef
 byId('cupOrigins').onclick=function(){selectCup('origins');};byId('cupVelocity').onclick=function(){selectCup('velocity');};byId('cupApex').onclick=function(){selectCup('apex');};byId('cupCustom').onclick=function(){selectCup('custom');};
 byId('enter').onclick=function(){show('picker');byId('lastResult').hidden=true;preview();uiSound();};byId('prev').onclick=function(){cycle(-1);};byId('next').onclick=function(){cycle(1);};byId('back').onclick=function(){uiSound();show('menu');};byId('drive').onclick=function(){if(!onlinePending){onlineLastRaceText='';onlineMessage('rankedPickerStatus','');}startRace();};
 byId('practiceOpen').onclick=function(){show('practice');renderLessons();uiSound();};byId('practiceBack').onclick=function(){uiSound();show('menu');};
-byId('garageOpen').onclick=function(){show('garage');skinSelected=options.skin;garageFilter='all';garageTier='all';catalogSignature='';byId('skinList').scrollTop=0;renderGarage();if(onlineUser)refreshSpecialCars(onlineUser);uiSound();};byId('garageBack').onclick=function(){uiSound();show('menu');};
+byId('garageOpen').onclick=function(){show('garage');skinSelected=options.skin;garageFilter='all';garageTier='all';catalogSignature='';byId('skinList').scrollTop=0;renderGarage();if(onlineUser){refreshSpecialCars(onlineUser);publishEquippedCar();}uiSound();};byId('garageBack').onclick=function(){uiSound();show('menu');};
 byId('garageAll').onclick=function(){setGarageFilter('all');};
 byId('garageUnlocked').onclick=function(){setGarageFilter('unlocked');};
 byId('garageLocked').onclick=function(){setGarageFilter('locked');};
 byId('garageTierFilter').onchange=function(){garageTier=this.value;catalogSignature='';byId('skinList').scrollTop=0;renderGarage();uiSound();};
-byId('equipSkin').onclick=function(){var s=getSkin(skinSelected);if(s.test()){options.skin=s.id;saveOptions();renderGarage();uiSound();}};
+byId('equipSkin').onclick=function(){var s=getSkin(skinSelected);if(s.test()){options.skin=s.id;saveOptions();publishEquippedCar();renderGarage();uiSound();}};
 byId('achievementNav').onclick=function(){achGroup='all';achFilter='all';byId('achievementFilter').value='all';show('achievements');uiSound();};byId('achievementBack').onclick=function(){show('menu');uiSound();};byId('achievementFilter').onchange=function(){achFilter=this.value;renderAchievements();};
 byId('statsOpen').onclick=function(){show('statistics');uiSound();};byId('statsBack').onclick=function(){show('menu');uiSound();};
 byId('settingsOpen').onclick=function(){show('settings');settingsUI();uiSound();};byId('settingsBack').onclick=function(){uiSound();show('menu');};
@@ -2714,6 +2723,39 @@ var onlineEditingName=false;
 var onlineClient=null,onlineLoad=null,onlineUser=null,onlineProfile=null,onlineRace=null,onlinePending=false,onlineStarting=false,onlineRecovery=false;
 var onlineRestarting=null,runRankedIntent=false,retryRankedCircuit=null;
 var onlineGhost=[],onlineGhostRun=0,onlinePreviewSeq=0,onlineBoardSeq=0,onlineBoardReturn='online',onlineLastRaceText='',onlineWRCache=Object.create(null);
+// Cosmetic sync is independent of ranked records and cloud-save contents.
+// Serialize outgoing equips; validate the account on the server as well.
+var appearanceQueued=null,appearanceBusy=false,appearancePublished=null;
+function publishEquippedCar(){
+ if(!onlineUser||!onlineClient||onlineRecovery||typeof onlineClient.rpc!=='function')return;
+ if(isSpecialId(options.skin)&&specialState!=='ready'&&!specialAvailable(options.skin))return;
+ appearanceQueued={owner:onlineUser.id,key:getSkin(options.skin).id};flushAppearance();
+}
+function flushAppearance(){
+ if(appearanceBusy||!appearanceQueued)return;
+ var next=appearanceQueued;appearanceQueued=null;
+ if(!onlineUser||onlineUser.id!==next.owner||onlineRecovery||!onlineClient||typeof onlineClient.rpc!=='function')return;
+ if(appearancePublished&&appearancePublished.owner===next.owner&&appearancePublished.key===next.key)return;
+ appearanceBusy=true;appearancePublished=null;
+ Promise.resolve().then(function(){
+  if(!onlineUser||onlineUser.id!==next.owner||onlineRecovery)return null;
+  return onlineClient.rpc('cs_set_equipped_car',{p_player_id:next.owner,p_car_key:next.key});
+ }).then(function(r){
+  if(r&&!r.error&&r.data===next.key&&onlineUser&&onlineUser.id===next.owner)appearancePublished=next;
+ }).catch(function(){}).finally(function(){appearanceBusy=false;if(appearanceQueued)flushAppearance();});
+}
+// Request the latest equipped car, not the car used to record a lap. The
+// server returns only a key from its cosmetic catalogue (no private profile data).
+async function fetchEquippedCar(api,id){
+ if(id&&onlineUser&&id===onlineUser.id)return getSkin(options.skin);
+ if(!id||!api||typeof api.rpc!=='function')return null;
+ try{
+  var r=await api.rpc('cs_get_equipped_car',{p_player_id:id});
+  if(r.error||typeof r.data!=='string')return null;
+  if(r.data==='special_genesis'&&id!==CREATOR_UUID)return null;
+  return appearanceSkin(r.data);
+ }catch(e){return null;}
+}
 var ONLINE_ORIGINS=['https://anatolechan5-tech.github.io','https://carsandbox.co.uk','https://www.carsandbox.co.uk'];
 function onlineHosted(){return !!(window.location&&window.location.protocol==='https:'&&ONLINE_ORIGINS.indexOf(window.location.origin)>=0);}
 function onlineRedirect(){return window.location.origin+window.location.pathname;}
@@ -2748,13 +2790,13 @@ function loadOnline(){
 }
 async function receiveOnlineSession(session){
  var user=session&&session.user||null,changed=!onlineUser||!user||onlineUser.id!==user.id;
- onlineUser=user;var grants=refreshSpecialCars(user);if(changed){if(socialOwner&&(!user||user.id!==socialOwner)){++socialVersion;byId('friendsContent').innerHTML='';byId('driverContent').innerHTML='';if(!byId('driver').hidden||!byId('friends').hidden)show('menu');}onlineProfile=null;onlineEditingName=false;}
+ onlineUser=user;if(changed){appearancePublished=null;appearanceQueued=null;}var grants=refreshSpecialCars(user);if(changed){if(socialOwner&&(!user||user.id!==socialOwner)){++socialVersion;byId('friendsContent').innerHTML='';byId('driverContent').innerHTML='';if(!byId('driver').hidden||!byId('friends').hidden)show('menu');}onlineProfile=null;onlineEditingName=false;}
  if(user&&onlineClient&&!onlineProfile&&!onlineRecovery){
   var r=await onlineClient.from('player_profiles').select('id,display_name').eq('id',user.id).maybeSingle();
   if(r.error){onlineMessage('onlineStatus','Profile unavailable. Run the database setup SQL first.');}
   else if(onlineUser&&onlineUser.id===user.id){onlineProfile=r.data||null;if(!onlineProfile)byId('onlineName').value=(user.user_metadata&&user.user_metadata.display_name)||'';}
  }
- renderOnlineAccount();refreshRankedButton();cloudSession(onlineUser);await grants;
+ renderOnlineAccount();refreshRankedButton();cloudSession(onlineUser);await grants;if(onlineUser&&user&&onlineUser.id===user.id)publishEquippedCar();
 }
 function renderOnlineAccount(){
  var active=!!onlineUser,profile=!!onlineProfile;
@@ -2809,7 +2851,7 @@ async function onlineSaveProfile(){
  try{
   var id=onlineUser.id,api=await loadOnline(),query=api.from('player_profiles'),r=await (onlineProfile?query.update({display_name:name}).eq('id',id):query.insert({id:id,display_name:name})).select('id,display_name').single();
   if(r.error){if(r.error.code==='23505')throw Error('That name is already taken. Try another name.');if(r.error.code==='23514')throw Error('Please choose a respectful, appropriate username.');throw r.error;}
-  if(onlineUser&&onlineUser.id===id){onlineProfile=r.data;onlineEditingName=false;renderOnlineAccount();refreshRankedButton();onlineMessage('onlineStatus','Username saved. Ranked races are ready.');}
+  if(onlineUser&&onlineUser.id===id){onlineProfile=r.data;onlineEditingName=false;publishEquippedCar();renderOnlineAccount();refreshRankedButton();onlineMessage('onlineStatus','Username saved. Ranked races are ready.');}
  }catch(e){onlineMessage('onlineStatus',onlineError(e));}
  finally{byId('onlineCreateProfile').disabled=false;}
 }
@@ -2857,6 +2899,17 @@ function menuTab(id){
 }
 function socialEl(parent,tag,value,cls){
  var e=document.createElement(tag);if(cls)e.className=cls;if(value!==null)e.textContent=value;parent.appendChild(e);return e;
+}
+function profileEquippedCar(parent,skin){
+ var current=skin||skins[0],panel=socialEl(parent,'div',null,'driver-equipped'),cv=socialEl(panel,'canvas',null),copy=socialEl(panel,'div',null,'equipped-copy'),tier=tiers[current.tier];
+ cv.width=304;cv.height=216;cv.setAttribute('aria-label',current.name+' car preview');
+ var ctx=cv.getContext('2d');ctx.fillStyle='#edf1f4';ctx.fillRect(0,0,304,216);
+ for(var i=0;i<304;i+=27)line(ctx,i,0,i,216,'#e1e7eb',1);
+ for(var j=0;j<216;j+=27)line(ctx,0,j,304,j,'#e1e7eb',1);
+ ctx.save();ctx.translate(152,108);ctx.rotate(-.67);ctx.scale(2.45,2.45);carShape(ctx,current,0,false,false);ctx.restore();
+ socialEl(copy,'div','Equipped car','eyebrow');
+ socialEl(copy,'strong',current.name);
+ var rank=socialEl(copy,'span',skin?tier.name+' · '+current.body:'Default preview · car not yet synced','equipped-tier');rank.style.color=skin?tier.color:'#647685';
 }
 function socialBtn(parent,label,fn,cls){
  var b=socialEl(parent,'button',label,cls);b.type='button';b.onclick=fn;return b;
@@ -2946,6 +2999,7 @@ async function driverProfile(id,back,knownName){
  if(!id){
  ++socialVersion;socialOwner=null;socialBack='menu';show('driver');var guest=byId('driverContent');guest.innerHTML='';text('driverStatus','');
  var hero=socialEl(guest,'div',null,'driver-head');socialEl(hero,'b','CS','initials');var info=socialEl(hero,'div',null);socialEl(info,'h2','Guest driver');socialEl(info,'span','Local career · Level '+level(),'small');
+ profileEquippedCar(guest,getSkin(options.skin));
  driverStats(guest,[[masteryCount()+' / 33','Masteries'],[progress.laps,'Laps'],[progress.perfects,'Perfect drifts'],[progress.xp,'XP']]);
  socialBtn(guest,onlineUser?'Finish profile':'Sign in or create account',openOnline,'primary');socialBtn(guest,'Account settings',openOnline);return;
  }
@@ -2954,7 +3008,7 @@ async function driverProfile(id,back,knownName){
   var api=await loadOnline(),fields='circuit_id,player_id,display_name,time_ms,style,grade,place';
   function laps(uid){return api.from('ranked_board').select(fields).eq('ruleset',ONLINE_RULESET).eq('player_id',uid).order('circuit_id');}
   var relationship=me&&me!==id?friendEdges(api,me,id).then(function(edges){return {data:edges[0]||null};},function(e){return {data:null,error:e};}):null;
-  var results=await Promise.all([socialQuery(api.from('player_profiles').select('display_name').eq('id',id).maybeSingle()),socialQuery(laps(id)),socialQuery(api.from('driver_cards').select('*').eq('player_id',id).maybeSingle()),me&&me!==id?socialQuery(laps(me)):null,relationship]);
+  var results=await Promise.all([socialQuery(api.from('player_profiles').select('display_name').eq('id',id).maybeSingle()),socialQuery(laps(id)),socialQuery(api.from('driver_cards').select('*').eq('player_id',id).maybeSingle()),me&&me!==id?socialQuery(laps(me)):null,relationship,fetchEquippedCar(api,id)]);
   if(!socialValid(v)||byId('driver').hidden){if(v===socialVersion&&!byId('driver').hidden)driverProfile(id,back,knownName);return;}
   var prof=results[0].data,statsOK=!results[1].error,rows=(results[1].data||[]).filter(function(p){return Number.isInteger(+p.circuit_id)&&+p.circuit_id>=0&&+p.circuit_id<officialNames.length;}),card=results[2].data||{},mine=results[3]&&results[3].data||[],rel=results[4];
   if(!prof&&results[0].error&&knownName)prof={display_name:knownName};
@@ -2965,6 +3019,7 @@ async function driverProfile(id,back,knownName){
   var avatar=socialEl(head,'b',prof.display_name.slice(0,2).toUpperCase(),'initials');paintAvatar(avatar,card.avatar);var who=socialEl(head,'div',null);
   if(creatorDriver(id))decorateCreator(head,who,card);socialEl(who,'h2',prof.display_name);socialEl(who,'span',driverMottos[card.motto||0],'small');
   if(card.favourite!=null)socialEl(who,'div','Favourite · '+officialNames[card.favourite],'small');
+  profileEquippedCar(root,results[5]);if(me===id)publishEquippedCar();
   var actions=socialEl(root,'div',null,'row');function refresh(){driverProfile(id,back,prof.display_name);}
   if(me===id){var edit=editCard(root,card,id,refresh);socialBtn(actions,'Edit profile',function(){edit.hidden=!edit.hidden;});socialBtn(actions,'Friends',openFriends);socialBtn(actions,'Account settings',openOnline,'secondary-account');}
   else if(!me)socialBtn(actions,'Sign in to add friends',openOnline);
@@ -3061,17 +3116,19 @@ function validReplay(samples,ms,W){
 }
 async function openReplay(circuit,row,back){
  if(playing||!row||!tracks[circuit]||onlineCircuit(tracks[circuit])!==circuit)return;
- releaseReplay();var seq=replaySequence,W=buildWorld(tracks[circuit]),r={seq:seq,back:back||'board',W:W,row:row,samples:null,ms:Number(row.time_ms),at:0,speed:1,running:false,frame:0,last:0,wide:false,camera:null,cache:null};replaySession=r;
+ releaseReplay();var seq=replaySequence,W=buildWorld(tracks[circuit]),r={seq:seq,back:back||'board',W:W,row:row,samples:null,appearance:null,ms:Number(row.time_ms),at:0,speed:1,running:false,frame:0,last:0,wide:false,camera:null,cache:null};replaySession=r;
  show('replay');replayControls(false);text('replayBack',r.back==='picker'?'Back to circuit':'Back to leaderboard');text('replayCircuit',W.def.name+' · '+(Number(row.place)===1?'WORLD RECORD':'VERIFIED REPLAY'));text('replayDriver',(creatorDriver(row.player_id)?'♛ Creator · ':'')+(row.display_name||'Driver'));text('replayMeta','#'+row.place+' · Rank '+row.grade+' · '+row.style+' style');text('replayTime',time(0));text('replayElapsed',time(0));text('replayDuration',time(r.ms));text('replayPace','REPLAY');text('replayNotice','Loading verified replay…');byId('replayNotice').hidden=false;
  byId('replayScrub').value='0';byId('replaySpeed').value='1';text('replayCamera','Overview');text('replayToggle','Pause');
  var cv=byId('replayCanvas'),ctx=cv.getContext('2d');ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cv.width,cv.height);
  try{
-  var api=await loadOnline(),result=await api.from('ranked_ghosts').select('time_ms,ghost').eq('ruleset',ONLINE_RULESET).eq('circuit_id',circuit).eq('player_id',row.player_id).eq('time_ms',row.time_ms).maybeSingle();
+  var api=await loadOnline(),appearance=fetchEquippedCar(api,row.player_id),result=await api.from('ranked_ghosts').select('time_ms,ghost').eq('ruleset',ONLINE_RULESET).eq('circuit_id',circuit).eq('player_id',row.player_id).eq('time_ms',row.time_ms).maybeSingle();
   if(replaySession!==r||seq!==replaySequence)return;
   if(result.error)throw result.error;
   if(!result.data||Number(result.data.time_ms)!==r.ms)throw Error('This record changed or its replay is unavailable. Return to the leaderboard and refresh.');
   if(!validReplay(result.data.ghost,r.ms,W))throw Error('The stored replay is incomplete or incompatible.');
-  r.samples=result.data.ghost;byId('replayNotice').hidden=true;byId('replayScrub').max=String(r.ms);replayControls(true);seekReplay(0,!document.hidden);
+  r.samples=result.data.ghost;
+  appearance.then(function(skin){if(replaySession!==r||seq!==replaySequence)return;r.appearance=skin;if(r.samples)drawReplay(r,0);});
+  byId('replayNotice').hidden=true;byId('replayScrub').max=String(r.ms);replayControls(true);seekReplay(0,!document.hidden);
  }catch(e){
   if(replaySession===r&&seq===replaySequence){text('replayNotice',onlineError(e));byId('replayNotice').hidden=false;}
  }
@@ -3103,9 +3160,8 @@ function drawReplay(r,dt){
  var cam=r.camera,ctx=cv.getContext('2d');ctx.setTransform(ratio,0,0,ratio,0,0);ctx.fillStyle='#e9edf0';ctx.fillRect(0,0,w,h);ctx.save();ctx.translate(w/2,h/2);ctx.scale(cam.z,cam.z);ctx.translate(-cam.x,-cam.y);
  if(options.quality!=='low'&&cam.z>.21){var l=cam.x-w/(2*cam.z),top=cam.y-h/(2*cam.z),right=cam.x+w/(2*cam.z),bottom=cam.y+h/(2*cam.z);ctx.beginPath();for(var x=Math.floor(l/180)*180;x<right;x+=180){ctx.moveTo(x,top);ctx.lineTo(x,bottom);}for(var y=Math.floor(top/180)*180;y<bottom;y+=180){ctx.moveTo(l,y);ctx.lineTo(right,y);}ctx.strokeStyle='#dfe5e9';ctx.lineWidth=1/cam.z;ctx.stroke();}
  replayRoad(ctx,r,w,h,ratio,cam);
- // A solid spectator car, not the transparent race ghost. The server retains
- // position and heading only, so use a standard car rather than invent a skin.
- ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.a+Math.PI/2);if(r.wide)ctx.scale(Math.max(1,.34/cam.z),Math.max(1,.34/cam.z));carShape(ctx,getSkin('blue'),0,false,false);ctx.restore();ctx.restore();
+ // A solid spectator car, using the driver's latest synced cosmetic selection.
+ ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.a+Math.PI/2);if(r.wide)ctx.scale(Math.max(1,.34/cam.z),Math.max(1,.34/cam.z));carShape(ctx,onlineUser&&r.row.player_id===onlineUser.id?getSkin(options.skin):r.appearance||skins[0],0,false,false);ctx.restore();ctx.restore();
  replayHUD(r,p);
 }
 function replayFrame(t){
@@ -3211,15 +3267,16 @@ function finishRanked(){
  .finally(function(){onlinePending=false;onlineMessage('rankedResult',onlineLastRaceText);onlineMessage('rankedPickerStatus',onlineLastRaceText);refreshRankedButton();});
 }
 async function loadRaceGhost(){
- var run=++onlineGhostRun;onlineGhost=[];wrGhostName='';wrCreator=false;
- if(runModIds.length)return;
+ var run=++onlineGhostRun;onlineGhost=[];wrGhostName='';wrCreator=false;wrAppearance=null;wrAppearanceOwner=null;
+ if(practice||edReturn||runModIds.length)return;
  if(options.ghostMode!=='wr'&&options.ghostMode!=='both')return;
  var id=onlineCircuit(world&&world.def);if(id<0||!window.location||window.location.protocol==='file:')return;
  try{
   var wr=await getWorldRecord(id,false);if(!wr||run!==onlineGhostRun||!playing)return;
-  var api=await loadOnline(),r=await api.from('ranked_ghosts').select('time_ms,ghost').eq('ruleset',ONLINE_RULESET).eq('circuit_id',id).eq('player_id',wr.player_id).eq('time_ms',wr.time_ms).maybeSingle();
+  var api=await loadOnline(),appearance=fetchEquippedCar(api,wr.player_id),r=await api.from('ranked_ghosts').select('time_ms,ghost').eq('ruleset',ONLINE_RULESET).eq('circuit_id',id).eq('player_id',wr.player_id).eq('time_ms',wr.time_ms).maybeSingle();
   if(r.error||!r.data||run!==onlineGhostRun||!playing)return;
-  var ghost=r.data.ghost;if(Array.isArray(ghost)&&ghost.length<=2200&&ghost.every(function(p){return Array.isArray(p)&&p.length===3&&p.every(finite);})) {onlineGhost=ghost;wrGhostName=wr.display_name||'';wrCreator=creatorDriver(wr.player_id);}
+  var ghost=r.data.ghost;if(Array.isArray(ghost)&&ghost.length<=2200&&ghost.every(function(p){return Array.isArray(p)&&p.length===3&&p.every(finite);})) {onlineGhost=ghost;wrGhostName=wr.display_name||'';wrCreator=creatorDriver(wr.player_id);wrAppearanceOwner=wr.player_id;
+   appearance.then(function(skin){if(run===onlineGhostRun&&playing&&wrAppearanceOwner===wr.player_id)wrAppearance=skin;});}
  }catch(e){}
 }
 // Explicit local-save transfer across website origins. Never includes Supabase authentication.
