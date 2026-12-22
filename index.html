@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
-<title>Car Sandbox v1.91</title>
+<title>Car Sandbox v1.92</title>
 <meta name="claude:search" content="A top-down arcade drift racer for the browser. Drive time-attack laps on eleven built-in circuits, practise techniques in the driving academy, unlock car liveries, and build, save and race your own circuits in the track editor. Light, minimal 2D look in the style of classic top-down drift games.">
 <style>
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden}body{display:flex;padding:clamp(7px,2vw,24px);background:#e6e9ed;font:14px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#25323e}main{position:relative;flex:1;min-width:0;min-height:0;overflow:hidden;border-radius:14px;border:1px solid #a8b1bc;background:#f6f7f8;box-shadow:0 8px 30px #21334815}canvas{display:block}#game{width:100%;height:100%}button,select,input{font:inherit}button{border:1px solid #c6ced6;background:#fff;border-radius:8px;padding:11px 16px;color:#283743;cursor:pointer;font-weight:650;transition:background .16s,transform .16s,border-color .16s}button:hover:not(:disabled){background:#eef2f5;border-color:#8493a2;transform:translateY(-1px)}button:active:not(:disabled){transform:translateY(1px)}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #26879b;outline-offset:3px}button:disabled{cursor:not-allowed;opacity:.48}button.primary{background:#263745;border-color:#263745;color:#fff}button.primary:hover:not(:disabled){background:#405464}.subtle{color:#697987;line-height:1.5}.small{font-size:12px}.screen{position:absolute;inset:0;background:#f7f8fa;display:flex;align-items:center;justify-content:center;overflow:auto;padding:18px}.screen[hidden],[hidden]{display:none!important}.panel{width:min(100%,880px);max-height:100%;overflow:auto;padding:12px 4px;animation:appear .22s ease both}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#657888;font-weight:750}h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,6vw,64px);letter-spacing:-.065em;font-weight:800;line-height:.98}h2{font-size:27px;letter-spacing:-.035em}h3{font-size:17px}.row{display:flex;align-items:center;gap:10px}.between{display:flex;align-items:center;justify-content:space-between;gap:10px}.stack{display:grid;gap:12px}.home{display:grid;grid-template-columns:minmax(240px,1fr) minmax(260px,1fr);gap:35px;align-items:center}.home nav{display:grid;gap:9px;margin-top:24px}.home nav button{text-align:left;display:flex;justify-content:space-between;align-items:center;padding:15px 17px}.home-art{background:#fff;border:1px solid #dce2e7;border-radius:15px;padding:16px;position:relative;overflow:hidden}.home-art canvas{width:100%;aspect-ratio:1.05}.home-art .between{border-top:1px solid #e6eaee;padding-top:12px}.home-stats{display:flex;gap:16px;align-items:center;margin-top:14px;font-variant-numeric:tabular-nums}.home-stats b{display:block;font-size:17px}.progress{height:5px;background:#e1e6eb;border-radius:9px;overflow:hidden}.progress>div{height:100%;background:#368e9c;transition:width .15s}.picker-content{width:min(100%,760px)}.picker-head{margin-bottom:12px}.cycle{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:12px;align-items:center}.cycle>button{height:50px;font-size:24px;padding:0}.track-card{border:1px solid #d5dde4;border-radius:14px;background:white;overflow:hidden;animation:appear .21s ease both}.track-preview{width:100%;height:clamp(170px,34vh,330px);background:#f1f3f5}.track-info{padding:15px 18px;display:grid;gap:8px}.track-info h3{font-size:23px;letter-spacing:-.04em}.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-top:10px;border-top:1px solid #e5e9ed}.statgrid>div{padding:3px 0}.statgrid b{display:block;font-size:16px;font-variant-numeric:tabular-nums}.statgrid span{font-size:11px;color:#667787}.dots{display:flex;justify-content:center;gap:6px;margin:12px 0}.dots button{border:0;width:9px;height:9px;padding:0;background:#cbd3db;border-radius:50%;transform:none}.dots button.active{background:#374b5e;width:22px;border-radius:6px}.actions{display:flex;gap:9px}.actions .primary{flex:1}.notice{border:1px solid #c3dce0;background:#eaf5f5;border-radius:9px;padding:10px 13px;color:#1c6470;font-weight:650;margin:0 0 10px;line-height:1.4}.garage-layout{display:grid;grid-template-columns:minmax(210px,.85fr) minmax(250px,1.15fr);gap:15px}.garage-show{background:white;border:1px solid #d7dfe6;border-radius:14px;padding:14px;display:grid;gap:9px;align-content:start}.garage-show canvas{width:100%;height:230px;background:#f3f5f7;border-radius:10px}.skin-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:49vh;overflow:auto;padding:2px}.skin-option{text-align:left;padding:9px;display:flex;gap:9px;align-items:center;min-height:60px}.skin-option.active{border:2px solid #368e9c;background:#e9f3f4}.skin-option.locked{color:#75818c}.swatch{height:39px;width:24px;flex:none;border-radius:7px;border:2px solid #25323e44;box-shadow:inset 0 0 0 2px #ffffff55}.skin-option small{display:block;font-weight:400;font-size:11px;color:#6c7a88;margin-top:3px}.selects{display:grid;grid-template-columns:1fr 1fr;gap:8px}.selects label{display:grid;gap:4px;color:#607180;font-size:12px}select{width:100%;padding:8px;background:white;border:1px solid #c5cfd8;border-radius:7px;color:#283743}.settings-panel{max-width:470px}.setting{display:grid;gap:8px;padding:13px 0;border-top:1px solid #e0e5e9}.setting .row>button{flex:1}.setting button[aria-pressed=true]{background:#dcecef;border-color:#408e98}.setting input[type=range]{width:100%;accent-color:#368e9c}.setting input[type=checkbox]{accent-color:#368e9c}.lesson-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}.lesson-grid button{text-align:left;padding:12px}.lesson-grid small{display:block;font-weight:400;font-size:12px;color:#687888;margin-top:4px;line-height:1.4}.result-panel{width:min(100%,600px);display:grid;gap:14px}.result-main{background:#fff;border:1px solid #d4dce3;border-radius:14px;padding:20px}.grade{font-size:84px;font-weight:850;letter-spacing:-.06em;color:#2b7984;line-height:1}.result-time{font-size:34px;font-weight:750;letter-spacing:-.04em;white-space:nowrap;font-variant-numeric:tabular-nums}.rankbar{margin:10px 0}.result-events{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}.result-events div{background:#eef2f4;border-radius:8px;padding:9px}.result-events b{display:block;font-size:18px}.hud{position:absolute;pointer-events:none;user-select:none}.hud-card{background:#ffffffeb;border:1px solid #cfd7df;border-radius:10px;box-shadow:0 2px 9px #2c3a4610;padding:9px 12px}.hud h3{font-size:12px;letter-spacing:.02em}.hud small{font-size:11px;color:#617383}#raceHUD{top:12px;right:12px;text-align:right;min-width:145px}#clock{font-size:25px;font-weight:750;font-variant-numeric:tabular-nums;letter-spacing:-.04em}#raceStatus{color:#5a6d7d;font-size:12px;margin-top:2px}#mapHUD{top:12px;left:12px;width:158px;padding:9px}#mini{width:138px;height:105px;margin:5px 0}#mapProgress{font-size:10px;color:#5f7281}#styleHUD{bottom:12px;left:12px;width:178px}#styleScore{font-size:23px;font-weight:750;font-variant-numeric:tabular-nums}#styleInfo{font-size:11px;color:#657684}#nitroHUD{right:12px;bottom:12px;width:150px}#nitroLabel{font-size:10px;font-weight:750;letter-spacing:.035em}#nitroPct{font-size:22px;font-weight:750;font-variant-numeric:tabular-nums}#nitroFill{background:#0b9caa}#hintHUD{top:12px;left:12px;width:min(330px,49%);line-height:1.4}#lessonHint{margin-top:4px;color:#526574;font-size:12px}#centerHUD{top:17%;left:50%;transform:translateX(-50%);text-align:center;max-width:70%;font-size:12px;font-weight:700;letter-spacing:.04em;color:#2d4355;text-shadow:0 1px 5px white}#centerBig{font-size:42px;font-weight:850;letter-spacing:-.05em;line-height:1.12}#boostHUD{bottom:13px;left:50%;transform:translateX(-50%);width:min(200px,33%);text-align:center;color:#1c617a;font-weight:750;font-size:11px}#boostFill{background:#358daa}#driftHUD{position:absolute;left:50%;top:70%;transform:translate(-50%,-50%);width:124px;pointer-events:none;text-align:center;color:#794d18;font-size:10px;font-weight:800;letter-spacing:.04em;text-shadow:0 1px 4px white}#driftBar{height:7px;border-radius:6px;background:#c1cbd3;position:relative;margin-top:5px;border:1px solid #fff;overflow:hidden}#driftFill{height:100%;background:#b48738}#driftPerfect{position:absolute;left:66.4%;width:13.9%;height:100%;top:0;background:#50a3db}#driftHUD.perfect{color:#1576a8}#driftHUD.perfect #driftFill{background:#248cc6}.pause-box{width:min(370px,100%);display:grid;gap:9px;background:white;border:1px solid #d7dfe5;border-radius:14px;padding:22px}#pause{background:#e6ebefbe;backdrop-filter:blur(3px)}#error{position:absolute;bottom:8px;left:8px;right:8px;padding:8px;background:#fff5db;color:#7d3c17;border-radius:6px;z-index:30;font-size:12px}kbd{display:inline-block;border:1px solid #cbd3da;border-bottom-width:2px;background:#fff;padding:2px 4px;border-radius:4px;font:11px system-ui}
@@ -331,7 +331,7 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 @media(prefers-reduced-motion:reduce){#driver .creator-banner *,#driver .creator-banner:after,#driver .creator-banner .initials:before{animation:none!important}}
 #driver .creator-banner.still *,#driver .creator-banner.still:after,#driver .creator-banner.still .initials:before{animation:none!important}
 
-/* v1.91: results diagnostics and public career-level leaderboard */
+/* v1.92: results diagnostics and public career-level leaderboard */
 .home-side{display:grid;gap:10px;min-width:0}
 .home-side .home-art{padding:12px}
 .home-side .home-art canvas{width:100%;height:auto;max-height:clamp(140px,34vh,330px);object-fit:contain;background:#f1f3f5}
@@ -361,13 +361,13 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 @media(max-width:520px){.level-row{grid-template-columns:24px minmax(0,1fr) 53px 73px;gap:4px;padding:8px 7px;font-size:12px}}
 @media(max-height:620px) and (min-width:691px){.home-side .home-art canvas{max-height:170px}.home-side .home-art .between{padding-top:6px}.level-mini-row{padding:4px 3px}}
 
-/* v1.91: optional social sign-in, same white account design. */
+/* v1.92: optional social sign-in, same white account design. */
 .google-login{display:flex;align-items:center;justify-content:center;min-height:42px;width:100%;font-weight:650;color:#263746;border:1px solid #aebdc8;background:#fff;border-radius:8px}
 .google-login:hover:not(:disabled){background:#f1f5f7;border-color:#8095a4}
 .auth-divider{display:flex;align-items:center;gap:10px;color:#687c89;font-size:11px;margin:0 0 2px}
 .auth-divider:before,.auth-divider:after{content:'';height:1px;flex:1;background:#dce3e7}
 #onlineGoogleNameHint{line-height:1.45;margin:-2px 0 0}
-/* v1.91: responsive mobile shell and dedicated touch driving controls. */
+/* v1.92: responsive mobile shell and dedicated touch driving controls. */
 #touchControls{position:absolute;left:0;right:0;bottom:0;z-index:5;pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:none;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:end;gap:8px;padding:8px 10px 10px}
 #touchControls[hidden]{display:none!important}
 .touch-steer,.touch-pedals,.touch-tools{display:grid;gap:7px;pointer-events:none}
@@ -581,14 +581,14 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 #touchEscape{position:absolute;left:50%;bottom:56px;transform:translateX(-50%);z-index:5;font-size:12px;font-weight:750;padding:10px 15px;min-height:44px;background:#f8fafbf2;border-color:#b3bec8;touch-action:manipulation}
 #touchEscape:hover,#touchEscape:active{transform:translateX(-50%)}
 
-/* v1.91: bot-check panel follows the existing white account UI. */
+/* v1.92: bot-check panel follows the existing white account UI. */
 .captcha-panel{display:grid;gap:7px;padding:8px;background:#f2f5f7;border:1px solid #d6dfe5;border-radius:8px;min-width:0}
 #onlineCaptchaWidget{min-width:0;max-width:100%;display:flex;justify-content:flex-start;overflow:hidden}
 #onlineCaptchaRetry{font-size:11px;padding:7px 9px;white-space:nowrap}
 #onlineCaptchaStatus{min-width:0}
 #picker .picker-head .row{flex-wrap:nowrap;flex-shrink:0}
 @media(max-width:690px){#picker .picker-head h2{font-size:20px}#picker .picker-head .row{gap:5px}#picker #back{padding:8px 10px}}
-/* v1.91: custom controls use the same compact settings card as other options. */
+/* v1.92: custom controls use the same compact settings card as other options. */
 .keybind-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
 .keybind-row{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0;padding:5px 7px;border:1px solid #d9e0e5;border-radius:7px;background:#f5f7f8}
 .keybind-row span{font-size:12px;color:#425361;min-width:0}
@@ -603,7 +603,7 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 <canvas id="game" aria-label="Driving circuit"></canvas>
 <section class="screen" id="driver" hidden><div class="panel social-panel"><div class="between"><h2>Driver profile</h2><button id="driverBack">Back</button></div><p class="small subtle" id="driverStatus" role="status"></p><div id="driverContent"></div></div></section>
 <section class="screen" id="friends" hidden><div class="panel social-panel"><div class="between"><h2>Friends</h2><button id="friendsBack">Back</button></div><div class="row"><input type="search" id="friendSearch" maxlength="20" placeholder="Find a driver by username" aria-label="Username"><button class="primary" id="friendFind">Search</button><button id="friendClear">Clear search</button></div><p class="small subtle" id="friendStatus" role="status"></p><div id="friendsContent"></div></div></section>
-<section class="screen" id="menu"><div class="panel home"><div><div class="eyebrow">Arcade driving · v1.91</div><h1>Car<br>Sandbox</h1><p class="subtle" style="margin-top:12px">Master the line. Chain the drift. Chase your best.</p><button id="myDriver"><b>My profile</b><span id="onlineNavLabel">Sign in</span><span>→</span></button><div class="menu-group"><button id="tabRace" aria-pressed="true">Race</button><button id="tabDriver" aria-pressed="false">Driver</button><button id="tabMore" aria-pressed="false">More</button></div><nav id="linksRace"><button class="primary" id="enter">Choose circuit <span>→</span></button><button id="boardHome">World leaderboard <span>→</span></button><button id="practiceOpen">Practice <span>→</span></button><button id="editorOpen">Track editor <span>→</span></button></nav><nav id="linksDriver" hidden><button id="friendsNav">Friends <span>→</span></button><button id="garageOpen">Garage <span id="garageCount">4 / 77</span></button><button id="cosmeticNav">Cosmetics <span id="cosmeticNavCount">0 / 42</span></button></nav><nav id="linksMore" hidden><button id="achievementNav">Achievements <span id="achievementNavCount">0 / 0</span></button><button id="statsOpen">Statistics <span>→</span></button><button id="settingsOpen">Settings <span>→</span></button></nav><div class="home-stats"><div><b id="homeLevel">Level 1</b><span class="subtle small">Driver progress</span></div><div><b id="homeMasteries">0 / 33</b><span class="subtle small">Circuits mastered</span></div></div><div class="progress" style="margin-top:8px"><div id="homeXP" style="width:0%"></div></div></div><div class="home-side"><div class="home-art"><canvas id="homeArt" width="490" height="460" aria-label="Circuit and car preview"></canvas><div class="between"><div><b>Time attack</b><div class="small subtle">Original circuits · best-lap ghosts</div></div><span class="eyebrow" id="trackCount">33 tracks</span></div></div>
+<section class="screen" id="menu"><div class="panel home"><div><div class="eyebrow">Arcade driving · v1.92</div><h1>Car<br>Sandbox</h1><p class="subtle" style="margin-top:12px">Master the line. Chain the drift. Chase your best.</p><button id="myDriver"><b>My profile</b><span id="onlineNavLabel">Sign in</span><span>→</span></button><div class="menu-group"><button id="tabRace" aria-pressed="true">Race</button><button id="tabDriver" aria-pressed="false">Driver</button><button id="tabMore" aria-pressed="false">More</button></div><nav id="linksRace"><button class="primary" id="enter">Choose circuit <span>→</span></button><button id="boardHome">World leaderboard <span>→</span></button><button id="practiceOpen">Practice <span>→</span></button><button id="editorOpen">Track editor <span>→</span></button></nav><nav id="linksDriver" hidden><button id="friendsNav">Friends <span>→</span></button><button id="garageOpen">Garage <span id="garageCount">4 / 77</span></button><button id="cosmeticNav">Cosmetics <span id="cosmeticNavCount">0 / 42</span></button></nav><nav id="linksMore" hidden><button id="achievementNav">Achievements <span id="achievementNavCount">0 / 0</span></button><button id="statsOpen">Statistics <span>→</span></button><button id="settingsOpen">Settings <span>→</span></button></nav><div class="home-stats"><div><b id="homeLevel">Level 1</b><span class="subtle small">Driver progress</span></div><div><b id="homeMasteries">0 / 33</b><span class="subtle small">Circuits mastered</span></div></div><div class="progress" style="margin-top:8px"><div id="homeXP" style="width:0%"></div></div></div><div class="home-side"><div class="home-art"><canvas id="homeArt" width="490" height="460" aria-label="Circuit and car preview"></canvas><div class="between"><div><b>Time attack</b><div class="small subtle">Original circuits · best-lap ghosts</div></div><span class="eyebrow" id="trackCount">33 tracks</span></div></div>
  <aside class="level-card" aria-label="Global level leaderboard"><div class="between"><h3>Level leaders</h3><button id="homeLevelBoard" class="small">View all →</button></div><p id="homeLevelStatus" class="small subtle" role="status">Loading levels…</p><div id="homeLevelRows"></div></aside></div></div></section>
 <section class="screen" id="picker" hidden><div class="panel picker-content"><div class="between picker-head"><div><div class="eyebrow">Time attack</div><h2>Choose circuit</h2></div><div class="row"><div class="small subtle" id="trackNumber">01 / 11</div><button id="back">Back</button></div></div><div class="cup-tabs"><button id="cupOrigins" aria-pressed="true">Origins Grand Prix <span id="originsProgress"></span></button><button id="cupVelocity" aria-pressed="false">Velocity Grand Prix <span id="velocityProgress"></span></button><button id="cupApex" aria-pressed="false">Apex Grand Prix <span id="apexProgress"></span></button><button id="cupCustom" aria-pressed="false">Custom</button></div><div id="cupLockNotice" class="notice" hidden></div><div id="lastResult" class="notice" hidden></div><div id="masteryBanner" class="mastery-banner"><b id="masteryBadge">◇ MASTERY</b><span id="masteryTarget"></span><span id="masteryReward"></span></div><div class="picker-layout"><div><div class="cycle"><button id="prev" aria-label="Previous circuit">‹</button><article class="track-card" id="trackCard"><canvas id="trackPreview" class="track-preview" width="700" height="340" aria-label="Circuit layout"></canvas><div class="track-info"><div class="between"><h3 id="trackName"></h3><span id="trackDifficulty" class="eyebrow"></span></div><p id="trackDesc" class="subtle small"></p><div class="small subtle"><span style="color:#198d9b">● Boost pads</span> &nbsp; <span style="color:#428b69">● Precision gates</span> &nbsp; <span style="color:#a37b2f">● Drift zones</span><span id="velocityLegend" hidden> &nbsp; <span style="color:#7560ca">● Nitro power</span> &nbsp; <span style="color:#ab771c">● Corner guides</span></span><span id="apexLegend" hidden> &nbsp; <span style="color:#b75d40">● Conveyor</span> &nbsp; <span style="color:#087f89">● Overdrive surface</span></span></div><div class="statgrid"><div><span>Personal best</span><b id="bestTime">—</b></div><div><span>Best rank</span><b id="bestRank">—</b></div><div><span>Distance</span><b id="trackLength">—</b></div></div><div id="wrPanel" hidden><div><div class="small subtle">World record · <span id="wrHolder">—</span></div><b id="wrTime">—</b></div><div class="row"><button id="wrWatch" hidden>▶ Watch WR</button><button id="wrViewButton">Leaderboard</button></div></div><p id="rankTarget" class="small subtle"></p><details class="rank-rules"><summary>Rank requirements</summary><p id="rankRulesText">D: below 52 · C: 52+ · B: 68+ · A: 83+ (pace 47/60, style 25/40 minimum). S: 94+ (pace 56/60, style 34/40 minimum), no impacts, and a perfect drift OR both precision gates + two clean sectors. Earlier grades are marked old. Velocity v1.58 uses new personal bests; old layout records remain archived. Distinct speed boosts stack, with diminishing gains on the strongest combinations.</p></details></div></article><button id="next" aria-label="Next circuit">›</button></div><div class="dots" id="dots"></div></div><aside class="mod-panel"><div class="mod-head"><h3>Modifiers</h3><span class="mod-tag">Offline only</span></div><p id="modUnlock"></p><div class="mod-list" id="modList"></div><div class="mod-foot"><div class="between"><b class="small" id="modCount">0 active</b><button id="modReset">Reset</button></div><p>Modified runs are just for fun. No times, style, records, XP or mastery are saved.</p></div></aside></div><p id="rankedPickerStatus" class="notice" hidden></p><div class="actions"><button id="newTrack">New track</button><button id="editTrack" hidden>Edit</button><button id="drive">Race offline</button><button id="rankedDrive" class="primary" hidden>Ranked race</button></div></div></section>
 <section class="screen" id="online" hidden><div class="panel online-panel">
@@ -1407,8 +1407,95 @@ function registerSpecialCars(){
  var vanguard=skin('special_vanguard','Vanguard R',7,'Prototype','#28433f','#091f25','#8cf1cf','vanguard','V','Invitation-only racer. Emerald metallic panels, silver aero fins and mint-green power rails.',[]);
  vanguard.special=true;vanguard.test=function(){return specialAvailable(vanguard.id);};
  vanguard.model=model('Vanguard · Invitation prototype',[9,-36,16,-31,19,-23,16,-13,9,-6,10,7,18,18,19,28,13,35,8,36],['canopy',7,-18,34],'blade',-24,24,16);
- skins.push(genesis,vanguard);
+ var og=skin('special_og','OG',7,'Prototype','#0874ef','#0a111c','#62c7ff','og','OG','Special blue-and-black hypercar. Sculpted electric-blue fenders, carbon centre spine, wraparound glass and a full-width rear wing.',[]);
+ og.special=true;og.test=function(){return specialAvailable(og.id);};
+ og.model=model('OG · Blue carbon hypercar',[9,-36,15,-35,18,-31,19,-24,19,-16,14,-5,14,3,18,13,19,22,18,30,14,35,10,36],['canopy',10,-18,34],'wing',-22,23,16);
+ skins.push(genesis,vanguard,og);
 }
+// OG: sculpted, Koenigsegg-inspired blue/carbon hypercar artwork.
+// Nose faces -Y. Every physical part remains inside the shared 72 x 42 hull.
+function drawOG(ctx,skin,turn,brake,ghost){
+ var black='#070e18',carbon='#111b29',light='#e0f9ff';
+ var paint=ctx.createLinearGradient(-20,-2,20,4);
+ paint.addColorStop(0,'#063375');paint.addColorStop(.19,'#086be6');paint.addColorStop(.36,'#3bbcff');paint.addColorStop(.51,'#087cee');paint.addColorStop(.72,'#167af2');paint.addColorStop(.88,'#0c53c8');paint.addColorStop(1,'#072859');
+ var glass=ctx.createLinearGradient(-13,-19,10,20);
+ glass.addColorStop(0,'#5b879b');glass.addColorStop(.21,'#1a3a4c');glass.addColorStop(.48,'#0a1624');glass.addColorStop(.76,'#182b41');glass.addColorStop(1,'#090f19');
+ var darkMetal=ctx.createLinearGradient(-6,0,6,0);
+ darkMetal.addColorStop(0,'#090e16');darkMetal.addColorStop(.4,'#263443');darkMetal.addColorStop(.65,'#111824');darkMetal.addColorStop(1,'#070e18');
+ ctx.save();ctx.lineJoin='round';ctx.lineCap='round';
+ if(!ghost){round(ctx,-20,-34,42,73,10,'rgba(10,27,45,.17)');}
+ // Wide rubber, exposed forged rims and blue calipers.
+ for(var side=-1;side<=1;side+=2){
+  for(var axle=0;axle<2;axle++){ctx.save();ctx.translate(side*16,axle?23:-22);if(!axle)ctx.rotate(turn||0);
+   round(ctx,-5,-10,10,20,2,'#0b1019');round(ctx,-3.4,-7.7,6.8,15.4,2,'#394a5c');
+   round(ctx,-2.5,-6.8,5,13.6,1.8,'#101a26');line(ctx,-2.4,-4,2.4,4,'#798b9a',.85);line(ctx,2.4,-4,-2.4,4,'#798b9a',.85);
+   round(ctx,side*1.2-1,-3,2,6,1,'#258dff');ctx.restore();}
+ }
+ // Smooth hypercar silhouette: wide teardrop fenders, waist, massive rear haunches.
+ ctx.beginPath();ctx.moveTo(-9,-35.6);ctx.bezierCurveTo(-15,-35.5,-19,-31,-19,-24);
+ ctx.bezierCurveTo(-20,-16,-16,-11,-14,-5);ctx.bezierCurveTo(-14.5,3,-17.8,11,-19,20);
+ ctx.bezierCurveTo(-20,29,-16.7,34.5,-10.5,35.5);ctx.quadraticCurveTo(0,36.3,10.5,35.5);
+ ctx.bezierCurveTo(16.7,34.5,20,29,19,20);ctx.bezierCurveTo(17.8,11,14.5,3,14,-5);
+ ctx.bezierCurveTo(16,-11,20,-16,19,-24);ctx.bezierCurveTo(19,-31,15,-35.5,9,-35.6);ctx.quadraticCurveTo(0,-36.3,-9,-35.6);ctx.closePath();
+ ctx.fillStyle=paint;ctx.fill();ctx.strokeStyle=black;ctx.lineWidth=.85;ctx.stroke();
+ // Carbon longitudinal spine, tapered like the reference's black centre stripe.
+ ctx.beginPath();ctx.moveTo(-3.6,-34.6);ctx.quadraticCurveTo(-6.1,-26,-6.4,-17);ctx.lineTo(-5,12);
+ ctx.quadraticCurveTo(-4.5,24,-5.6,33);ctx.lineTo(5.6,33);ctx.quadraticCurveTo(4.5,24,5,12);
+ ctx.lineTo(6.4,-17);ctx.quadraticCurveTo(6.1,-26,3.6,-34.6);ctx.closePath();ctx.fillStyle=darkMetal;ctx.fill();
+ // Raised bonnet spear and paired, curved LED headlamps; flowing blue shoulder ridges.
+ for(var q=-1;q<=1;q+=2){
+  ctx.save();ctx.scale(q,1);
+  ctx.beginPath();ctx.moveTo(8,-33);ctx.quadraticCurveTo(15,-34,17,-28);ctx.quadraticCurveTo(17.2,-25,14.6,-23);
+  ctx.quadraticCurveTo(11,-28,8,-33);ctx.closePath();ctx.fillStyle='#091422';ctx.fill();
+  ctx.beginPath();ctx.moveTo(9.8,-31.8);ctx.quadraticCurveTo(14.7,-32.9,15.9,-27.7);ctx.lineTo(14.8,-26.4);
+  ctx.quadraticCurveTo(12.8,-29.3,9.8,-31.8);ctx.strokeStyle=light;ctx.lineWidth=1.4;ctx.stroke();
+  line(ctx,14.1,-30.3,15.8,-28.5,'#88c9ff',.95);
+  ctx.beginPath();ctx.moveTo(10,-21);ctx.quadraticCurveTo(17,-16,15,-8);ctx.strokeStyle='#62c7ff';ctx.lineWidth=1.05;ctx.stroke();
+  // Leading fender cooling louvers.
+  ctx.beginPath();ctx.moveTo(14.5,-21.5);ctx.lineTo(17,-20);ctx.quadraticCurveTo(16.6,-15.8,15.2,-13.5);ctx.lineTo(12.6,-15);ctx.closePath();ctx.fillStyle=carbon;ctx.fill();
+  for(var j=0;j<3;j++)line(ctx,14-j*.45,-19+j*1.6,16-j*.27,-18+j*1.6,'#647789',.65);
+  // Swept black side intake and exposed carbon rocker.
+  ctx.beginPath();ctx.moveTo(13.4,-4.5);ctx.quadraticCurveTo(15,4,17.9,13);ctx.lineTo(16.2,17);
+  ctx.quadraticCurveTo(12.8,14.4,10.8,7);ctx.lineTo(11.5,-1);ctx.closePath();ctx.fillStyle=black;ctx.fill();
+  ctx.beginPath();ctx.moveTo(14.3,4);ctx.quadraticCurveTo(15.3,10.5,17,13.6);ctx.strokeStyle='#3fb4ff';ctx.lineWidth=1.1;ctx.stroke();
+  line(ctx,17.3,18,17.9,26,'#202c3a',2);line(ctx,15.9,19,16.4,25,'#6acbff',.8);
+  // Rear engine fender vents.
+  ctx.beginPath();ctx.moveTo(11,19);ctx.quadraticCurveTo(16,17,16,22);ctx.lineTo(14,28);ctx.lineTo(9,28);ctx.closePath();ctx.fillStyle=carbon;ctx.fill();
+  for(j=0;j<4;j++)line(ctx,11-j*.23,20.7+j*1.65,15-j*.48,20.9+j*1.65,'#758695',.68);
+  // Low carbon mirror stalk, kept within 21-unit half-width.
+  line(ctx,12.1,-6.2,18,-7.3,black,1.5);round(ctx,17.6,-9.6,3.3,4.9,1.35,black);line(ctx,18.2,-9,20,-8.4,'#6895be',.55);
+  ctx.restore();
+ }
+ // Wraparound windscreen and low curved roof, distinct from the original game cars.
+ ctx.beginPath();ctx.moveTo(0,-19.1);ctx.bezierCurveTo(9.1,-18.8,13.6,-13.5,13,-6);
+ ctx.bezierCurveTo(12.5,1.2,10.1,5.1,9.6,10.8);ctx.quadraticCurveTo(8.4,16.1,0,16.4);
+ ctx.quadraticCurveTo(-8.4,16.1,-9.6,10.8);ctx.bezierCurveTo(-10.1,5.1,-12.5,1.2,-13,-6);
+ ctx.bezierCurveTo(-13.6,-13.5,-9.1,-18.8,0,-19.1);ctx.closePath();ctx.fillStyle=glass;ctx.fill();ctx.strokeStyle=black;ctx.lineWidth=.95;ctx.stroke();
+ ctx.beginPath();ctx.moveTo(-11.8,-11.5);ctx.quadraticCurveTo(0,-20,11.8,-11.5);ctx.lineTo(9.9,-5.5);
+ ctx.quadraticCurveTo(0,-11,-9.9,-5.5);ctx.closePath();ctx.fillStyle='#315a70';ctx.fill();
+ ctx.beginPath();ctx.moveTo(-9.8,-12.2);ctx.quadraticCurveTo(0,-18.7,9.8,-12.2);ctx.strokeStyle='#a8d9ec';ctx.lineWidth=.75;ctx.stroke();
+ // Blue roof arc and carbon roof scoop.
+ ctx.beginPath();ctx.moveTo(-9.3,-4.5);ctx.quadraticCurveTo(0,-8,9.3,-4.5);ctx.lineTo(7.5,7.5);
+ ctx.quadraticCurveTo(0,12.8,-7.5,7.5);ctx.closePath();ctx.fillStyle=paint;ctx.fill();
+ ctx.beginPath();ctx.moveTo(-3,-5.6);ctx.quadraticCurveTo(0,-7.5,3,-5.6);ctx.lineTo(2.3,10.2);ctx.quadraticCurveTo(0,11.4,-2.3,10.2);ctx.closePath();ctx.fillStyle=darkMetal;ctx.fill();
+ line(ctx,-1.8,-4.4,1.8,-4.4,'#8ac2e9',.75);
+ // Glass engine hatch, turbine/vent details and rear diffuser.
+ round(ctx,-4.9,16.9,9.8,13.1,2.6,black);round(ctx,-3.8,18.1,7.6,10.4,2,glass);
+ for(var v=0;v<4;v++){line(ctx,-2.7,20+2*v,2.7,20+2*v,'#576b7a',.78);}
+ line(ctx,0,19,0,28,'#a0b3c1',.7);
+ // Black rear wing with swept ends and delicate blue inlay.
+ round(ctx,-11.3,27.7,3,7,1,black);round(ctx,8.3,27.7,3,7,1,black);
+ ctx.beginPath();ctx.moveTo(-19.6,30.1);ctx.quadraticCurveTo(-10,31.1,0,30.3);ctx.quadraticCurveTo(10,31.1,19.6,30.1);
+ ctx.lineTo(20.2,34.8);ctx.quadraticCurveTo(0,36.2,-20.2,34.8);ctx.closePath();ctx.fillStyle=darkMetal;ctx.fill();
+ ctx.beginPath();ctx.moveTo(-19,30.9);ctx.quadraticCurveTo(0,33,19,30.9);ctx.strokeStyle='#4b8ed6';ctx.lineWidth=.8;ctx.stroke();
+ round(ctx,-2.2,31.4,4.4,3.65,.75,'#117fe9');
+ line(ctx,-15,35,-7,35,brake?'#fff0d8':'#e34b56',1.4);line(ctx,7,35,15,35,brake?'#fff0d8':'#e34b56',1.4);
+ // Low front splitter and small OG mark in the hood stripe.
+ ctx.beginPath();ctx.moveTo(-14.8,-33.5);ctx.quadraticCurveTo(0,-36.8,14.8,-33.5);ctx.strokeStyle=black;ctx.lineWidth=1.25;ctx.stroke();
+ ctx.fillStyle='#d5e7f9';ctx.font='800 3.8px system-ui,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('OG',0,-26.7);
+ ctx.restore();
+}
+
 function drawGenesis(ctx,skin,turn,brake,ghost){
  var ink='#09151f',gold='#d5aa5c',light='#fff0c5',teal='#5cfae3',glass='#112c3e';
  var metal=ctx.createLinearGradient(-20,-12,21,18);metal.addColorStop(0,'#5b7682');metal.addColorStop(.24,'#c2d7db');metal.addColorStop(.50,'#f5fcfa');metal.addColorStop(.76,'#99bcc5');metal.addColorStop(1,'#657f8a');
@@ -1523,6 +1610,7 @@ function drawSovereign(ctx,skin,turn,brake,ghost){
 function carShape(ctx,skin,turn,brake,ghost){
  if(skin.id==='grand_sovereign'){drawSovereign(ctx,skin,turn,brake,ghost);return;}
  if(skin.id==='special_genesis'){drawGenesis(ctx,skin,turn,brake,ghost);return;}
+ if(skin.id==='special_og'){drawOG(ctx,skin,turn,brake,ghost);return;}
  var body=skin.body||'Coupe',a=skin.accent,d=skin.dark,p=skin.pattern||'classic',isGT=body==='GT',isProto=body==='Prototype',isHatch=body==='Hatch',isWedge=body==='Wedge',isDrift=body==='Drift',i,j,col,M=skin.model;
  ctx.save();ctx.lineJoin='round';
  if(!ghost)round(ctx,-20,-34,43,77,9,'rgba(23,35,45,.13)');
