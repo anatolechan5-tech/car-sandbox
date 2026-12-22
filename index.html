@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
-<title>Car Sandbox v1.92</title>
+<title>Car Sandbox v1.93</title>
 <meta name="claude:search" content="A top-down arcade drift racer for the browser. Drive time-attack laps on eleven built-in circuits, practise techniques in the driving academy, unlock car liveries, and build, save and race your own circuits in the track editor. Light, minimal 2D look in the style of classic top-down drift games.">
 <style>
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden}body{display:flex;padding:clamp(7px,2vw,24px);background:#e6e9ed;font:14px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#25323e}main{position:relative;flex:1;min-width:0;min-height:0;overflow:hidden;border-radius:14px;border:1px solid #a8b1bc;background:#f6f7f8;box-shadow:0 8px 30px #21334815}canvas{display:block}#game{width:100%;height:100%}button,select,input{font:inherit}button{border:1px solid #c6ced6;background:#fff;border-radius:8px;padding:11px 16px;color:#283743;cursor:pointer;font-weight:650;transition:background .16s,transform .16s,border-color .16s}button:hover:not(:disabled){background:#eef2f5;border-color:#8493a2;transform:translateY(-1px)}button:active:not(:disabled){transform:translateY(1px)}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #26879b;outline-offset:3px}button:disabled{cursor:not-allowed;opacity:.48}button.primary{background:#263745;border-color:#263745;color:#fff}button.primary:hover:not(:disabled){background:#405464}.subtle{color:#697987;line-height:1.5}.small{font-size:12px}.screen{position:absolute;inset:0;background:#f7f8fa;display:flex;align-items:center;justify-content:center;overflow:auto;padding:18px}.screen[hidden],[hidden]{display:none!important}.panel{width:min(100%,880px);max-height:100%;overflow:auto;padding:12px 4px;animation:appear .22s ease both}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#657888;font-weight:750}h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,6vw,64px);letter-spacing:-.065em;font-weight:800;line-height:.98}h2{font-size:27px;letter-spacing:-.035em}h3{font-size:17px}.row{display:flex;align-items:center;gap:10px}.between{display:flex;align-items:center;justify-content:space-between;gap:10px}.stack{display:grid;gap:12px}.home{display:grid;grid-template-columns:minmax(240px,1fr) minmax(260px,1fr);gap:35px;align-items:center}.home nav{display:grid;gap:9px;margin-top:24px}.home nav button{text-align:left;display:flex;justify-content:space-between;align-items:center;padding:15px 17px}.home-art{background:#fff;border:1px solid #dce2e7;border-radius:15px;padding:16px;position:relative;overflow:hidden}.home-art canvas{width:100%;aspect-ratio:1.05}.home-art .between{border-top:1px solid #e6eaee;padding-top:12px}.home-stats{display:flex;gap:16px;align-items:center;margin-top:14px;font-variant-numeric:tabular-nums}.home-stats b{display:block;font-size:17px}.progress{height:5px;background:#e1e6eb;border-radius:9px;overflow:hidden}.progress>div{height:100%;background:#368e9c;transition:width .15s}.picker-content{width:min(100%,760px)}.picker-head{margin-bottom:12px}.cycle{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:12px;align-items:center}.cycle>button{height:50px;font-size:24px;padding:0}.track-card{border:1px solid #d5dde4;border-radius:14px;background:white;overflow:hidden;animation:appear .21s ease both}.track-preview{width:100%;height:clamp(170px,34vh,330px);background:#f1f3f5}.track-info{padding:15px 18px;display:grid;gap:8px}.track-info h3{font-size:23px;letter-spacing:-.04em}.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-top:10px;border-top:1px solid #e5e9ed}.statgrid>div{padding:3px 0}.statgrid b{display:block;font-size:16px;font-variant-numeric:tabular-nums}.statgrid span{font-size:11px;color:#667787}.dots{display:flex;justify-content:center;gap:6px;margin:12px 0}.dots button{border:0;width:9px;height:9px;padding:0;background:#cbd3db;border-radius:50%;transform:none}.dots button.active{background:#374b5e;width:22px;border-radius:6px}.actions{display:flex;gap:9px}.actions .primary{flex:1}.notice{border:1px solid #c3dce0;background:#eaf5f5;border-radius:9px;padding:10px 13px;color:#1c6470;font-weight:650;margin:0 0 10px;line-height:1.4}.garage-layout{display:grid;grid-template-columns:minmax(210px,.85fr) minmax(250px,1.15fr);gap:15px}.garage-show{background:white;border:1px solid #d7dfe6;border-radius:14px;padding:14px;display:grid;gap:9px;align-content:start}.garage-show canvas{width:100%;height:230px;background:#f3f5f7;border-radius:10px}.skin-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:49vh;overflow:auto;padding:2px}.skin-option{text-align:left;padding:9px;display:flex;gap:9px;align-items:center;min-height:60px}.skin-option.active{border:2px solid #368e9c;background:#e9f3f4}.skin-option.locked{color:#75818c}.swatch{height:39px;width:24px;flex:none;border-radius:7px;border:2px solid #25323e44;box-shadow:inset 0 0 0 2px #ffffff55}.skin-option small{display:block;font-weight:400;font-size:11px;color:#6c7a88;margin-top:3px}.selects{display:grid;grid-template-columns:1fr 1fr;gap:8px}.selects label{display:grid;gap:4px;color:#607180;font-size:12px}select{width:100%;padding:8px;background:white;border:1px solid #c5cfd8;border-radius:7px;color:#283743}.settings-panel{max-width:470px}.setting{display:grid;gap:8px;padding:13px 0;border-top:1px solid #e0e5e9}.setting .row>button{flex:1}.setting button[aria-pressed=true]{background:#dcecef;border-color:#408e98}.setting input[type=range]{width:100%;accent-color:#368e9c}.setting input[type=checkbox]{accent-color:#368e9c}.lesson-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}.lesson-grid button{text-align:left;padding:12px}.lesson-grid small{display:block;font-weight:400;font-size:12px;color:#687888;margin-top:4px;line-height:1.4}.result-panel{width:min(100%,600px);display:grid;gap:14px}.result-main{background:#fff;border:1px solid #d4dce3;border-radius:14px;padding:20px}.grade{font-size:84px;font-weight:850;letter-spacing:-.06em;color:#2b7984;line-height:1}.result-time{font-size:34px;font-weight:750;letter-spacing:-.04em;white-space:nowrap;font-variant-numeric:tabular-nums}.rankbar{margin:10px 0}.result-events{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}.result-events div{background:#eef2f4;border-radius:8px;padding:9px}.result-events b{display:block;font-size:18px}.hud{position:absolute;pointer-events:none;user-select:none}.hud-card{background:#ffffffeb;border:1px solid #cfd7df;border-radius:10px;box-shadow:0 2px 9px #2c3a4610;padding:9px 12px}.hud h3{font-size:12px;letter-spacing:.02em}.hud small{font-size:11px;color:#617383}#raceHUD{top:12px;right:12px;text-align:right;min-width:145px}#clock{font-size:25px;font-weight:750;font-variant-numeric:tabular-nums;letter-spacing:-.04em}#raceStatus{color:#5a6d7d;font-size:12px;margin-top:2px}#mapHUD{top:12px;left:12px;width:158px;padding:9px}#mini{width:138px;height:105px;margin:5px 0}#mapProgress{font-size:10px;color:#5f7281}#styleHUD{bottom:12px;left:12px;width:178px}#styleScore{font-size:23px;font-weight:750;font-variant-numeric:tabular-nums}#styleInfo{font-size:11px;color:#657684}#nitroHUD{right:12px;bottom:12px;width:150px}#nitroLabel{font-size:10px;font-weight:750;letter-spacing:.035em}#nitroPct{font-size:22px;font-weight:750;font-variant-numeric:tabular-nums}#nitroFill{background:#0b9caa}#hintHUD{top:12px;left:12px;width:min(330px,49%);line-height:1.4}#lessonHint{margin-top:4px;color:#526574;font-size:12px}#centerHUD{top:17%;left:50%;transform:translateX(-50%);text-align:center;max-width:70%;font-size:12px;font-weight:700;letter-spacing:.04em;color:#2d4355;text-shadow:0 1px 5px white}#centerBig{font-size:42px;font-weight:850;letter-spacing:-.05em;line-height:1.12}#boostHUD{bottom:13px;left:50%;transform:translateX(-50%);width:min(200px,33%);text-align:center;color:#1c617a;font-weight:750;font-size:11px}#boostFill{background:#358daa}#driftHUD{position:absolute;left:50%;top:70%;transform:translate(-50%,-50%);width:124px;pointer-events:none;text-align:center;color:#794d18;font-size:10px;font-weight:800;letter-spacing:.04em;text-shadow:0 1px 4px white}#driftBar{height:7px;border-radius:6px;background:#c1cbd3;position:relative;margin-top:5px;border:1px solid #fff;overflow:hidden}#driftFill{height:100%;background:#b48738}#driftPerfect{position:absolute;left:66.4%;width:13.9%;height:100%;top:0;background:#50a3db}#driftHUD.perfect{color:#1576a8}#driftHUD.perfect #driftFill{background:#248cc6}.pause-box{width:min(370px,100%);display:grid;gap:9px;background:white;border:1px solid #d7dfe5;border-radius:14px;padding:22px}#pause{background:#e6ebefbe;backdrop-filter:blur(3px)}#error{position:absolute;bottom:8px;left:8px;right:8px;padding:8px;background:#fff5db;color:#7d3c17;border-radius:6px;z-index:30;font-size:12px}kbd{display:inline-block;border:1px solid #cbd3da;border-bottom-width:2px;background:#fff;padding:2px 4px;border-radius:4px;font:11px system-ui}
@@ -331,7 +331,7 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 @media(prefers-reduced-motion:reduce){#driver .creator-banner *,#driver .creator-banner:after,#driver .creator-banner .initials:before{animation:none!important}}
 #driver .creator-banner.still *,#driver .creator-banner.still:after,#driver .creator-banner.still .initials:before{animation:none!important}
 
-/* v1.92: results diagnostics and public career-level leaderboard */
+/* v1.93: results diagnostics and public career-level leaderboard */
 .home-side{display:grid;gap:10px;min-width:0}
 .home-side .home-art{padding:12px}
 .home-side .home-art canvas{width:100%;height:auto;max-height:clamp(140px,34vh,330px);object-fit:contain;background:#f1f3f5}
@@ -361,13 +361,13 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 @media(max-width:520px){.level-row{grid-template-columns:24px minmax(0,1fr) 53px 73px;gap:4px;padding:8px 7px;font-size:12px}}
 @media(max-height:620px) and (min-width:691px){.home-side .home-art canvas{max-height:170px}.home-side .home-art .between{padding-top:6px}.level-mini-row{padding:4px 3px}}
 
-/* v1.92: optional social sign-in, same white account design. */
+/* v1.93: optional social sign-in, same white account design. */
 .google-login{display:flex;align-items:center;justify-content:center;min-height:42px;width:100%;font-weight:650;color:#263746;border:1px solid #aebdc8;background:#fff;border-radius:8px}
 .google-login:hover:not(:disabled){background:#f1f5f7;border-color:#8095a4}
 .auth-divider{display:flex;align-items:center;gap:10px;color:#687c89;font-size:11px;margin:0 0 2px}
 .auth-divider:before,.auth-divider:after{content:'';height:1px;flex:1;background:#dce3e7}
 #onlineGoogleNameHint{line-height:1.45;margin:-2px 0 0}
-/* v1.92: responsive mobile shell and dedicated touch driving controls. */
+/* v1.93: responsive mobile shell and dedicated touch driving controls. */
 #touchControls{position:absolute;left:0;right:0;bottom:0;z-index:5;pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:none;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:end;gap:8px;padding:8px 10px 10px}
 #touchControls[hidden]{display:none!important}
 .touch-steer,.touch-pedals,.touch-tools{display:grid;gap:7px;pointer-events:none}
@@ -581,14 +581,14 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 #touchEscape{position:absolute;left:50%;bottom:56px;transform:translateX(-50%);z-index:5;font-size:12px;font-weight:750;padding:10px 15px;min-height:44px;background:#f8fafbf2;border-color:#b3bec8;touch-action:manipulation}
 #touchEscape:hover,#touchEscape:active{transform:translateX(-50%)}
 
-/* v1.92: bot-check panel follows the existing white account UI. */
+/* v1.93: bot-check panel follows the existing white account UI. */
 .captcha-panel{display:grid;gap:7px;padding:8px;background:#f2f5f7;border:1px solid #d6dfe5;border-radius:8px;min-width:0}
 #onlineCaptchaWidget{min-width:0;max-width:100%;display:flex;justify-content:flex-start;overflow:hidden}
 #onlineCaptchaRetry{font-size:11px;padding:7px 9px;white-space:nowrap}
 #onlineCaptchaStatus{min-width:0}
 #picker .picker-head .row{flex-wrap:nowrap;flex-shrink:0}
 @media(max-width:690px){#picker .picker-head h2{font-size:20px}#picker .picker-head .row{gap:5px}#picker #back{padding:8px 10px}}
-/* v1.92: custom controls use the same compact settings card as other options. */
+/* v1.93: custom controls use the same compact settings card as other options. */
 .keybind-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
 .keybind-row{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0;padding:5px 7px;border:1px solid #d9e0e5;border-radius:7px;background:#f5f7f8}
 .keybind-row span{font-size:12px;color:#425361;min-width:0}
@@ -603,7 +603,7 @@ button.online-board-row.wr:hover,button.online-board-row.mine:hover{background:#
 <canvas id="game" aria-label="Driving circuit"></canvas>
 <section class="screen" id="driver" hidden><div class="panel social-panel"><div class="between"><h2>Driver profile</h2><button id="driverBack">Back</button></div><p class="small subtle" id="driverStatus" role="status"></p><div id="driverContent"></div></div></section>
 <section class="screen" id="friends" hidden><div class="panel social-panel"><div class="between"><h2>Friends</h2><button id="friendsBack">Back</button></div><div class="row"><input type="search" id="friendSearch" maxlength="20" placeholder="Find a driver by username" aria-label="Username"><button class="primary" id="friendFind">Search</button><button id="friendClear">Clear search</button></div><p class="small subtle" id="friendStatus" role="status"></p><div id="friendsContent"></div></div></section>
-<section class="screen" id="menu"><div class="panel home"><div><div class="eyebrow">Arcade driving · v1.92</div><h1>Car<br>Sandbox</h1><p class="subtle" style="margin-top:12px">Master the line. Chain the drift. Chase your best.</p><button id="myDriver"><b>My profile</b><span id="onlineNavLabel">Sign in</span><span>→</span></button><div class="menu-group"><button id="tabRace" aria-pressed="true">Race</button><button id="tabDriver" aria-pressed="false">Driver</button><button id="tabMore" aria-pressed="false">More</button></div><nav id="linksRace"><button class="primary" id="enter">Choose circuit <span>→</span></button><button id="boardHome">World leaderboard <span>→</span></button><button id="practiceOpen">Practice <span>→</span></button><button id="editorOpen">Track editor <span>→</span></button></nav><nav id="linksDriver" hidden><button id="friendsNav">Friends <span>→</span></button><button id="garageOpen">Garage <span id="garageCount">4 / 77</span></button><button id="cosmeticNav">Cosmetics <span id="cosmeticNavCount">0 / 42</span></button></nav><nav id="linksMore" hidden><button id="achievementNav">Achievements <span id="achievementNavCount">0 / 0</span></button><button id="statsOpen">Statistics <span>→</span></button><button id="settingsOpen">Settings <span>→</span></button></nav><div class="home-stats"><div><b id="homeLevel">Level 1</b><span class="subtle small">Driver progress</span></div><div><b id="homeMasteries">0 / 33</b><span class="subtle small">Circuits mastered</span></div></div><div class="progress" style="margin-top:8px"><div id="homeXP" style="width:0%"></div></div></div><div class="home-side"><div class="home-art"><canvas id="homeArt" width="490" height="460" aria-label="Circuit and car preview"></canvas><div class="between"><div><b>Time attack</b><div class="small subtle">Original circuits · best-lap ghosts</div></div><span class="eyebrow" id="trackCount">33 tracks</span></div></div>
+<section class="screen" id="menu"><div class="panel home"><div><div class="eyebrow">Arcade driving · v1.93</div><h1>Car<br>Sandbox</h1><p class="subtle" style="margin-top:12px">Master the line. Chain the drift. Chase your best.</p><button id="myDriver"><b>My profile</b><span id="onlineNavLabel">Sign in</span><span>→</span></button><div class="menu-group"><button id="tabRace" aria-pressed="true">Race</button><button id="tabDriver" aria-pressed="false">Driver</button><button id="tabMore" aria-pressed="false">More</button></div><nav id="linksRace"><button class="primary" id="enter">Choose circuit <span>→</span></button><button id="boardHome">World leaderboard <span>→</span></button><button id="practiceOpen">Practice <span>→</span></button><button id="editorOpen">Track editor <span>→</span></button></nav><nav id="linksDriver" hidden><button id="friendsNav">Friends <span>→</span></button><button id="garageOpen">Garage <span id="garageCount">4 / 77</span></button><button id="cosmeticNav">Cosmetics <span id="cosmeticNavCount">0 / 42</span></button></nav><nav id="linksMore" hidden><button id="achievementNav">Achievements <span id="achievementNavCount">0 / 0</span></button><button id="statsOpen">Statistics <span>→</span></button><button id="settingsOpen">Settings <span>→</span></button></nav><div class="home-stats"><div><b id="homeLevel">Level 1</b><span class="subtle small">Driver progress</span></div><div><b id="homeMasteries">0 / 33</b><span class="subtle small">Circuits mastered</span></div></div><div class="progress" style="margin-top:8px"><div id="homeXP" style="width:0%"></div></div></div><div class="home-side"><div class="home-art"><canvas id="homeArt" width="490" height="460" aria-label="Circuit and car preview"></canvas><div class="between"><div><b>Time attack</b><div class="small subtle">Original circuits · best-lap ghosts</div></div><span class="eyebrow" id="trackCount">33 tracks</span></div></div>
  <aside class="level-card" aria-label="Global level leaderboard"><div class="between"><h3>Level leaders</h3><button id="homeLevelBoard" class="small">View all →</button></div><p id="homeLevelStatus" class="small subtle" role="status">Loading levels…</p><div id="homeLevelRows"></div></aside></div></div></section>
 <section class="screen" id="picker" hidden><div class="panel picker-content"><div class="between picker-head"><div><div class="eyebrow">Time attack</div><h2>Choose circuit</h2></div><div class="row"><div class="small subtle" id="trackNumber">01 / 11</div><button id="back">Back</button></div></div><div class="cup-tabs"><button id="cupOrigins" aria-pressed="true">Origins Grand Prix <span id="originsProgress"></span></button><button id="cupVelocity" aria-pressed="false">Velocity Grand Prix <span id="velocityProgress"></span></button><button id="cupApex" aria-pressed="false">Apex Grand Prix <span id="apexProgress"></span></button><button id="cupCustom" aria-pressed="false">Custom</button></div><div id="cupLockNotice" class="notice" hidden></div><div id="lastResult" class="notice" hidden></div><div id="masteryBanner" class="mastery-banner"><b id="masteryBadge">◇ MASTERY</b><span id="masteryTarget"></span><span id="masteryReward"></span></div><div class="picker-layout"><div><div class="cycle"><button id="prev" aria-label="Previous circuit">‹</button><article class="track-card" id="trackCard"><canvas id="trackPreview" class="track-preview" width="700" height="340" aria-label="Circuit layout"></canvas><div class="track-info"><div class="between"><h3 id="trackName"></h3><span id="trackDifficulty" class="eyebrow"></span></div><p id="trackDesc" class="subtle small"></p><div class="small subtle"><span style="color:#198d9b">● Boost pads</span> &nbsp; <span style="color:#428b69">● Precision gates</span> &nbsp; <span style="color:#a37b2f">● Drift zones</span><span id="velocityLegend" hidden> &nbsp; <span style="color:#7560ca">● Nitro power</span> &nbsp; <span style="color:#ab771c">● Corner guides</span></span><span id="apexLegend" hidden> &nbsp; <span style="color:#b75d40">● Conveyor</span> &nbsp; <span style="color:#087f89">● Overdrive surface</span></span></div><div class="statgrid"><div><span>Personal best</span><b id="bestTime">—</b></div><div><span>Best rank</span><b id="bestRank">—</b></div><div><span>Distance</span><b id="trackLength">—</b></div></div><div id="wrPanel" hidden><div><div class="small subtle">World record · <span id="wrHolder">—</span></div><b id="wrTime">—</b></div><div class="row"><button id="wrWatch" hidden>▶ Watch WR</button><button id="wrViewButton">Leaderboard</button></div></div><p id="rankTarget" class="small subtle"></p><details class="rank-rules"><summary>Rank requirements</summary><p id="rankRulesText">D: below 52 · C: 52+ · B: 68+ · A: 83+ (pace 47/60, style 25/40 minimum). S: 94+ (pace 56/60, style 34/40 minimum), no impacts, and a perfect drift OR both precision gates + two clean sectors. Earlier grades are marked old. Velocity v1.58 uses new personal bests; old layout records remain archived. Distinct speed boosts stack, with diminishing gains on the strongest combinations.</p></details></div></article><button id="next" aria-label="Next circuit">›</button></div><div class="dots" id="dots"></div></div><aside class="mod-panel"><div class="mod-head"><h3>Modifiers</h3><span class="mod-tag">Offline only</span></div><p id="modUnlock"></p><div class="mod-list" id="modList"></div><div class="mod-foot"><div class="between"><b class="small" id="modCount">0 active</b><button id="modReset">Reset</button></div><p>Modified runs are just for fun. No times, style, records, XP or mastery are saved.</p></div></aside></div><p id="rankedPickerStatus" class="notice" hidden></p><div class="actions"><button id="newTrack">New track</button><button id="editTrack" hidden>Edit</button><button id="drive">Race offline</button><button id="rankedDrive" class="primary" hidden>Ranked race</button></div></div></section>
 <section class="screen" id="online" hidden><div class="panel online-panel">
@@ -896,7 +896,7 @@ function buildAchievements(){
   ranks.forEach(function(r,i){ach(cup+'_rank_'+r,title+' · '+r+' ranks','grandprix','Get '+r+' rank or better on every '+title+' circuit.',11,values[i]+(cup==='velocity'?25:0),function(){return officialCount(r,cup);});});
  });
  // Each circuit keeps its independent time-only mastery achievement.
- tracks.slice(0,officialNames.length).forEach(function(t,i){ach('mastery_'+i,t.name+' Master','mastery','Beat the circuit’s existing time-only mastery target.',1,0,function(){return records[t.name]&&(finite(records[t.name].time)||priorRecord(records[t.name]).mastered)&&mastered(buildWorld(t))?1:0;});});
+ tracks.slice(0,officialNames.length).forEach(function(t,i){ach('mastery_'+i,t.name+' Master','mastery','Beat the circuit’s existing time-only mastery target.',1,0,function(){return mastered(buildWorld(t))?1:0;});});
  ach('master_origins','Origins Master','mastery','Master all 11 Origins circuits.',11,850,function(){return masteryCount('origins');});
  ach('master_velocity','Velocity Master','mastery','Master all 11 Velocity circuits.',11,1000,function(){return masteryCount('velocity');});
  ach('master_all','Grand Master','mastery','Master all 22 Origins and Velocity circuits.',22,1800,function(){return masteryCount('origins')+masteryCount('velocity');});
@@ -1254,7 +1254,8 @@ function catalogCount(){return catalogSkins().length;}
 // the local garage's account-bound ownership check.
 function appearanceSkin(id){for(var i=0;i<skins.length;i++)if(skins[i].id===id)return skins[i];return null;}
 function getSkin(id){var s=appearanceSkin(id);return s&&(!s.special||s.test())?s:skins[0];}
-function equippedSkin(){var s=getSkin(options.skin);return s.liveMastery&&!s.test()?skins[0]:s;}
+function masteryRewardSkin(s){return !!(s.liveMastery||s.masteryTrack||s.id==='origins_master_crown'||s.id==='velocity_master_crown');}
+function equippedSkin(){var s=getSkin(options.skin);return masteryRewardSkin(s)&&!s.test()?skins[0]:s;}
 function updateSpecialUI(){
  catalogSignature='';homePreviewKey=null;
  if(!byId('garage').hidden)renderGarage();
@@ -1295,10 +1296,18 @@ function rememberSkins(){
   var unlocked=!s.special&&s.test(),stored=Object.prototype.hasOwnProperty.call(ownedSkins,s.id);
   if(s.special||(s.liveMastery&&!unlocked)){
    if(stored){delete ownedSkins[s.id];changed=true;}
-   if(s.liveMastery&&!unlocked&&options.skin===s.id){options.skin='red';unequipped=true;}
+   if(s.liveMastery&&!unlocked&&options.skin===s.id&&!verifiedMasteryChecking()){options.skin='red';unequipped=true;}
    return;
   }
-  if(unlocked&&!ownedSkins[s.id]){ownedSkins[s.id]=true;changed=true;}
+  if(masteryRewardSkin(s)&&!unlocked&&options.skin===s.id&&!verifiedMasteryChecking()){options.skin='red';unequipped=true;}
+  if(unlocked&&!ownedSkins[s.id]){
+   // A verified-only unlock belongs to the signed-in account, not the device's
+   // permanent ownership flags. Local qualifying laps still grant the usual flags.
+   if(masteryRewardSkin(s)){
+    localMasteryOnly=true;try{if(!s.test())return;}finally{localMasteryOnly=false;}
+   }
+   ownedSkins[s.id]=true;changed=true;
+  }
  });
  if(changed)write(STORE+'ownedSkins',ownedSkins);
  if(unequipped){saveOptions();homePreviewKey=null;publishEquippedCar(true);}
@@ -1307,7 +1316,7 @@ function rememberSkins(){
 function unlocks(){return skins.filter(function(s){return s.test();}).length;}
 function unlockedIds(){return skins.filter(function(s){return s.test();}).map(function(s){return s.id;});}
 function earnedSkins(before){var added=skins.filter(function(s){return !s.special&&s.test()&&before.indexOf(s.id)<0;}).map(function(s){return s.name;});rememberSkins();return added;}
-function taskLine(t){if(t.masteryTrack){var W=buildWorld(t.masteryTrack),r=records[W.def.name]||{};return time(r.time)+' / sub '+time(masteryTime(W));}return Math.min(t.goal,Math.max(0,Math.floor(t.get())))+' / '+t.goal;}
+function taskLine(t){if(t.masteryTrack){var W=buildWorld(t.masteryTrack);return time(masteryBestTime(W))+(verifiedMasteryBetter(W)?' verified':'')+' / sub '+time(masteryTime(W));}return Math.min(t.goal,Math.max(0,Math.floor(t.get())))+' / '+t.goal;}
 function skinProgress(s){if(s.test())return 1;return s.tasks.reduce(function(v,t){return v+clamp(t.get()/t.goal,0,1);},0)/Math.max(1,s.tasks.length);}
 function show(id){if(id!=='settings'&&bindCapture>=0)cancelBinding();if(id!=='online'&&(captchaWidget!=null||captchaRendering))captchaRemove();if(id!=='cosmetic')fxPreviewStop();if(id!=='replay'&&replaySession)releaseReplay();['menu','picker','practice','garage','settings','statistics','results','pause','editor','cosmetic','achievements','online','board','levelBoard','replay','driver','friends'].forEach(function(k){byId(k).hidden=k!==id;});if(id!=='editor'&&edPointer!==null&&edPointer!==undefined)edEndPointer();touchSync();if(id&&touchEnabled)byId(id).scrollTop=0;if(id==='menu')home();if(id==='statistics')renderStatistics();if(id==='achievements')renderAchievements();}
 function text(id,v){var node=byId(id);v=String(v);if(node.textContent!==v)node.textContent=v;}
@@ -1745,8 +1754,16 @@ function masteryTime(W){
  // Apex mastery is 10% quicker than base (~5.3% quicker than v1.90). Rank scoring is unchanged.
  return W.masteryTarget=apexOfficial(W)?Math.round(base*.90/50)*50:velocityOfficial(W)?Math.round(base*1.135/50)*50:base;
 }
-function mastered(W){var r=records[W.def.name];return !!(r&&finite(r.time)&&r.time>0&&r.time<masteryTime(W));}
-function masteryTask(t){var task=challenge('Master '+t.name+' · time only',1,function(){var r=records[t.name];if(!r)return 0;var W=buildWorld(t);if(mastered(W))return 1;return finite(r.time)&&r.time>0?Math.min(.999,masteryTime(W)/r.time):0;});task.masteryTrack=t;return task;}
+function localMasteryTime(W){var r=records[W.def.name];return r&&finite(r.time)&&r.time>0?r.time:Infinity;}
+function verifiedMasteryTime(W){
+ if(localMasteryOnly||!onlineUser||onlineRecovery||verifiedMasteryOwner!==onlineUser.id)return Infinity;
+ var id=onlineCircuit(W.def),v=verifiedMasteryTimes[id];
+ return id>=0&&finite(v)&&v>0?v:Infinity;
+}
+function masteryBestTime(W){return Math.min(localMasteryTime(W),verifiedMasteryTime(W));}
+function verifiedMasteryBetter(W){return verifiedMasteryTime(W)<localMasteryTime(W);}
+function mastered(W){return masteryBestTime(W)<masteryTime(W);}
+function masteryTask(t){var task=challenge('Master '+t.name+' · time only',1,function(){var W=buildWorld(t),best=masteryBestTime(W);return mastered(W)?1:finite(best)?Math.min(.999,masteryTime(W)/best):0;});task.masteryTrack=t;return task;}
 var velocityRewards=[
  ['Neon Spectre','Prototype','#173a59','#101c32','#59f5f0','circuit','A radiant blue city racer with twin light rails.',[3,-36,9,-31,18,-27,17,-17,9,-10,8,7,16,17,18,29,7,36],['canopy',7,-22,34],'blade'],
  ['Riftbreaker','Drift','#ad4932','#281e29','#ffd6a1','fracture','A shattered copper and ceramic aero body.',[11,-36,18,-29,18,-20,13,-12,10,5,18,15,17,31,12,35],['cabin',9,-8,31],'drag'],
@@ -1817,7 +1834,7 @@ var masteryDesigns=[
  ['voltage','Voltage X','Prototype','#124854','#101924','#f7f46b','Electric lightning cuts, neon channels and twin tail fins.']
 ];
 function registerMasterySkins(){tracks.slice(0,originsNames.length).forEach(function(t,i){var m=masteryDesigns[i],s=skin('master_'+m[0],m[1],5,m[2],m[3],m[4],m[5],'mastery',('0'+(i+1)).slice(-2),m[6],[masteryTask(t)]);s.masteryTrack=t;s.masterArt=i;skins.push(s);});}
-function masteryDisplay(W){var t=W.def,m=mastered(W),target=masteryTime(W),idx=officialNames.indexOf(t.name),reward=idx>=0&&!t.custom?(idx<originsNames.length?masteryDesigns[idx][1]:idx<22?velocityRewards[idx-originsNames.length][0]:apexRewards[idx-22][0]):null;byId('masteryBanner').className='mastery-banner'+(m?' achieved':'');text('masteryBadge',m?'◆ MASTERED':oldVelocityRecord(records[t.name]).mastered?'◇ MASTERY · NEW TARGET':'◇ MASTERY');text('masteryTarget','Sub '+time(target));text('masteryReward',reward?((m||oldVelocityRecord(records[t.name]).mastered)?'Unlocked: ':'Unlock: ')+reward:(m?'Custom circuit mastered':'Custom circuit · time challenge'));}
+function masteryDisplay(W){var t=W.def,m=mastered(W),target=masteryTime(W),idx=officialNames.indexOf(t.name),reward=idx>=0&&!t.custom?(idx<originsNames.length?masteryDesigns[idx][1]:idx<22?velocityRewards[idx-originsNames.length][0]:apexRewards[idx-22][0]):null;byId('masteryBanner').className='mastery-banner'+(m?' achieved':'');text('masteryBadge',m?'◆ MASTERED':oldVelocityRecord(records[t.name]).mastered?'◇ MASTERY · NEW TARGET':'◇ MASTERY');text('masteryTarget','Sub '+time(target)+(verifiedMasteryBetter(W)?' · Verified PB '+time(verifiedMasteryTime(W)):''));text('masteryReward',reward?((m||oldVelocityRecord(records[t.name]).mastered)?'Unlocked: ':'Unlock: ')+reward:(m?'Custom circuit mastered':'Custom circuit · time challenge'));}
 function masterLivery(ctx,skin){var a=skin.accent,d=skin.dark,k=skin.masterArt||0,i;
  // Unique graphic construction for each model; drawn as inexpensive vector paths.
  if(k===0){for(i=0;i<3;i++){ctx.beginPath();ctx.arc(0,-21+i*21,7-i,0,TAU);ctx.strokeStyle=a;ctx.lineWidth=1.7;ctx.stroke();}ctx.fillStyle=d;ctx.fillRect(-2,-34,4,68);}
@@ -1978,12 +1995,12 @@ function previewDrawing(canvas,W,homeArt){
 var mapCache=document.createElement('canvas');mapCache.width=276;mapCache.height=210;var mapCtx=mapCache.getContext('2d'),mapScale=1;
 function setupMap(){if(world.arena)return;mapScale=fit(world,mapCache.width,mapCache.height,11);mapCtx.setTransform(1,0,0,1,0,0);mapCtx.fillStyle='#f5f7f8';mapCtx.fillRect(0,0,mapCache.width,mapCache.height);mapCtx.save();mapCtx.translate(mapCache.width/2,mapCache.height/2);mapCtx.scale(mapScale,mapScale);mapCtx.translate(-world.cx,-world.cy);strokeRoad(mapCtx,world,'#bac7d2',world.half*2+22);strokeRoad(mapCtx,world,'#fff',world.half*2);drawApexSurfaces(mapCtx,world,false);drawVelocityFeatures(mapCtx,world,false);checkered(mapCtx,world);for(var i=0;i<world.features.length;i++){var p=world.features[i];mapCtx.fillStyle=p.type==='pad'?'#299bad':'#579d78';mapCtx.beginPath();mapCtx.arc(p.x,p.y,37,0,TAU);mapCtx.fill();}mapCtx.restore();}
 function drawMini(){if(!world||world.arena)return;var ctx=byId('mini').getContext('2d');ctx.drawImage(mapCache,0,0);ctx.fillStyle=equippedSkin().dark;ctx.beginPath();ctx.arc(mapCache.width/2+(car.x-world.cx)*mapScale,mapCache.height/2+(car.y-world.cy)*mapScale,5,0,TAU);ctx.fill();ctx.strokeStyle='white';ctx.lineWidth=2;ctx.stroke();}
-function masteryCount(cup){return tracks.slice(0,officialNames.length).filter(function(t){return (!cup||cupOf(t)===cup)&&records[t.name]&&(finite(records[t.name].time)||priorRecord(records[t.name]).mastered)&&mastered(buildWorld(t));}).length;}
+function masteryCount(cup){return tracks.slice(0,officialNames.length).filter(function(t){return (!cup||cupOf(t)===cup)&&mastered(buildWorld(t));}).length;}
 function statNumber(n){return String(Math.floor(n||0)).replace(/\B(?=(\d{3})+(?!\d))/g,',');}
 function statGrid(id,pairs){var el=byId(id);el.innerHTML='';pairs.forEach(function(pair){var c=document.createElement('div'),n=document.createElement('b'),label=document.createElement('span');c.className='stats-metric';n.textContent=pair[1];label.textContent=pair[0];c.appendChild(n);c.appendChild(label);el.appendChild(c);});}
 function statRecords(id,list){var box=byId(id);box.innerHTML='';function row(values,head,achieved){var d=document.createElement('div');d.className='stats-record'+(head?' stats-table-head':'');values.forEach(function(v,i){var cell=document.createElement(i===0&&!head?'b':'span');cell.textContent=v;if(!head&&i===3&&achieved)cell.className='mastered';d.appendChild(cell);});box.appendChild(d);}
  row(['Circuit','Best time','Rank','Mastery'],true,false);
- list.forEach(function(t){var W=buildWorld(t),rec=records[t.name]||{},m=mastered(W);row([t.name,finite(rec.time)?time(rec.time):finite(priorRecord(rec).time)?time(priorRecord(rec).time)+' old':'—',rankDisplay(rec),m?'◆ Mastered':'Sub '+time(masteryTime(W))],false,m);});
+ list.forEach(function(t){var W=buildWorld(t),rec=records[t.name]||{},m=mastered(W);row([t.name,verifiedMasteryBetter(W)?time(verifiedMasteryTime(W))+' verified':finite(rec.time)?time(rec.time):finite(priorRecord(rec).time)?time(priorRecord(rec).time)+' old':'—',rankDisplay(rec),m?'◆ Mastered':'Sub '+time(masteryTime(W))],false,m);});
 }
 function renderStatistics(){
  var lv=level(),next=600-progress.xp%600,custom=customTracks();
@@ -2052,7 +2069,7 @@ function cupProgressLabel(cup,button,progressId){
  var n=masteryCount(cup),done=n===11;byId(button).setAttribute('data-mastered',done?'yes':'no');
  text(progressId,done?'◆ MASTERED':level()<cupLevel(cup)?'Unlock at Lv '+cupLevel(cup):n+' / 11 mastered');
 }
-function preview(dir){updateCareerUI();if(!tracks[selected])selected=0;var t=tracks[selected],cup=cupOf(t),list=cupTracks(cup),W=buildWorld(t),r=records[t.name]||{};byId('cupOrigins').setAttribute('aria-pressed',String(cup==='origins'));byId('cupVelocity').setAttribute('aria-pressed',String(cup==='velocity'));byId('cupApex').setAttribute('aria-pressed',String(cup==='apex'));byId('cupCustom').setAttribute('aria-pressed',String(cup==='custom'));byId('cupCustom').disabled=!customTracks().length;cupProgressLabel('origins','cupOrigins','originsProgress');cupProgressLabel('velocity','cupVelocity','velocityProgress');cupProgressLabel('apex','cupApex','apexProgress');var locked=!canDrive(t);text('cupLockNotice',locked?cupTitle(cup)+' Grand Prix unlocks at level '+cupLevel(cup)+' · Current level '+level():'');byId('cupLockNotice').hidden=!locked;byId('drive').disabled=locked;text('drive',locked?'Locked · Level '+cupLevel(cup):'Race offline');byId('apexLegend').hidden=!(W.surfaces&&W.surfaces.length);byId('velocityLegend').hidden=!(W.nitroZones.length||W.rails.length);byId('editTrack').hidden=!t.custom;masteryDisplay(W);text('trackName',t.name);text('trackDifficulty',t.difficulty);text('trackDesc',t.desc+(finite(priorRecord(r).time)?' Previous layout PB: '+time(priorRecord(r).time)+'.':'')+(oldVelocityRecord(r).mastered?' Previous mastery earned; new target applies.':''));text('trackNumber',('0'+(list.indexOf(t)+1)).slice(-2)+' / '+list.length);text('bestTime',finite(r.time)?time(r.time):finite(priorRecord(r).time)?'Old: '+time(priorRecord(r).time):'—');text('bestRank',rankDisplay(r));var bench=rankBench(W),rr=rankRules(W);
+function preview(dir){updateCareerUI();if(!tracks[selected])selected=0;var t=tracks[selected],cup=cupOf(t),list=cupTracks(cup),W=buildWorld(t),r=records[t.name]||{};byId('cupOrigins').setAttribute('aria-pressed',String(cup==='origins'));byId('cupVelocity').setAttribute('aria-pressed',String(cup==='velocity'));byId('cupApex').setAttribute('aria-pressed',String(cup==='apex'));byId('cupCustom').setAttribute('aria-pressed',String(cup==='custom'));byId('cupCustom').disabled=!customTracks().length;cupProgressLabel('origins','cupOrigins','originsProgress');cupProgressLabel('velocity','cupVelocity','velocityProgress');cupProgressLabel('apex','cupApex','apexProgress');var locked=!canDrive(t);text('cupLockNotice',locked?cupTitle(cup)+' Grand Prix unlocks at level '+cupLevel(cup)+' · Current level '+level():'');byId('cupLockNotice').hidden=!locked;byId('drive').disabled=locked;text('drive',locked?'Locked · Level '+cupLevel(cup):'Race offline');byId('apexLegend').hidden=!(W.surfaces&&W.surfaces.length);byId('velocityLegend').hidden=!(W.nitroZones.length||W.rails.length);byId('editTrack').hidden=!t.custom;masteryDisplay(W);text('trackName',t.name);text('trackDifficulty',t.difficulty);text('trackDesc',t.desc+(finite(priorRecord(r).time)?' Previous layout PB: '+time(priorRecord(r).time)+'.':'')+(oldVelocityRecord(r).mastered?' Previous mastery earned; new target applies.':''));text('trackNumber',('0'+(list.indexOf(t)+1)).slice(-2)+' / '+list.length);text('bestTime',verifiedMasteryBetter(W)?time(verifiedMasteryTime(W))+' (verified)':finite(r.time)?time(r.time):finite(priorRecord(r).time)?'Old: '+time(priorRecord(r).time):'—');text('bestRank',rankDisplay(r));var bench=rankBench(W),rr=rankRules(W);
  text('rankTarget','S minimums: '+time(bench.targetTime*60/rr.sp)+' or faster · '+Math.ceil(bench.targetStyle*rr.ss/40)+'+ style · '+rr.s+' total · clean lap & technique.');
  text('rankRulesText',rr.apex?'Apex · C 58+ · B 74+ · A 88+ · S 97+ (pace 57/60, style 36/40), no impacts, perfect drift OR both precision gates + two clean sectors, AND one clean conveyor or overdrive surface traversal.':rr.velocity?'Velocity · D: below C. C: 58+ (pace 27/60, style 9/40). B: 74+ (pace 38/60, style 16/40). A: 87+ (pace 50/60, style 28/40). S: 92+ (pace 53/60, style 34/40), no impacts, a perfect drift OR both precision gates + two clean sectors, AND a corner guide + power nitro.':'D: below 52 · C: 52+ · B: 68+ · A: 83+ (pace 47/60, style 25/40 minimum). S: 94+ (pace 56/60, style 34/40 minimum), no impacts, and a perfect drift OR both precision gates + two clean sectors.');text('trackLength',(W.length/9000).toFixed(2)+' km');try{previewDrawing(byId('trackPreview'),W,false);}catch(e){reportGameError('Circuit preview',e);}var dots=byId('dots');dots.innerHTML='';for(var i=0;i<list.length;i++){(function(idx){var b=document.createElement('button');b.className=idx===selected?'active':'';b.setAttribute('aria-label',tracks[idx].name);b.onclick=function(){selected=idx;byId('lastResult').hidden=true;preview();uiSound();};dots.appendChild(b);})(tracks.indexOf(list[i]));}var card=byId('trackCard');card.style.animation='none';void card.offsetWidth;card.style.animation='';onlinePickerPreview(t);renderModifiers(t,W);}
 function cycle(d){var list=cupTracks(cupOf(tracks[selected]||tracks[0])),i=list.indexOf(tracks[selected]);selected=tracks.indexOf(list[(i+d+list.length)%list.length]);byId('lastResult').hidden=true;preview(d);uiSound();}
@@ -3370,6 +3387,50 @@ var onlineEditingName=false,onlineProfileLookupOK=false,googleStarting=false;
 var GOOGLE_PENDING_KEY='cs-google-oauth-v1';
 var onlineClient=null,onlineLoad=null,onlineUser=null,onlineProfile=null,onlineRace=null,onlinePending=false,onlineStarting=false,onlineRecovery=false;
 var onlineRestarting=null,runRankedIntent=false,retryRankedCircuit=null;
+// Verified PBs are separate from local lap/ghost records and scoped to this login.
+// Fetch the same read-only board used by the public leaderboard; no client writes.
+var localMasteryOnly=false,verifiedMasteryOwner=null,verifiedMasteryTimes=Object.create(null),verifiedMasterySeq=0,verifiedMasteryPending=null,verifiedMasteryStatus='idle',verifiedMasteryAt=0;
+function verifiedMasteryChecking(){return verifiedMasteryStatus==='loading'||verifiedMasteryStatus==='error';}
+function updateVerifiedMasteryUI(){
+ homePreviewKey=null;catalogSignature='';
+ if(!byId('garage').hidden)renderGarage();
+ else if(!verifiedMasteryChecking())rememberSkins();
+ if(!byId('menu').hidden)home();
+ if(!byId('picker').hidden&&!playing)preview();
+ if(!byId('statistics').hidden)renderStatistics();
+ if(!byId('achievements').hidden)renderAchievements();
+}
+function refreshVerifiedMasteries(user,force){
+ var uid=user&&!onlineRecovery?user.id:null;
+ if(verifiedMasteryOwner!==uid||!uid){
+  ++verifiedMasterySeq;verifiedMasteryOwner=uid;verifiedMasteryTimes=Object.create(null);verifiedMasteryPending=null;verifiedMasteryAt=0;verifiedMasteryStatus=uid?'loading':'idle';
+  // Remove old-account display data immediately, even before the next request.
+  updateVerifiedMasteryUI();
+ }
+ if(!uid||!onlineClient)return Promise.resolve();
+ if(verifiedMasteryPending&&!force)return verifiedMasteryPending;
+ if(!force&&verifiedMasteryAt&&Date.now()-verifiedMasteryAt<60000)return Promise.resolve();
+ var seq=++verifiedMasterySeq,api=onlineClient;verifiedMasteryStatus='loading';verifiedMasteryAt=Date.now();
+ verifiedMasteryPending=Promise.resolve().then(function(){
+  return api.from('ranked_board').select('circuit_id,time_ms').eq('ruleset',ONLINE_RULESET).eq('player_id',uid);
+ }).then(function(r){
+  if(seq!==verifiedMasterySeq||!onlineUser||onlineUser.id!==uid||onlineRecovery)return;
+  if(!r||r.error||!Array.isArray(r.data))throw Error('Verified PBs unavailable');
+  var next=Object.create(null);
+  r.data.forEach(function(row){
+   if(!row)return;
+   var id=row.circuit_id,v=row.time_ms;
+   if(Number.isInteger(id)&&id>=0&&id<officialNames.length&&Number.isInteger(v)&&v>=1000&&v<=200000&&(!next[id]||v<next[id]))next[id]=v;
+  });
+  verifiedMasteryTimes=next;verifiedMasteryStatus='ready';
+  updateVerifiedMasteryUI();publishEquippedCar();
+ }).catch(function(){
+  if(seq!==verifiedMasterySeq||!onlineUser||onlineUser.id!==uid)return;
+  // A temporary outage never erases previously loaded times for this account.
+  verifiedMasteryStatus='error';
+ }).finally(function(){if(seq===verifiedMasterySeq)verifiedMasteryPending=null;});
+ return verifiedMasteryPending;
+}
 var onlineGhost=[],onlineGhostRun=0,onlinePreviewSeq=0,onlineBoardSeq=0,onlineBoardReturn='online',onlineLastRaceText='',onlineWRCache=Object.create(null);
 // Cosmetic sync is independent of ranked records and cloud-save contents.
 // Serialize outgoing equips; validate the account on the server as well.
@@ -3378,6 +3439,7 @@ function publishEquippedCar(explicit){
  if(!onlineUser||!onlineClient||onlineRecovery||typeof onlineClient.rpc!=='function')return;
  if(!explicit&&cloudState&&cloudState.user===onlineUser.id&&(cloudState.mode==='loading'||cloudState.mode==='conflict'))return;
  if(isSpecialId(options.skin)&&specialState!=='ready'&&!specialAvailable(options.skin))return;
+ if(verifiedMasteryChecking()&&masteryRewardSkin(getSkin(options.skin))&&!getSkin(options.skin).test())return;
  appearanceQueued={owner:onlineUser.id,key:equippedSkin().id};flushAppearance();
 }
 function flushAppearance(){
@@ -3470,7 +3532,7 @@ function loadOnline(){
 }
 async function receiveOnlineSession(session){
  var user=session&&session.user||null,changed=!onlineUser||!user||onlineUser.id!==user.id;
- onlineUser=user;if(changed){appearancePublished=null;appearanceQueued=null;}var grants=refreshSpecialCars(user);if(changed){if(socialOwner&&(!user||user.id!==socialOwner)){++socialVersion;byId('friendsContent').innerHTML='';byId('driverContent').innerHTML='';if(!byId('driver').hidden||!byId('friends').hidden)show('menu');}onlineProfile=null;onlineEditingName=false;onlineProfileLookupOK=false;}
+ onlineUser=user;if(changed){appearancePublished=null;appearanceQueued=null;}var verifiedPBs=refreshVerifiedMasteries(user);var grants=refreshSpecialCars(user);if(changed){if(socialOwner&&(!user||user.id!==socialOwner)){++socialVersion;byId('friendsContent').innerHTML='';byId('driverContent').innerHTML='';if(!byId('driver').hidden||!byId('friends').hidden)show('menu');}onlineProfile=null;onlineEditingName=false;onlineProfileLookupOK=false;}
  if(user&&onlineClient&&!onlineProfile&&!onlineRecovery){
   var r=await onlineClient.from('player_profiles').select('id,display_name').eq('id',user.id).maybeSingle();
   if(r.error){onlineMessage('onlineStatus','Profile unavailable. Run the database setup SQL first.');}
@@ -3482,7 +3544,7 @@ async function receiveOnlineSession(session){
    }
   }
  }
- renderOnlineAccount();refreshRankedButton();cloudSession(onlineUser);await grants;if(onlineUser&&user&&onlineUser.id===user.id)publishEquippedCar();
+ renderOnlineAccount();refreshRankedButton();cloudSession(onlineUser);await grants;await verifiedPBs;if(onlineUser&&user&&onlineUser.id===user.id)publishEquippedCar();
 }
 function renderOnlineAccount(){
  var active=!!onlineUser,profile=!!onlineProfile;
@@ -3654,7 +3716,7 @@ async function onlineUpdatePassword(){
  catch(e){onlineMessage('onlineStatus',onlineError(e));}finally{byId('onlineSetPassword').disabled=false;}
 }
 async function onlineSignOut(){
- try{if(cloudState&&cloudState.mode==='ready'&&!cloudState.busy)await cloudPush(false);var api=await loadOnline(),r=await api.auth.signOut();if(r.error)throw r.error;onlineUser=onlineProfile=null;onlineProfileLookupOK=false;setGooglePending(false);onlineRecovery=false;onlineEditingName=false;cloudSession(null);clearSpecialCars(true);renderOnlineAccount();refreshRankedButton();onlineMessage('onlineStatus','Signed out. Offline play is still available.');}
+ try{if(cloudState&&cloudState.mode==='ready'&&!cloudState.busy)await cloudPush(false);var api=await loadOnline(),r=await api.auth.signOut();if(r.error)throw r.error;onlineUser=onlineProfile=null;onlineProfileLookupOK=false;setGooglePending(false);onlineRecovery=false;onlineEditingName=false;cloudSession(null);refreshVerifiedMasteries(null);clearSpecialCars(true);renderOnlineAccount();refreshRankedButton();onlineMessage('onlineStatus','Signed out. Offline play is still available.');}
  catch(e){onlineMessage('onlineStatus',onlineError(e));}
 }
 function onlineCircuit(t){var i=tracks.indexOf(t);return i>=0&&i<officialNames.length&&!t.custom?i:-1;}
@@ -4087,10 +4149,11 @@ async function startRanked(){
 }
 function finishRanked(){
  if(!onlineRace)return;
- var a=onlineRace;onlineRace=null;onlinePending=true;onlineLastRaceText='Verifying lap with the server…';
+ var a=onlineRace,owner=onlineUser&&onlineUser.id;onlineRace=null;onlinePending=true;onlineLastRaceText='Verifying lap with the server…';
  onlineMessage('rankedResult',onlineLastRaceText);onlineMessage('rankedPickerStatus',onlineLastRaceText);
  refreshRankedButton();rankedFunction({action:'submit',ruleset:ONLINE_RULESET,session_id:a.id,inputs:a.inputs}).then(function(d){
   if(!d.verified)throw Error('Lap was not verified');
+  if(onlineUser&&onlineUser.id===owner)refreshVerifiedMasteries(onlineUser,true);
   onlineLastRaceText=(d.world_record?'WORLD RECORD!':d.new_pb?'Verified online PB':'Verified ranked lap')+' · '+time(d.time_ms)+' · Rank '+d.grade;
   delete onlineWRCache[a.circuit];if(!byId('picker').hidden&&onlineCircuit(tracks[selected])===a.circuit)onlinePickerPreview(tracks[selected]);
  }).catch(function(e){onlineLastRaceText='Not added to online leaderboard · '+onlineError(e)+' · Local result retained.';})
@@ -4271,15 +4334,16 @@ function bindOnlineUI(){
  var returningGoogle=googlePending();
  if(returningGoogle){show('online');onlineMessage('onlineStatus','Completing Google sign-in…');}
  loadOnline().then(function(){finishGoogleReturn(returningGoogle);}).catch(function(e){
+  if(verifiedMasteryStatus==='loading')verifiedMasteryStatus='error';
   if(returningGoogle){setGooglePending(false);show('online');onlineMessage('onlineStatus','Could not finish Google sign-in · '+onlineError(e));}
  });
  // Handle a user backing out of the Google consent screen to a cached page.
  window.addEventListener('pageshow',function(e){if(e.persisted&&googlePending()&&!onlineUser){setGooglePending(false);googleStarting=false;onlineLockButtons(false,['onlineGoogle','onlineSignIn','onlineSignUp','onlineForgot']);onlineMessage('onlineStatus','Google sign-in was not completed. You can try again.');}});
- cloudInterval=setInterval(function(){publishEquippedCar();if(cloudState&&cloudState.mode==='ready'&&!cloudState.busy)cloudPush(false);},20000);}
+ cloudInterval=setInterval(function(){if(onlineUser&&!playing)refreshVerifiedMasteries(onlineUser);publishEquippedCar();if(cloudState&&cloudState.mode==='ready'&&!cloudState.busy)cloudPush(false);},20000);}
 }
 
 // The event handlers above have been installed before rendering the first preview.
-try{registerMasterySkins();assignCarModels();registerSpecialCars();rememberSkins();buildAchievements();awardAchievements();fxResetLegacy();fxRemember();fxSave();if(!skins.some(function(s){return s.id===options.skin&&(s.special||s.test());}))options.skin='red';bindTouch();mobileViewportResize();settingsUI();byId('error').hidden=true;home();bindOnlineUI();}catch(e){reportGameError('startup',e);}
+try{if(onlineHosted())verifiedMasteryStatus='loading';registerMasterySkins();assignCarModels();registerSpecialCars();rememberSkins();buildAchievements();awardAchievements();fxResetLegacy();fxRemember();fxSave();if(!skins.some(function(s){return s.id===options.skin&&(s.special||s.test()||masteryRewardSkin(s)&&verifiedMasteryChecking());}))options.skin='red';bindTouch();mobileViewportResize();settingsUI();byId('error').hidden=true;home();bindOnlineUI();}catch(e){reportGameError('startup',e);}
 })();
 </script></body></html>
 
